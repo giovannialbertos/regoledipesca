@@ -201,6 +201,9 @@ function initMap() {
   }
   if (state.waters) initWaters(layers);
   map.on("click", () => select(null));
+  map.on("moveend", () => { autoFit = false; });
+  map.on("dragstart", () => { userMoved = true; });
+  map.on("zoomstart", () => { if (!autoFit) userMoved = true; });
   addLegend();
 }
 
@@ -307,7 +310,7 @@ function selectWater(id) {
   if (!f) return;
   state.water = id;
   state.selected = f.properties.basin;
-  document.body.classList.add("panel-open");
+  setSheet("full");
   writeHash(); render(); refreshMap();
 }
 
@@ -349,20 +352,102 @@ function refreshMap() {
   updateLegend();
 }
 
-/** On phones the panel is a bottom sheet over the map: how much of the map it hides. */
+// ---------- bottom sheet (phones) ----------
+// Three heights: "min" (just the handle and title), "half" and "full". Drag the handle, or
+// the content when it is scrolled to the top, to move between them; tap the handle to toggle.
+const SHEET_MIN_PX = 76;
+const SHEET_FRACTION = { half: 0.38, full: 0.78 };
+const isSheet = () => getComputedStyle($("#panel")).position === "absolute";
+function sheetState() {
+  const c = document.body.classList;
+  return c.contains("panel-open") ? "full" : c.contains("panel-min") ? "min" : "half";
+}
+function setSheet(s) {
+  document.body.classList.toggle("panel-open", s === "full");
+  document.body.classList.toggle("panel-min", s === "min");
+}
+/** How much of the map the bottom sheet hides (0 on desktop). */
 function sheetHeight() {
-  if (getComputedStyle(document.getElementById("panel")).position !== "absolute") return 0;
-  return map.getSize().y * (document.body.classList.contains("panel-open") ? 0.78 : 0.38);
+  if (!isSheet()) return 0;
+  const s = sheetState();
+  return s === "min" ? SHEET_MIN_PX : map.getSize().y * SHEET_FRACTION[s];
+}
+function initSheet() {
+  const panel = $("#panel"), body = $("#panel-body");
+  let start = null; // {y, h, fromBody, dragging, samples}
+  const heights = () => {
+    const H = panel.parentElement.clientHeight;
+    return { min: SHEET_MIN_PX, half: H * SHEET_FRACTION.half, full: H * SHEET_FRACTION.full, max: H * 0.92 };
+  };
+  panel.addEventListener("touchstart", (e) => {
+    if (!isSheet() || e.touches.length !== 1) return;
+    const fromBody = body.contains(e.target);
+    start = { y: e.touches[0].clientY, h: panel.getBoundingClientRect().height, fromBody, dragging: false, samples: [] };
+  }, { passive: true });
+  panel.addEventListener("touchmove", (e) => {
+    if (!start) return;
+    const y = e.touches[0].clientY, dy = y - start.y;
+    if (!start.dragging) {
+      if (Math.abs(dy) < 8) return;
+      // in the content: pull down only from the top, push up only until the sheet is full;
+      // otherwise let the content scroll
+      if (start.fromBody && (dy > 0 ? body.scrollTop > 0 : sheetState() === "full")) { start = null; return; }
+      start.dragging = true;
+      panel.style.transition = "none";
+    }
+    e.preventDefault();
+    const hs = heights();
+    panel.style.height = `${Math.max(hs.min, Math.min(hs.max, start.h - dy))}px`;
+    start.samples.push([e.timeStamp, y]);
+    if (start.samples.length > 5) start.samples.shift();
+  }, { passive: false });
+  const end = () => {
+    if (!start?.dragging) { start = null; return; }
+    const hs = heights(), h = panel.getBoundingClientRect().height;
+    const [t0, y0] = start.samples[0] || [0, 0], [t1, y1] = start.samples.at(-1) || [1, 0];
+    const v = (y1 - y0) / Math.max(1, t1 - t0); // px/ms, > 0 = moving down
+    const order = ["min", "half", "full"];
+    let target;
+    if (Math.abs(v) > 0.5) {
+      // a flick: the next height in that direction from where the finger is now
+      target = v > 0 ? [...order].reverse().find((k) => hs[k] < h - 10) || "min" : order.find((k) => hs[k] > h + 10) || "full";
+    } else {
+      target = order.reduce((a, k) => (Math.abs(hs[k] - h) < Math.abs(hs[a] - h) ? k : a), "min");
+    }
+    start = null;
+    panel.style.transition = "";
+    panel.style.height = "";
+    const oldH = sheetHeight();
+    setSheet(target);
+    if (sheetHeight() !== oldH) refitAfterSheet(oldH);
+  };
+  panel.addEventListener("touchend", end);
+  panel.addEventListener("touchcancel", end);
+  $("#panel-toggle").addEventListener("click", () => {
+    const oldH = sheetHeight();
+    setSheet(sheetState() === "full" ? "half" : "full");
+    refitAfterSheet(oldH);
+  });
+}
+// the app frames the map itself until the user pans or zooms
+let autoFit = false, userMoved = false;
+function fit(bounds, opts, animate) {
+  autoFit = true; userMoved = false;
+  animate ? map.flyToBounds(bounds, { ...opts, duration: 0.6 }) : map.fitBounds(bounds, opts);
 }
 function showRegion(animate = true) {
-  const opts = { paddingTopLeft: [10, 10], paddingBottomRight: [10, 10 + sheetHeight()] };
-  animate ? map.flyToBounds(geoLayer.getBounds(), { ...opts, duration: 0.6 }) : map.fitBounds(geoLayer.getBounds(), opts);
+  fit(geoLayer.getBounds(), { paddingTopLeft: [10, 10], paddingBottomRight: [10, 10 + sheetHeight()] }, animate);
 }
 function zoomTo(id) {
   geoLayer.eachLayer((l) => {
     if (l.feature.properties.id !== id) return;
-    map.flyToBounds(l.getBounds(), { paddingTopLeft: [30, 30], paddingBottomRight: [30, 30 + sheetHeight()], maxZoom: 11, duration: 0.6 });
+    fit(l.getBounds(), { paddingTopLeft: [30, 30], paddingBottomRight: [30, 30 + sheetHeight()], maxZoom: 11 }, true);
   });
+}
+/** After the sheet changes height: frame the basin again, or keep the same spot centred. */
+function refitAfterSheet(oldH) {
+  if (!userMoved) return state.selected ? zoomTo(state.selected) : showRegion();
+  map.panBy([0, (sheetHeight() - oldH) / 2]);
 }
 
 // point in polygon for geolocation
@@ -620,7 +705,7 @@ function select(id, { zoom = true } = {}) {
   if ((id || null) !== state.selected) state.water = null;
   state.selected = id || null;
   writeHash(); render(); refreshMap();
-  if (state.selected) document.body.classList.add("panel-open");
+  if (state.selected) setSheet("full");
   if (state.selected && zoom) zoomTo(state.selected);
 }
 function setSpecies(id) {
@@ -651,7 +736,7 @@ function bindControls() {
   $("#species-clear").addEventListener("click", () => setSpecies(null));
   $("#locate").addEventListener("click", locate);
   $("#home-link").addEventListener("click", (e) => { e.preventDefault(); select(null); showRegion(); });
-  $("#panel-toggle").addEventListener("click", () => document.body.classList.toggle("panel-open"));
+  initSheet();
   window.addEventListener("hashchange", () => { readHash(); syncInputs(); render(); refreshMap(); });
 }
 function syncInputs() {
@@ -677,7 +762,7 @@ async function boot() {
   bindControls();
   syncInputs();
   render();
-  if (state.selected) { document.body.classList.add("panel-open"); zoomTo(state.selected); }
+  if (state.selected) { setSheet("full"); zoomTo(state.selected); }
   else if (sheetHeight()) showRegion(false);
 }
 boot();

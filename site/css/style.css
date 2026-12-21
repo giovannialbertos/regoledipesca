@@ -151,13 +151,16 @@ p.badge { display: block; white-space: normal; padding: 6px 10px; border-radius:
     box-shadow: 0 -4px 16px rgb(0 0 0 / .15); transition: height .2s ease;
   }
   body.panel-open .panel { height: 78%; }
+  body.panel-min .panel { height: 76px; }
+  body.panel-min .panel-body { overflow: hidden; }
   /* keep legend and attribution above the bottom sheet */
   .leaflet-bottom { bottom: 38%; transition: bottom .2s ease; }
   body.panel-open .leaflet-bottom { bottom: 78%; }
+  body.panel-min .leaflet-bottom { bottom: 76px; }
   body.panel-open .leaflet-bottom.leaflet-left { display: none; }
   .legend { font-size: 11px; line-height: 1.5; padding: 6px 8px; }
   .panel-handle {
-    display: block; flex: none; height: 22px; border: 0; background: none; cursor: pointer; position: relative;
+    display: block; flex: none; height: 26px; touch-action: none; border: 0; background: none; cursor: pointer; position: relative;
   }
   .panel-handle::after {
     content: ""; position: absolute; left: 50%; top: 8px; width: 44px; height: 5px; margin-left: -22px;
