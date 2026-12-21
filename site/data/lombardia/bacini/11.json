@@ -1,0 +1,907 @@
+{
+ "id": 11,
+ "name": "Valle Trompia, Valle Sabbia e Benaco",
+ "updated": "2026",
+ "pdf": "Prontuario bacino 11 - Valle Trompia Valle Sabbia e Benaco (2026).pdf",
+ "authority": {
+  "name": "Struttura Agricoltura, Foreste, Caccia e Pesca (AFCP) Brescia",
+  "email": "agricolturabrescia@pec.regione.lombardia.it",
+  "phone": "030 3462305 / 345 / 361 / 317",
+  "address": "Via Dalmazia 92/94, Brescia (lun–ven 9.00–12.30)"
+ },
+ "territory": {
+  "page": 4,
+  "text": "Fiume Mella e affluenti, Torrente Caffaro prelacuale e affluenti, Fiume Chiese sublacuale e affluenti, Lago d'Idro, Torrente Toscolano dalla sorgente al Garda e affluenti, Lago di Valvestino e la sponda lombarda del Lago di Garda (Benaco), regolata dal Regolamento Regionale n. 4 del 3.10.2024."
+ },
+ "license": {
+  "page": 5,
+  "text": "Basta la licenza regionale di tipo B (vedi sopra), anche per turisti e stranieri. Chi pesca con attrezzi diversi dalla canna (quadrato, tirlindana, fiocina) deve sempre avere la licenza.\nPesca subacquea nel Garda: solo maggiorenni con licenza A o B."
+ },
+ "classification": {
+  "page": 5,
+  "groups": [
+   {
+    "type": "A",
+    "label": "Acque di tipo A",
+    "items": [
+     "Lago di Garda",
+     "Lago d'Idro"
+    ]
+   },
+   {
+    "type": "B",
+    "label": "Acque di tipo B (a salmonidi)",
+    "items": [
+     "Fiume Mella e affluenti fino a Sarezzo (compresa la confluenza del T. Redocla)",
+     "Fiume Caffaro e affluenti",
+     "Fiume Chiese fino a Vobarno e i suoi affluenti fino a Gavardo",
+     "Affluenti del Garda a monte di Salò (escluso il Lago di Valvestino)"
+    ]
+   },
+   {
+    "type": "C",
+    "label": "Acque di tipo C",
+    "items": [
+     "Tutte le altre acque, compreso il Lago di Valvestino"
+    ]
+   }
+  ],
+  "notes": []
+ },
+ "boat": {
+  "page": 6,
+  "text": "Lago d'Idro: natante ancorato o in movimento e belly boat (salvo divieti di sicurezza e navigazione); nella parte nord (Comune di Bagolino) vietata la pesca da natante entro 30 m dalla riva e davanti alla foce del Chiese. Altre acque: natante solo se appoggiato con un'estremità alla riva.\nLago di Garda: il natante in pesca deve stare ad almeno 100 m da attrezzi fissi e impianti ittiogenici e 50 m da attrezzi segnalati da galleggianti."
+ },
+ "closures": {
+  "page": 6,
+  "notes": [
+   "Nel bacino i divieti decorrono da un'ora dopo il tramonto del giorno di inizio a un'ora prima dell'alba del giorno di fine; nel Lago di Garda dalle ore 12 del primo giorno alle ore 12 dell'ultimo.",
+   "Lago d'Idro, Comune di Bagolino: per la pesca da natante la chiusura dura fino all'ultima domenica di marzo.",
+   "Nelle acque di tipo B la trota lacustre è sempre protetta."
+  ],
+  "groups": [
+   {
+    "scope": "Lago d'Idro (esclusa la parte nel Comune di Bagolino)",
+    "rows": [
+     {
+      "species": "Agone",
+      "from": "15 maggio",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Anguilla",
+      "from": "1 gennaio",
+      "to": "31 dicembre",
+      "note": "nel 2026 vietata tutto l'anno (D.M. 4 marzo 2026); negli anni normali divieto 1 ott–31 dic"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Carpa",
+      "from": "20 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Cavedano",
+      "from": "15 maggio",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Coregone",
+      "from": "1 dicembre",
+      "to": "15 gennaio"
+     },
+     {
+      "species": "Luccio",
+      "from": "1 marzo",
+      "to": "15 aprile"
+     },
+     {
+      "species": "Persico reale",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Persico trota",
+      "from": "1 maggio",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Salmerino alpino",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     },
+     {
+      "species": "Tinca",
+      "from": "20 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Trota fario, Trota lacustre e Trota marmorata",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     }
+    ]
+   },
+   {
+    "scope": "Lago d'Idro, parte nel Comune di Bagolino",
+    "rows": [
+     {
+      "species": "Tutte le specie",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio",
+      "note": "stagione di pesca chiusa"
+     },
+     {
+      "species": "Agone",
+      "from": "15 maggio",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Anguilla",
+      "from": "1 gennaio",
+      "to": "31 dicembre",
+      "note": "nel 2026 vietata tutto l'anno (D.M. 4 marzo 2026); negli anni normali divieto 1 ott–31 dic"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Carpa",
+      "from": "20 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Cavedano",
+      "from": "15 maggio",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Coregone",
+      "from": "1 dicembre",
+      "to": "15 gennaio"
+     },
+     {
+      "species": "Luccio",
+      "from": "1 marzo",
+      "to": "15 aprile"
+     },
+     {
+      "species": "Persico reale",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Persico trota",
+      "from": "1 maggio",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Salmerino alpino",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     },
+     {
+      "species": "Tinca",
+      "from": "20 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Trota fario, Trota lacustre e Trota marmorata",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     }
+    ]
+   },
+   {
+    "scope": "Acque di tipo B (alto Mella, Caffaro, alto Chiese, affluenti del Garda a monte di Salò)",
+    "rows": [
+     {
+      "species": "Tutte le specie",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio",
+      "note": "stagione di pesca chiusa"
+     },
+     {
+      "species": "Agone",
+      "from": "15 maggio",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Anguilla",
+      "from": "1 gennaio",
+      "to": "31 dicembre",
+      "note": "nel 2026 vietata tutto l'anno (D.M. 4 marzo 2026); negli anni normali divieto 1 ott–31 dic"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Carpa",
+      "from": "15 aprile",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Cavedano",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Coregone",
+      "from": "1 dicembre",
+      "to": "15 gennaio"
+     },
+     {
+      "species": "Luccio",
+      "from": "1 febbraio",
+      "to": "15 aprile"
+     },
+     {
+      "species": "Persico reale",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Persico trota",
+      "from": "15 aprile",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Salmerino alpino",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     },
+     {
+      "species": "Tinca",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Vairone",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Trota lacustre",
+      "always": true
+     }
+    ]
+   },
+   {
+    "scope": "Chiese tra Vobarno e Gavardo e Lago di Valvestino",
+    "rows": [
+     {
+      "species": "Tutte le specie",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio",
+      "note": "stagione di pesca chiusa"
+     },
+     {
+      "species": "Agone",
+      "from": "15 maggio",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Anguilla",
+      "from": "1 gennaio",
+      "to": "31 dicembre",
+      "note": "nel 2026 vietata tutto l'anno (D.M. 4 marzo 2026); negli anni normali divieto 1 ott–31 dic"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Carpa",
+      "from": "15 aprile",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Cavedano",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Coregone",
+      "from": "1 dicembre",
+      "to": "15 gennaio"
+     },
+     {
+      "species": "Luccio",
+      "from": "1 febbraio",
+      "to": "15 aprile"
+     },
+     {
+      "species": "Persico reale",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Persico trota",
+      "from": "15 aprile",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Salmerino alpino",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     },
+     {
+      "species": "Tinca",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Vairone",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Trota fario, Trota lacustre e Trota marmorata",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     }
+    ]
+   },
+   {
+    "scope": "Altre acque di tipo C",
+    "rows": [
+     {
+      "species": "Agone",
+      "from": "15 maggio",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Anguilla",
+      "from": "1 gennaio",
+      "to": "31 dicembre",
+      "note": "nel 2026 vietata tutto l'anno (D.M. 4 marzo 2026); negli anni normali divieto 1 ott–31 dic"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Carpa",
+      "from": "15 aprile",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Cavedano",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Coregone",
+      "from": "1 dicembre",
+      "to": "15 gennaio"
+     },
+     {
+      "species": "Luccio",
+      "from": "1 febbraio",
+      "to": "15 aprile"
+     },
+     {
+      "species": "Persico reale",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Persico trota",
+      "from": "15 aprile",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Salmerino alpino",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     },
+     {
+      "species": "Tinca",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Vairone",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Trota fario, Trota lacustre e Trota marmorata",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     }
+    ]
+   },
+   {
+    "scope": "Lago di Garda",
+    "note": "Regolamento Regionale n. 4/2024. Vietato pescare esemplari di qualsiasi specie sotto i 5 cm.",
+    "rows": [
+     {
+      "species": "Agone",
+      "from": "1 giugno",
+      "to": "5 giugno"
+     },
+     {
+      "species": "Agone",
+      "from": "20 giugno",
+      "to": "24 giugno"
+     },
+     {
+      "species": "Agone",
+      "from": "1 luglio",
+      "to": "5 luglio"
+     },
+     {
+      "species": "Agone",
+      "from": "15 luglio",
+      "to": "19 luglio",
+      "note": "dal 1 giugno al 1 agosto inoltre vietato dalle 12 del lunedì alle 12 del martedì e dalle 12 del mercoledì alle 12 del giovedì"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Carpa",
+      "from": "10 giugno",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Cavedano",
+      "from": "1 maggio",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Coregone lavarello",
+      "from": "1 dicembre",
+      "to": "31 gennaio"
+     },
+     {
+      "species": "Luccio",
+      "from": "22 febbraio",
+      "to": "15 aprile"
+     },
+     {
+      "species": "Persico reale",
+      "from": "1 aprile",
+      "to": "15 maggio"
+     },
+     {
+      "species": "Persico trota",
+      "from": "1 maggio",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Tinca",
+      "from": "10 giugno",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Trota (tutte le specie)",
+      "from": "15 ottobre",
+      "to": "15 gennaio"
+     },
+     {
+      "species": "Alborella e Anguilla",
+      "always": true
+     },
+     {
+      "species": "Gambero di fiume",
+      "always": true
+     }
+    ]
+   }
+  ]
+ },
+ "protected": {
+  "page": 8,
+  "species": [
+   "Storione comune",
+   "Storione ladano",
+   "Storione cobice",
+   "Alborella",
+   "Barbo canino",
+   "Cobite comune",
+   "Cobite mascherato",
+   "Ghiozzo padano",
+   "Lasca",
+   "Lampreda padana",
+   "Panzarolo",
+   "Scazzone",
+   "Pigo",
+   "Savetta",
+   "Spinarello",
+   "Temolo",
+   "Triotto",
+   "Carpione"
+  ],
+  "notes": [
+   "Nelle acque di tipo B è vietata anche la pesca della trota lacustre.",
+   "Nel Lago di Garda sono sempre protetti anche Anguilla, Carpione e gambero di fiume (le specie alloctone di gambero si possono pescare senza limiti).",
+   "Le catture accidentali di storioni vanno segnalate alla Struttura AFCP competente."
+  ]
+ },
+ "sizes": {
+  "page": 7,
+  "notes": [
+   "Lunghezza misurata dall'apice del muso all'estremità della pinna caudale."
+  ],
+  "groups": [
+   {
+    "scope": "Lago d'Idro",
+    "rows": [
+     {
+      "species": "Agone",
+      "cm": 15
+     },
+     {
+      "species": "Barbo comune",
+      "cm": 30
+     },
+     {
+      "species": "Carpa",
+      "cm": 30
+     },
+     {
+      "species": "Cavedano",
+      "cm": 25
+     },
+     {
+      "species": "Coregone",
+      "cm": 30
+     },
+     {
+      "species": "Luccio",
+      "cm": 60
+     },
+     {
+      "species": "Persico reale",
+      "cm": 18
+     },
+     {
+      "species": "Persico trota",
+      "cm": 30
+     },
+     {
+      "species": "Salmerino alpino",
+      "cm": 30
+     },
+     {
+      "species": "Tinca",
+      "cm": 30
+     },
+     {
+      "species": "Trota fario",
+      "cm": 40
+     },
+     {
+      "species": "Trota lacustre",
+      "cm": 40
+     },
+     {
+      "species": "Trota marmorata (e ibridi)",
+      "cm": 40
+     },
+     {
+      "species": "Trota iridea",
+      "cm": 18
+     }
+    ]
+   },
+   {
+    "scope": "Altre acque (tipo B e C)",
+    "rows": [
+     {
+      "species": "Agone",
+      "cm": 15
+     },
+     {
+      "species": "Barbo comune",
+      "cm": 30
+     },
+     {
+      "species": "Carpa",
+      "cm": 35
+     },
+     {
+      "species": "Cavedano",
+      "cm": 30
+     },
+     {
+      "species": "Coregone",
+      "cm": 30
+     },
+     {
+      "species": "Luccio",
+      "cm": 60
+     },
+     {
+      "species": "Persico reale",
+      "cm": 20
+     },
+     {
+      "species": "Persico trota",
+      "cm": 30
+     },
+     {
+      "species": "Salmerino alpino",
+      "cm": 22
+     },
+     {
+      "species": "Tinca",
+      "cm": 35
+     },
+     {
+      "species": "Trota fario",
+      "cm": 25,
+      "note": "22 cm nelle gare nei campi fissi"
+     },
+     {
+      "species": "Trota lacustre",
+      "cm": 22,
+      "note": "solo acque di tipo C"
+     },
+     {
+      "species": "Trota marmorata (e ibridi)",
+      "cm": 40
+     }
+    ]
+   },
+   {
+    "scope": "Lago di Garda",
+    "rows": [
+     {
+      "species": "Agone",
+      "cm": 15
+     },
+     {
+      "species": "Barbo comune",
+      "cm": 30
+     },
+     {
+      "species": "Carpa",
+      "cm": 45
+     },
+     {
+      "species": "Cavedano",
+      "cm": 30
+     },
+     {
+      "species": "Coregone lavarello",
+      "cm": 30
+     },
+     {
+      "species": "Luccio",
+      "cm": 60
+     },
+     {
+      "species": "Persico reale",
+      "cm": 18
+     },
+     {
+      "species": "Persico trota",
+      "cm": 30
+     },
+     {
+      "species": "Tinca",
+      "cm": 35
+     },
+     {
+      "species": "Trota (tutte le specie)",
+      "cm": 40
+     }
+    ]
+   }
+  ]
+ },
+ "limits": {
+  "page": 8,
+  "notes": [
+   "I limiti non si applicano a gare e manifestazioni.",
+   "Raggiunti i limiti bisogna smettere di pescare; il limite di peso può essere superato con l'ultimo esemplare catturato."
+  ],
+  "groups": [
+   {
+    "scope": "Lago d'Idro e altre acque",
+    "rows": [
+     {
+      "species": "Coregone",
+      "limit": "10 capi"
+     },
+     {
+      "species": "Luccio",
+      "limit": "2 capi"
+     },
+     {
+      "species": "Salmonidi (trote e salmerini, esclusi i coregoni)",
+      "limit": "4 capi, di cui al massimo 1 trota lacustre (non nelle acque B) e 1 trota marmorata o ibrido"
+     },
+     {
+      "species": "Vairone, Gobione e Sanguinerola",
+      "limit": "1 kg complessivo"
+     },
+     {
+      "species": "Peso complessivo",
+      "limit": "5 kg di pesce"
+     }
+    ]
+   },
+   {
+    "scope": "Lago di Garda",
+    "rows": [
+     {
+      "species": "Coregone lavarello",
+      "limit": "10 capi"
+     },
+     {
+      "species": "Trota (tutte le specie)",
+      "limit": "3 capi"
+     },
+     {
+      "species": "Luccio",
+      "limit": "2 capi"
+     },
+     {
+      "species": "Persico reale",
+      "limit": "20 capi"
+     },
+     {
+      "species": "Agone",
+      "limit": "40 capi"
+     },
+     {
+      "species": "Peso complessivo",
+      "limit": "5 kg di pesce (escluso il siluro)"
+     }
+    ]
+   }
+  ]
+ },
+ "invasive": {
+  "page": 8,
+  "species": [
+   "Abramide",
+   "Blicca",
+   "Carassio",
+   "Carassio dorato",
+   "Pseudorasbora",
+   "Rodeo",
+   "Gardon",
+   "Barbo esotico",
+   "Aspio",
+   "Pesce gatto",
+   "Pesce siluro",
+   "Acerina"
+  ],
+  "notes": [
+   "Specie alloctone dannose: i limiti non si applicano, non possono essere rimesse in acqua e devono essere soppresse."
+  ]
+ },
+ "rules": [
+  {
+   "title": "Tempi e orari di pesca",
+   "page": 6,
+   "text": "Acque di tipo B, Chiese tra Vobarno e Gavardo, Lago di Valvestino e Lago d'Idro nel Comune di Bagolino: chiuso dalla prima domenica di ottobre (un'ora dopo il tramonto) all'ultima domenica di febbraio (un'ora prima dell'alba). Altrove si pesca tutto l'anno rispettando i divieti per specie.\nOrario: da un'ora prima dell'alba a un'ora dopo il tramonto. Pesca notturna solo nel Lago d'Idro e nelle acque di tipo C, a carpfishing (max 3 canne a Idro, 2 nelle acque C) o al siluro."
+  },
+  {
+   "title": "Zone di pesca invernale",
+   "page": 11,
+   "text": "- Mella a Gardone Val Trompia, dal ponte romano di Inzino alla loc. Corona (2.154 m, campo gara fisso).\n- Chiese a Sabbio Chiese, tratto a mosca dall'isolotto a valle di Pavone alla loc. Fornaci (1.340 m): no-kill a piede asciutto dal 1 novembre all'ultima domenica di febbraio."
+  },
+  {
+   "title": "Posto di pesca",
+   "page": 9,
+   "text": "Chi arriva per primo può chiedere che gli altri pescatori si mettano ad almeno 10 metri, in tutte le direzioni."
+  },
+  {
+   "title": "Attrezzi",
+   "page": 9,
+   "text": "- Lago d'Idro: fino a 3 canne con 5 ami ciascuna; tirlindana e timoniera con max 10 ami.\n- Acque di tipo B: una sola canna con massimo 3 esche.\n- Acque di tipo C: fino a 3 canne con 5 ami ciascuna; bilancia (maglia ≥ 10 mm, palo max 10 m, solo di giorno da riva a piede asciutto, a 15 m da altre bilance, vietata dal 1 maggio al 30 giugno).\nIn tutte le acque B e C vietato tutto l'anno il piombo terminale (camolera)."
+  },
+  {
+   "title": "Esche e pasture",
+   "page": 10,
+   "text": "- Lago d'Idro: pesce vivo solo scardola e vairone; max 500 g di larve di mosca carnaria.\n- Acque di tipo B: vietati larve di mosca carnaria, pasturazione e pesce vivo.\n- Acque di tipo C: max 500 g di larve di mosca carnaria e 2,5 kg di esche e pasture (asciutte); pesce vivo solo scardola e vairone; durante il divieto della carpa vietati boiles, pellet e mais. Vietato pasturare nel Lago di Valvestino e nel Chiese da Vobarno a Bettoletto (Bedizzole); vietata la mosca carnaria nel Chiese a Vobarno (fino alla galleria vecchia), a Gavardo (loc. Molino – ponte del centro) e a Villanuova sul Clisi (escluso il campo gara)."
+  },
+  {
+   "title": "Lago di Garda: attrezzi",
+   "page": 15,
+   "text": "- Fino a 3 canne con un totale di 6 ami; durante il divieto dell'agone vietata l'amettiera (camolera) per agoni.\n- Coregone: massimo 2 canne con 10 ami in tutto; amettiera per coregoni vietata dal 1 dicembre al 31 gennaio e sempre a traina.\n- Tirlindana (cavedano, trota, luccio): filo max 80 m con max 6 braccioli (3 dal 15 ottobre al 15 gennaio, e solo su fondali sotto i 30 m); max 3 tirlindane per barca.\n- Filagnino: un filo max 50 m con un'esca, per cavedano e luccio.\n- Durante il divieto del luccio vietate traina e tirlindana entro 300 m dalla riva a nord della linea Punta San Vigilio – Punta di Manerba ed entro 500 m a sud, e comunque su fondali sotto i 30 m."
+  },
+  {
+   "title": "Lago di Garda: esche, pasture e orari",
+   "page": 16,
+   "text": "Vietati sangue solido e interiora. Pesce vivo (min 5 cm) solo alborella, triotto, scardola, vairone, sanguinerola, escluso dal 1 gennaio al 15 aprile; con pesce vivo o morto obbligatorio il cavetto d'acciaio di almeno 20 cm.\nMax 1 kg di larve di mosca carnaria e 2 kg di pastura in tutto; dal 1 giugno al 30 settembre, dalle 9 alle 19, solo 1 kg di pastura vegetale e 100 g di esche naturali.\nOrario: da un'ora prima dell'alba a un'ora dopo il tramonto; agone fino alle 21.30 nei giorni consentiti di giugno e luglio; di notte solo da riva per siluro, ciprinidi e bottatrice."
+  },
+  {
+   "title": "Lago di Garda: pesca subacquea",
+   "page": 16,
+   "text": "Solo maggiorenni con licenza A o B, in apnea, con fucile ad arpione (max 5 punte), dall'alba al tramonto, con boa a bandiera rossa con striscia bianca, entro 50 m da essa. Zone ammesse: da Limone a Gargnano (60 m dalla riva), Toscolano – Gargnano (60 m), Portese – Desenzano (1 km), Desenzano – Sirmione (1,5 km, fascia di rispetto 100 m, divieto dal 20 maggio al 20 giugno fino a Porto Sirmione 2), Sirmione – Lugana (1,5 km, fascia 200 m, divieto dal 20 maggio al 20 giugno da Porto Galeazzi a Punta Grò). Distanze minime da canneti, porti, zone di tutela e balneazione."
+  },
+  {
+   "title": "Taglio della pinna caudale",
+   "page": 9,
+   "text": "Ai pesci trattenuti va reciso il lobo inferiore della pinna caudale prima di riprendere a pescare: trote, lucci, coregoni, persico reale, salmerini, temoli e siluri."
+  }
+ ],
+ "prohibitions": {
+  "page": 12,
+  "items": [
+   "Esplosivi, corrente elettrica, sostanze che stordiscono o uccidono i pesci",
+   "Usare l'ecoscandaglio",
+   "Pescare dai ponti nelle acque di tipo B",
+   "Reti o attrezzi che occupano più di un terzo della larghezza del corpo idrico",
+   "Usare il guadino se non per recuperare il pesce già allamato",
+   "Pescare a strappo o con le mani",
+   "Prosciugare, deviare o ingombrare i corsi d'acqua, smuovere il fondo; pescare in asciutta completa",
+   "Pasturare con sangue o sostanze chimiche; usare sangue solido come esca",
+   "Usare fonti luminose; pescare attraverso il ghiaccio; manovrare paratie",
+   "Reti o attrezzi (esclusa la lenza) a meno di 40 m da scale di risalita, opere trasversali delle centrali, cascate e ponti",
+   "Abbandonare esche, pesce, attrezzi o rifiuti; detenere attrezzi non consentiti",
+   "Commerciare il pescato",
+   "Lago di Garda: pescare a meno di 100 m dagli impianti ittiogenici (vale anche per esca e attrezzo)",
+   "Lago di Garda: estirpare canneti ed erbe, smuovere il fondo; apporre cartelli sulla pesca senza autorizzazione"
+  ]
+ },
+ "zones": [
+  {
+   "kind": "protection",
+   "title": "Zone di protezione e ripopolamento (divieto assoluto)",
+   "page": 11,
+   "text": "Tratti segnalati sul posto (il prontuario indica corso d'acqua, comune e lunghezza).",
+   "items": [
+    "Bondo a Tremosine (1.104 m); Valle delle Raseghe a Tignale (2.830 m)",
+    "Sace (1.190 m) e Melga (576 m) a Bagolino",
+    "Bavorgo a Collio (505 m); Mella a Tavernole (682 m); Biogno a Marcheno (2.037 m)",
+    "Toscolano a Valvestino (1.031 m); Re a Pertica Alta (512 m)",
+    "Vrenda a Casto–Lodrino (3.091 m); Nozza a Casto (871 m); Gorgone a Vestone (1.250 m)",
+    "Trinolo a Sabbio Chiese–Provaglio Val Sabbia (3.268 m); Agna a Vobarno (1.755 m)",
+    "Seriola Molini a Monticelli Brusati (1.107 m); Canale Seriola a Villanuova sul Clisi (1.003 m)"
+   ]
+  },
+  {
+   "kind": "protection",
+   "title": "Lago di Garda: zone di tutela ittica",
+   "page": 16,
+   "text": "Dal 1 febbraio al 30 aprile vietata la pesca da riva fino a 20 m di profondità: da Punta San Sivino (Manerba) alla loc. Rocchetta (Padenghe) e dal porticciolo «la zattera» di Rivoltella (Desenzano) a Villa dei Pioppi (Sirmione)."
+  },
+  {
+   "kind": "nokill",
+   "title": "Zone no-kill",
+   "page": 12,
+   "text": "Rilascio immediato del pescato, ami singoli senza ardiglione (anche a spinning); a mosca solo coda di topo con max 3 mosche. Prima di pescare va depositato il pesce catturato altrove.",
+   "items": [
+    "Chiese a Sabbio Chiese: mosca",
+    "Chiese a Bedizzole: tutte le esche",
+    "Toscolano a Toscolano: artificiali",
+    "Chiese a Vestone: artificiali"
+   ]
+  },
+  {
+   "kind": "winter",
+   "title": "Zone di pesca invernale",
+   "page": 11,
+   "items": [
+    "Mella a Gardone Val Trompia: dal ponte romano di Inzino alla loc. Corona (2.154 m)",
+    "Chiese a Sabbio Chiese (tratto a mosca, isolotto a valle di Pavone – loc. Fornaci, 1.340 m): no-kill a piede asciutto dal 1 novembre all'ultima domenica di febbraio"
+   ]
+  },
+  {
+   "kind": "competition",
+   "title": "Campi gara fissi",
+   "page": 10,
+   "text": "Mella a Collio, Bovegno, Pezzaze, Tavernole–Marcheno, Gardone V.T., Sarezzo; Caffaro a Bagolino; Chiese a Sabbio Chiese, Vobarno, Gavardo–Villanuova, Gavardo, Calcinato; Naviglio Grande Bresciano (Gavardo–Rezzato); Vrenda a Sabbio Chiese."
+  }
+ ]
+}

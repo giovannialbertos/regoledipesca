@@ -1,0 +1,214 @@
+{
+  "id": 1,
+  "name": "Oltrepò Pavese",
+  "updated": "2026",
+  "pdf": "Prontuario bacino 1 - Oltrepò Pavese (2026).pdf",
+  "authority": {
+    "name": "AFCP Pavia (Agricoltura, Foreste, Caccia e Pesca)",
+    "email": "agricolturapavialodi@pec.regione.lombardia.it"
+  },
+  "territory": {
+    "page": 1,
+    "text": "Delimitato a nord dall'argine maestro in sponda destra del Po; a est, ovest e sud dal confine con Emilia-Romagna e Piemonte. Comprende, con affluenti e subaffluenti, i torrenti Scrivia, Curone, Staffora, Luria, Ghiaie di Montalto, Ghiaie di Borgoratto, Coppa, Scuropasso, Versa, Bardonezza, Tidone (tratto regionale), il fiume Trebbia (tratto regionale) e rogge e canali del reticolo irriguo provinciale."
+  },
+  "classification": {
+    "page": 3,
+    "groups": [
+      {
+        "type": "B",
+        "label": "Acque di tipo B",
+        "items": [
+          "Torrente Tidone: dalle origini alla traversa di Le Moline, con affluenti e subaffluenti",
+          "Torrente Morcione: tutto il corso, con affluenti e subaffluenti",
+          "Torrente Staffora: dalle origini al ponte di Varzi, con affluenti e subaffluenti",
+          "Torrente Lella: tutto il corso, con affluenti e subaffluenti",
+          "Torrente Nizza: dalle origini al ponte di Molino Cassano, con affluenti e subaffluenti",
+          "Rio Reponte Inferiore: tutto il corso",
+          "Torrente Crenna: tutto il corso",
+          "Rio Lazzuola: tutto il corso",
+          "Torrente Avagnone: tutto il corso, con affluenti e subaffluenti",
+          "Fiume Trebbia: tutto il tratto regionale"
+        ]
+      },
+      { "type": "C", "label": "Acque di tipo C", "items": ["Tutte le restanti acque del bacino"] }
+    ]
+  },
+  "boat": { "page": 4, "text": "La pesca da natante non è consentita nelle acque del bacino." },
+  "closures": {
+    "page": 4,
+    "groups": [
+      {
+        "scope": "Acque di tipo B",
+        "rows": [{ "species": "Tutte le specie", "from": "prima domenica di ottobre", "to": "ultima domenica di febbraio" }]
+      },
+      {
+        "scope": "Acque di tipo C",
+        "rows": [
+          { "species": "Barbo", "from": "1 maggio", "to": "30 giugno" },
+          { "species": "Carpa", "from": "15 aprile", "to": "15 giugno" },
+          { "species": "Cavedano", "from": "1 maggio", "to": "30 giugno" },
+          { "species": "Lucioperca", "from": "1 aprile", "to": "31 maggio" },
+          { "species": "Luccio", "from": "1 gennaio", "to": "15 aprile" },
+          { "species": "Pesce persico", "from": "1 aprile", "to": "31 maggio" },
+          { "species": "Persico trota", "from": "15 aprile", "to": "15 giugno" },
+          { "species": "Pigo", "from": "1 aprile", "to": "31 maggio" },
+          { "species": "Tinca", "from": "1 maggio", "to": "30 giugno" },
+          { "species": "Triotto", "from": "1 maggio", "to": "30 giugno" },
+          { "species": "Trota fario", "from": "prima domenica di ottobre", "to": "ultima domenica di febbraio" },
+          { "species": "Vairone", "from": "1 aprile", "to": "31 maggio" }
+        ]
+      }
+    ]
+  },
+  "protected": {
+    "page": 4,
+    "species": ["Alborella", "Anguilla", "Barbo canino", "Cagnetta", "Cobite comune", "Cobite barbatello", "Cobite mascherato", "Ghiozzo padano", "Lampreda padana", "Lasca", "Panzarolo", "Savetta", "Scazzone", "Spinarello", "Temolo", "Trota marmorata"],
+    "notes": [
+      "Specie sempre protette in tutte le acque (tipo B e C). Anguilla: D.M. 0107712 del 4 marzo 2026.",
+      "Storione comune, cobice e ladano catturati accidentalmente vanno rilasciati subito e segnalati all'AFCP di Pavia."
+    ]
+  },
+  "sizes": {
+    "page": 5,
+    "notes": ["Lunghezza misurata dall'apice del muso all'estremità della pinna caudale."],
+    "groups": [
+      {
+        "rows": [
+          { "species": "Barbo", "cm": 30 },
+          { "species": "Carpa", "cm": 35 },
+          { "species": "Cavedano", "cm": 30 },
+          { "species": "Lucioperca", "cm": 35 },
+          { "species": "Luccio", "cm": 60 },
+          { "species": "Pesce persico", "cm": 20 },
+          { "species": "Persico trota", "cm": 30 },
+          { "species": "Pigo", "cm": 40 },
+          { "species": "Tinca", "cm": 35 },
+          { "species": "Trota fario", "cm": 22 }
+        ]
+      }
+    ]
+  },
+  "limits": {
+    "page": 5,
+    "notes": [
+      "I limiti non si applicano a gare e manifestazioni di pesca.",
+      "Il limite di peso può essere superato con la cattura di un ultimo esemplare di grosse dimensioni.",
+      "Raggiunti i limiti bisogna smettere di pescare."
+    ],
+    "groups": [
+      {
+        "rows": [
+          { "species": "Salmonidi (Trota fario)", "limit": "6 capi" },
+          { "species": "Luccio", "limit": "2 capi" },
+          { "species": "Pesce persico", "limit": "3 capi" },
+          { "species": "Triotto", "limit": "500 g" },
+          { "species": "Vairone", "limit": "500 g" },
+          { "species": "Peso complessivo (comprese le specie sopra)", "limit": "5 kg" }
+        ]
+      }
+    ]
+  },
+  "invasive": {
+    "page": 5,
+    "species": ["Abramide (Breme)", "Blicca", "Carassio", "Carassio dorato", "Pseudorasbora", "Rodeo amaro", "Gardon (Rutilo)", "Barbo esotico", "Aspio", "Pesce gatto (tutte le specie)", "Pesce siluro", "Acerina"],
+    "notes": ["Specie alloctone dannose: non hanno limiti di cattura, non possono essere rimesse in acqua e devono essere soppresse."]
+  },
+  "rules": [
+    {
+      "title": "Posto di pesca",
+      "page": 6,
+      "text": "Il posto spetta al primo pescatore arrivato, che può chiedere agli altri di stare ad almeno 10 metri, in tutte le direzioni."
+    },
+    {
+      "title": "Attrezzi consentiti",
+      "page": 6,
+      "text": "### Acque di tipo B\n- Una sola canna per pescatore, con o senza mulinello, con al massimo due esche naturali o artificiali.\n### Acque di tipo C\n- Canna-lenza con o senza mulinello, massimo 5 ami o altre esche singole; massimo 3 canne per pescatore.\n- Bilancia o bilancella: maglia non inferiore a 10 mm; manovrata solo a mano con palo di massimo 10 m (ammessa la carrucola, vietate funi che attraversano il corpo idrico e impianti fissi, salvo la forcella); solo di giorno, da riva, a piede asciutto, in senso verticale; ad almeno 15 m da un'altra bilancia (anche tra rive opposte); vietata dal 1 maggio al 30 giugno e dove occupa più di un terzo della larghezza dello specchio d'acqua.\n- Il raffio è ammesso solo per recuperare un siluro già allamato."
+    },
+    {
+      "title": "Esche e pasture",
+      "page": 6,
+      "text": "### Acque di tipo B\n- Vietato usare o detenere larve di mosca carnaria.\n- Vietato pasturare in qualsiasi forma.\n### Acque di tipo C\n- Massimo 500 g di larve di mosca carnaria e complessivi 2,5 kg di esche e pasture pronte all'uso al giorno (pastura asciutta; il doppio se bagnata).\n- Durante il divieto della carpa sono vietati boiles, pellets e mais.\n- Questi limiti non valgono in gare e manifestazioni."
+    },
+    {
+      "title": "Pesce vivo",
+      "page": 7,
+      "text": "Non è mai consentito l'uso di pesci vivi come esca."
+    },
+    {
+      "title": "Pesca notturna",
+      "page": 7,
+      "text": "- Sempre vietata in tutte le acque a sud della SS 10 «Padana Inferiore».\n- Nelle restanti acque di tipo C è consentita solo con canna, massimo tre ami, esclusivamente da riva.\n- Di notte si possono trattenere solo: Anguilla (1 esemplare), Bottatrice e Carpa.\n- È obbligatorio trattenere le specie alloctone: Siluro, Carpa erbivora, Abramide, Blicca, Carassio, Pseudorasbora, Tilapia, Alborella europea (Alburno), Barbo europeo, Persico sole, Aspio, Rodeo amaro, Rutilo, Misgurno, Pesce gatto (tutte le specie), Acerina, Gambusia.\n- Tutti gli altri esemplari vanno rilasciati subito."
+    }
+  ],
+  "prohibitions": {
+    "page": 7,
+    "items": [
+      "Pescare con esplosivi, corrente elettrica o sostanze che stordiscono o uccidono i pesci",
+      "Collocare reti o attrezzi che occupino più di un terzo della larghezza del corpo idrico",
+      "Usare l'ecoscandaglio",
+      "Usare il guadino se non per recuperare il pesce già allamato",
+      "Pescare a strappo o con le mani",
+      "Prosciugare, deviare o ingombrare i corsi d'acqua, smuovere il fondo",
+      "Pescare quando il corpo idrico è in asciutta completa",
+      "Pasturare con sangue (solido o liquido) o sostanze chimiche; usare sangue solido come esca",
+      "Usare fonti luminose durante la pesca",
+      "Pescare attraverso aperture nel ghiaccio",
+      "Manovrare paratie",
+      "Collocare reti o attrezzi (esclusa la lenza) a meno di 40 m da scale di risalita, opere idrauliche trasversali, centrali idroelettriche e loro sbocchi, cascate e ponti",
+      "Abbandonare esche, pesce, attrezzi o rifiuti in acqua o a terra",
+      "Detenere sul luogo di pesca attrezzi non consentiti, o consentiti ma nei periodi in cui sono vietati",
+      "Qualsiasi commercio del pescato non professionale"
+    ]
+  },
+  "zones": [
+    {
+      "kind": "protection",
+      "title": "Zone di protezione e ripopolamento (divieto assoluto di pesca)",
+      "page": 9,
+      "items": [
+        "Rio Fondega: dall'origine alla SP 39, con affluenti e subaffluenti (Menconico)",
+        "Fosso di Collegio: dalle origini alla SS 461 (Menconico)",
+        "Fosso Maiolo: dalle origini alla SP 39 (Menconico)",
+        "Torrente Reganzo: dalle origini alla carrareccia di Cascina Fracchie (Varzi)",
+        "Torrente Lella: dalle origini al ponte della strada Casa Lella - Braia di Cella, con affluenti e subaffluenti (Varzi)",
+        "Rio Reponte Inferiore: dalle origini al primo ponte a monte della carrareccia presso Cascina Degliantoni, con affluenti e subaffluenti (Varzi)",
+        "Torrente Tidone: dalle origini alla confluenza del Fosso di Canedo, con affluenti e subaffluenti (Romagnese)",
+        "Fosso di Canedo: tutto il corso, con affluenti e subaffluenti (Romagnese)",
+        "Torrente Rivarolo: tutto il corso, con affluenti e subaffluenti (Romagnese)"
+      ]
+    },
+    {
+      "kind": "nokill",
+      "title": "Zona «No Kill» riservata alla pesca a mosca",
+      "page": 9,
+      "text": "Canna singola a mosca con coda di topo, massimo tre mosche artificiali su amo singolo senza ardiglione (o schiacciato). Rilascio obbligatorio di tutto il pescato; prima di entrare bisogna depositare il pesce pescato altrove.",
+      "items": [
+        "Fiume Trebbia: dal ponte di Pianelletta fino all'uscita dalla provincia (Brallo di Pregola). Solo mosca con coda di topo, un solo amo senza ardiglione; tutto il pescato va rilasciato. Pesca chiusa dalla prima domenica di ottobre all'ultima domenica di marzo."
+      ]
+    },
+    {
+      "kind": "restriction",
+      "title": "Zone di divieto di utilizzo della bilancia",
+      "page": 9,
+      "items": [
+        "Torrente Tidone: tutto il tratto provinciale",
+        "Torrente Staffora: dal ponte di Varzi al ponte della SS 10 (Voghera), con affluenti e subaffluenti"
+      ]
+    },
+    {
+      "kind": "competition",
+      "title": "Campi gara permanenti",
+      "page": 9,
+      "text": "Per i campi gara temporanei il riferimento è l'AFCP di Pavia. Dall'immissione del pesce fino all'inizio della gara la pesca è vietata.",
+      "items": [
+        "Torrente Scrivia - SCRIVIA: dall'ingresso in provincia a scendere per circa 400 m (Cornale)",
+        "Torrente Ghiaie di Montalto - GHIAIE: da loc. Ca' del Fosso a loc. Ghiaie (Borgo Priolo)",
+        "Torrente Staffora - STAFFORA2: dal ponte di Varzi al ponte di Bagnaria",
+        "Torrente Staffora - STAFFORA3: da 400 m a monte del ponte di Rivanazzano al ponte della SS 10 (Voghera)",
+        "Torrente Scuropasso - LIRIO: da loc. Palazzina alla confluenza del Fosso Mattasca (Lirio)",
+        "Torrente Versa - VERSA: dal ponte in loc. Versa al ponte della SP 172 (S. Maria della Versa)",
+        "Torrente Tidone - TIDONE1: dalla traversa di Le Moline (Zavattarello) al Lago Trebecco (Ruino)"
+      ]
+    }
+  ]
+}

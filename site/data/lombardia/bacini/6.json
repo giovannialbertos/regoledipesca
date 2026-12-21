@@ -1,0 +1,411 @@
+{
+ "id": 6,
+ "name": "Adda sublacuale",
+ "updated": "2026",
+ "pdf": "Prontuario Bacino 6 - Adda sub lacuale (2026).pdf",
+ "authority": {
+  "name": "Strutture AFCP di Lecco, Città Metropolitana di Milano, Bergamo, Pavia e Lodi, Valpadana (Cremona)",
+  "phone": "Lecco 0341 358946 · Monza 039 3948012 · Milano 02 67672605 · Bergamo 035 273351/371 · Lodi 0371 458353 · Cremona 0372 485369",
+  "address": "Lecco: Corso Promessi Sposi 132 · Monza: Via Grigna 13 · Milano: Piazza Città di Lombardia · Bergamo: Viale Papa Giovanni XXIII 106 · Lodi: Via Haussmann 7 · Cremona: Via Dante 136 (lun–ven 9.30–12.30)"
+ },
+ "territory": {
+  "page": 6,
+  "text": "Fiume Adda dal nuovo ponte ferroviario del Lavello (Olginate/Calolziocorte) fino all'argine maestro del Po, con il Canale e il Colatore Muzza; Fiume Brembo dallo sbarramento di Ponte San Pietro; Fiume Serio dal ponte dell'A4 a Seriate; Canale Vacchelli, Canale Navigabile (CR), Torrente Sonna, Lago di Sartirana, Naviglio di Paderno; Molgora (Gorgonzola–Truccazzano), Lambro (Melegnano–San Zenone), Naviglio Martesana (Trezzo–Gorgonzola), Canale Villoresi (Pessano–Groppello) e i canali e colatori del Lodigiano e del Cremasco (Tormo, Sillaro, sistema Mortizza, Brembiolo, Serio Morto)."
+ },
+ "license": {
+  "page": 8,
+  "text": "Basta la licenza regionale di tipo B (vedi sopra).\nNelle acque in concessione o soggette a diritto esclusivo di pesca (elencate in appendice del prontuario: tratti FIPSAS dell'Adda, Muzza, Canale Navigabile, molte rogge lodigiane e cremonesi, Lago di Brivio, ecc.) serve anche il permesso del concessionario o del titolare del diritto, che può introdurre norme più restrittive.",
+  "notes": [
+   "Lago di Brivio (Comune di Brivio): permessi presso Pesca Sport Buratti, Brivio."
+  ]
+ },
+ "classification": {
+  "page": 8,
+  "text": "Tutte le acque del bacino sono di tipo C (art. 137 LR 31/2008).",
+  "groups": [],
+  "notes": []
+ },
+ "boat": {
+  "page": 9,
+  "text": "Consentita solo nei laghi di cava e nel Fiume Adda.\n- Adda dal limite nord fino a 150 m a monte della diga di Robbiate: barca appoggiata alla riva o in deriva.\n- Altrove: barca stabilmente appoggiata alla riva.\nIl belly boat è consentito ovunque, salvo diversa disposizione."
+ },
+ "closures": {
+  "page": 9,
+  "notes": [
+   "Durante le gare autorizzate non si applicano i divieti per Carpa, Savetta, Cavedano e Vairone (pesce tenuto vivo e rilasciato).",
+   "Nel Lago di Sartirana Carpa, Luccio e Tinca sono sempre protetti."
+  ],
+  "groups": [
+   {
+    "rows": [
+     {
+      "species": "Agone",
+      "from": "15 maggio",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Alborella",
+      "from": "1 maggio",
+      "to": "30 giugno",
+      "note": "pescabile (max 500 g) solo nell'Adda dal ponte di Lodi al Po (corso principale e zone raggiungibili in barca) e nel Canale Muzza"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Carpa",
+      "from": "15 aprile",
+      "to": "15 giugno",
+      "note": "sempre protetta nel Lago di Sartirana"
+     },
+     {
+      "species": "Cavedano",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Coregone",
+      "from": "1 dicembre",
+      "to": "15 gennaio"
+     },
+     {
+      "species": "Luccio",
+      "from": "1 gennaio",
+      "to": "15 aprile",
+      "note": "sempre protetto nel Lago di Sartirana"
+     },
+     {
+      "species": "Persico reale",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Persico trota",
+      "from": "15 aprile",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Pigo",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Tinca",
+      "from": "1 maggio",
+      "to": "30 giugno",
+      "note": "sempre protetta nel Lago di Sartirana"
+     },
+     {
+      "species": "Trota fario, Trota lacustre e Salmerino alpino",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     },
+     {
+      "species": "Triotto",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Vairone",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     }
+    ]
+   }
+  ]
+ },
+ "protected": {
+  "page": 9,
+  "species": [
+   "Anguilla",
+   "Barbo canino",
+   "Cheppia",
+   "Cobite comune",
+   "Cobite mascherato",
+   "Cobite barbatello",
+   "Lampreda padana",
+   "Lasca",
+   "Panzarolo",
+   "Savetta",
+   "Scazzone",
+   "Spinarello",
+   "Ghiozzo padano",
+   "Cagnetta",
+   "Storione cobice",
+   "Storione ladano",
+   "Storione comune",
+   "Trota marmorata (e ibridi)",
+   "Temolo"
+  ],
+  "notes": [
+   "Le catture accidentali di storioni vanno segnalate alla Regione."
+  ]
+ },
+ "sizes": {
+  "page": 10,
+  "notes": [
+   "Lunghezza misurata dall'apice del muso all'estremità della pinna caudale.",
+   "Durante le gare autorizzate non si applicano le misure minime per Barbo, Carpa, Cavedano, Tinca, Persico reale e Savetta."
+  ],
+  "groups": [
+   {
+    "rows": [
+     {
+      "species": "Agone",
+      "cm": 15
+     },
+     {
+      "species": "Barbo comune",
+      "cm": 30
+     },
+     {
+      "species": "Carpa",
+      "cm": 35
+     },
+     {
+      "species": "Cavedano",
+      "cm": 30
+     },
+     {
+      "species": "Coregone",
+      "cm": 30
+     },
+     {
+      "species": "Luccio",
+      "cm": 60
+     },
+     {
+      "species": "Persico reale",
+      "cm": 20
+     },
+     {
+      "species": "Persico trota",
+      "cm": 30
+     },
+     {
+      "species": "Pigo",
+      "cm": 40
+     },
+     {
+      "species": "Salmerino alpino",
+      "cm": 22
+     },
+     {
+      "species": "Tinca",
+      "cm": 35
+     },
+     {
+      "species": "Trota fario",
+      "cm": 22
+     }
+    ]
+   }
+  ]
+ },
+ "limits": {
+  "page": 11,
+  "notes": [
+   "Raggiunto il limite del luccio o dei salmonidi bisogna smettere di pescare per il resto della giornata.",
+   "Il limite di 5 kg può essere superato con un ultimo esemplare e non vale per le specie alloctone dannose."
+  ],
+  "groups": [
+   {
+    "rows": [
+     {
+      "species": "Luccio",
+      "limit": "1 capo"
+     },
+     {
+      "species": "Persico trota",
+      "limit": "2 capi"
+     },
+     {
+      "species": "Persico reale",
+      "limit": "10 capi"
+     },
+     {
+      "species": "Salmonidi (Trota fario, Trota lacustre, Salmerino alpino)",
+      "limit": "6 capi"
+     },
+     {
+      "species": "Alborella, Triotto e Vairone",
+      "limit": "0,5 kg complessivi"
+     },
+     {
+      "species": "Peso complessivo",
+      "limit": "5 kg di pesce, comprese le specie sopra elencate"
+     }
+    ]
+   }
+  ]
+ },
+ "invasive": {
+  "page": 11,
+  "species": [
+   "Abramide",
+   "Blicca",
+   "Carassio",
+   "Carassio dorato",
+   "Pseudorasbora",
+   "Rodeo",
+   "Gardon",
+   "Barbo esotico",
+   "Aspio",
+   "Pesce gatto",
+   "Pesce siluro",
+   "Acerina"
+  ],
+  "notes": [
+   "Specie alloctone dannose: il limite di peso non si applica, non possono essere rimesse in acqua e devono essere soppresse."
+  ]
+ },
+ "rules": [
+  {
+   "title": "Posto di pesca",
+   "page": 11,
+   "text": "Chi occupa per primo il posto può chiedere che gli altri pescatori si mettano ad almeno 10 metri."
+  },
+  {
+   "title": "Attrezzi",
+   "page": 11,
+   "text": "- Massimo 3 canne, con un totale di 5 ami.\n- Durante il divieto della trota e fino al 30 aprile vietati gli attrezzi trascinati sul fondo.\n- Bilancia: maglia 10 mm, palo max 10 m, solo di giorno e da riva, a 15 m da altri pescatori, max 1/3 della larghezza; vietata dal 1 maggio al 30 giugno e dal limite nord del bacino alla diga di Trezzo d'Adda.\n- Raffio consentito solo per il siluro."
+  },
+  {
+   "title": "Esche e pasturazione",
+   "page": 12,
+   "text": "Cagnotto massimo 500 g; pastura massimo 2,5 kg. Durante il divieto della carpa vietati boiles, pellet e mais."
+  },
+  {
+   "title": "Pesce vivo come esca",
+   "page": 12,
+   "text": "Solo Cavedano, Carassio, Gobione, Scardola, Triotto, Vairone. Gardon, Abramide e Aspio solo se catturati sul posto e usati subito, senza tenerli vivi."
+  },
+  {
+   "title": "Pesca notturna",
+   "page": 12,
+   "text": "Solo da riva. Di notte si possono trattenere solo le specie alloctone dannose: tutte le altre vanno rilasciate."
+  }
+ ],
+ "prohibitions": {
+  "page": 13,
+  "items": [
+   "Esplosivi, corrente elettrica, sostanze che stordiscono o uccidono i pesci",
+   "Reti o attrezzi che occupano più di un terzo della larghezza del corpo idrico",
+   "Usare il guadino se non per recuperare il pesce già allamato",
+   "Pescare a strappo o con le mani",
+   "Prosciugare, deviare o ingombrare i corsi d'acqua, smuovere il fondo",
+   "Pescare quando il corpo idrico è in asciutta completa",
+   "Pasturare con sangue o sostanze chimiche; usare sangue solido come esca",
+   "Usare fonti luminose",
+   "Pescare attraverso aperture nel ghiaccio; manovrare paratie",
+   "Reti o attrezzi (esclusa la lenza) a meno di 40 m da scale di risalita, opere trasversali delle centrali, cascate e ponti",
+   "Abbandonare esche, pesce, attrezzi o rifiuti",
+   "Detenere sul posto attrezzi non consentiti",
+   "Commerciare il pescato"
+  ]
+ },
+ "zones": [
+  {
+   "kind": "protection",
+   "title": "Zone di protezione e ripopolamento (divieto assoluto)",
+   "page": 26,
+   "items": [
+    "Torrente Sonna (Cisano Bergamasco): dal ponte della SP 169 alla confluenza in Adda (350 m)",
+    "Roggia Rino (Fornovo San Giovanni): da Mulino Nicoli al muro dell'asilo (450 m)",
+    "Canale Legler (Capriate San Gervasio): tutto il canale dallo sbarramento Italgen alla centrale Legler (900 m)",
+    "Canale scolmatore del Linificio (Fara Gera d'Adda): dalla chiusa allo sfocio in Adda (650 m)",
+    "Adda a Rivolta d'Adda: dal ponte romano (traversa della cascata) al confine con la Città Metropolitana di Milano",
+    "Adda a Formigara: dalla confluenza della roggia Salvignana a 100 m a monte della strada di Cascina Manna (1.150 m)",
+    "Serio a Madignano, Ripalta Cremasca, Ripalta Guerina e Ripalta Arpina: tratto dell'AFV «Marzale» (4.750 m)",
+    "Rio Tormo (Dovera): dal salto del vecchio mulino in loc. Postino alla SP 81",
+    "Roggia Acquarossa (Torlino Vimercati); Roggia Ora (Capralba, Quintano, Casaletto Vaprio); Roggia Naviglio (Bagnolo e Trescore Cremasco)",
+    "Canale Vacchelli (Bagnolo e Trescore Cremasco): dal sovrappasso della roggia Acquarossa a quello della roggia Alchina (1.770 m)",
+    "Cave Danesi (Soncino): bacini del SIC, escluse le lanche a est indicate dall'ente gestore",
+    "Laghetto di Praela (Imbersago): intero laghetto e canale verso l'Adda, dal 1 maggio al 1 luglio",
+    "Adda (LC) dal Ponte del Lavello al confine con Milano: raggio di 10 m da ogni legnaia segnalata; Brivio: nuova darsena",
+    "Adda a Merlino (450 m a valle della levata di Bocchi), Zelo Buon Persico (briglia di Bisnate – confine CR), Galgagnano e Boffalora d'Adda (1.500 m), Camairago (AFV Tenuta Boscone, sponda destra)",
+    "Comazzo: Ramo della Tila, Fontanile Addetta, Roggia Peschiera, Lanca di Comazzo (salvo la porzione in sponda destra verso la trattoria Bocchi)",
+    "Colatore Gambero (Merlino); Scaricatori della Muzza I–IV (Cassano d'Adda, Truccazzano)"
+   ]
+  },
+  {
+   "kind": "restriction",
+   "title": "Zona a pesca limitata: Adda a Paderno d'Adda",
+   "page": 28,
+   "text": "Dalla diga Poiret al confine con Milano (2.300 m): solo di giorno, una sola canna con massimo 5 esche, senza pasturare. Vietati gli attrezzi con piombo terminale dal 15 dicembre al 30 aprile e la detenzione di larve di mosca carnaria."
+  },
+  {
+   "kind": "winter",
+   "title": "Zone di protezione invernali (divieto dalla prima domenica di ottobre all'ultima domenica di febbraio)",
+   "page": 29,
+   "items": [
+    "Adda a Rivolta d'Adda: dal confine nord-occidentale della provincia all'ingresso del IV scaricatore vecchio (1.730 m) e tratto nell'AFV «Comazzo» (1.000 m)",
+    "Adda a Comazzo e Merlino: dal confine nord con MI/CR alla derivazione del Canale Vacchelli, fino alla C.na Bocche di Canal Marzano (5.200 m)",
+    "Adda a Merlino e Zelo Buon Persico: da 450 m a valle della derivazione del Vacchelli all'inizio della Lanca della Cascinetta",
+    "Brembo a Ponte San Pietro e Filago: dallo sbarramento ENEL in loc. Borlott alla passerella di Filago (7,5 km)"
+   ]
+  },
+  {
+   "kind": "protection",
+   "title": "Divieti derivanti da altre norme (riserve naturali)",
+   "page": 29,
+   "items": [
+    "Adda Morta di Castiglione d'Adda: canale morto e Lanca della Rotta nella Riserva «Adda Morta» (Parco Adda Sud)",
+    "Somaglia: tutti i corpi idrici della Riserva Naturale, salvo le rogge di confine",
+    "Serio – Palata Menasciutto (Pianengo, Ricengo): divieto lungo le sponde della riserva e dalle sponde interne delle lanche; altrove una canna dalle piazzole segnalate",
+    "Naviglio di Melotta (Casaletto di Sopra, Romanengo, Ticengo): divieto di pesca",
+    "Canale Navigabile (Cremona, Sesto Cremonese, Spinadesco): divieto nel tratto prospiciente il campo gara, in sponda destra dal ponte Caselli al Manola e dal ponte Manola a Cavatigozzi"
+   ]
+  },
+  {
+   "kind": "nokill",
+   "title": "Zone no-kill (tutte le specie)",
+   "page": 30,
+   "text": "Ami senza ardiglione (o schiacciato), rilascio immediato di tutto il pescato, guadino obbligatorio; nelle zone di CR e LO vietata la pesca notturna; vietato detenere pesci catturati altrove.",
+   "items": [
+    "Roggia Rino (Fornovo San Giovanni → Ponte SS 11, Mozzanica, 1.800 m): solo esche artificiali, un amo",
+    "Adda a Fara Gera d'Adda e Groppello: dal ponte pedonale alla diga della centrale Fara «Pora Cà», compresi canale ENEL e canale del Linificio (1.200 m), tutte le tecniche",
+    "Roggia Benzona o Rio Stagno (Casaletto Ceredano, 500 m): una canna, un amo o ancoretta, no pasturatore, no larva di mosca carnaria",
+    "Lodi (Abbadia Cerreto, Corte Palasio): Rio Tormo (900 m), Rio Stagno (200 m), Roggione Nuovo (100 m), Roggia Ramello (900 m) – una canna, un amo, no pasturatore, no larva di mosca carnaria"
+   ]
+  },
+  {
+   "kind": "nokill",
+   "title": "Zone no-kill luccio",
+   "page": 31,
+   "text": "Solo da riva, una canna con un amo o un'ancoretta, vietato il pesce vivo, rilascio immediato di tutti i lucci.",
+   "items": [
+    "Lanca Cascinetta (Spino d'Adda e Zelo Buon Persico)",
+    "Roggia Salvignana e Mortine di Salvignano (Formigara)",
+    "Morta dell'Acqua Fredda (Galgagnano); Morte del Belgiardino (Montanaso Lombardo, Lodi)"
+   ]
+  },
+  {
+   "kind": "nokill",
+   "title": "Zone no-kill trota marmorata e temolo",
+   "page": 32,
+   "text": "Una canna con un amo singolo senza ardiglione (o schiacciato); rilascio immediato di marmorate, ibridi e temoli.",
+   "items": [
+    "Canale Vacchelli (Crema): dal ponte a sud della C.na Quartiere allo scolmatore a valle della SS 591 (1.930 m)",
+    "Adda a Merlino e Zelo Buon Persico: da 450 m a valle della derivazione del Vacchelli all'inizio della Lanca della Cascinetta (1.600 m)",
+    "Adda (MI): dal ponte della ferrovia di Cassano d'Adda al primo confine con Cremona (1.700 m)",
+    "Canale Muzza (Cassano d'Adda): dall'origine sull'Adda ai «Portoni Vecchi» (4.000 m)",
+    "Naviglio Martesana (Bellinzago Lombardo): 100 m a valle della conca"
+   ]
+  },
+  {
+   "kind": "special",
+   "title": "Zona riservata alla pesca a mosca (Mariona)",
+   "page": 34,
+   "text": "Adda a Cassano d'Adda e Truccazzano, dalla confluenza del IV scaricatore della Muzza al confine con Cremona (1.200 m): solo mosca con coda di topo, senza ardiglione, senza piombi né pastura, rilascio di tutto il pescato. Pesca vietata dal 1 ottobre al 31 marzo."
+  },
+  {
+   "kind": "competition",
+   "title": "Campi gara",
+   "page": 22,
+   "text": "Durante le gare autorizzate la pesca nel tratto è riservata ai concorrenti. Campi gara principali: Adda a Olginate, Airuno, Brivio, Calco, Imbersago, Paderno, Trezzo, Lodi e Castiglione; Lago di Sartirana; Brembo a Brembate; Serio a Romano e Montodine; Martesana a Vaprio; Addetta a Mediglia; Canale Muzza (Paullo, Massalengo, Mulazzano, Tavazzano, Lodi Vecchio); Muzza Morta a Tribiano; Lanca di Soltarico; Mortizza; Canale Navigabile (Spinadesco/Cremona, Crotta d'Adda, Tencara)."
+  }
+ ]
+}

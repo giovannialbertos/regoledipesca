@@ -1,0 +1,389 @@
+{
+ "id": 12,
+ "name": "Mincio",
+ "updated": "2024",
+ "pdf": "Prontuario bacino 12 - Mincio (2024).pdf",
+ "warning": "Il prontuario ufficiale del bacino 12 è aggiornato a ottobre 2024 (D.d.s. n. 16173 del 28/10/2024): la Regione non ha pubblicato una versione 2026. Le norme nazionali successive (es. il divieto di pesca dell'anguilla del 2026) sono comunque in vigore.",
+ "authority": {
+  "name": "Struttura AFCP Val Padana – Mantova",
+  "email": "agricolturavalpadana@pec.regione.lombardia.it",
+  "phone": "0376 232505",
+  "address": "Corso V. Emanuele 57, 46100 Mantova (lun–ven 9.00–12.30)"
+ },
+ "territory": {
+  "page": 2,
+  "text": "Fiume Mincio nella provincia di Mantova, i Laghi di Mantova (Superiore, di Mezzo, Inferiore) e tutti gli altri corpi idrici naturali e artificiali del bacino. Alla foce nel Po il confine è la linea che unisce gli apici della foce."
+ },
+ "license": {
+  "page": 4,
+  "text": "Licenza regionale di tipo B (vedi sopra). Chi pesca con attrezzi diversi dalla canna (bilancia, tirlindana, fiocina) deve sempre avere la licenza.\n### Acque gestite dalla FIPSAS (serve la tessera FIPSAS)\n- Canale Scaricatore del Mincio\n- Diversivo del Mincio\n- Collettore Fissero Tartaro – Canalbianco\n- Acque Alte Mantovane\n- Mincio dal ponte di Pozzolo al Po, compresi i Laghi di Mantova e le valli annesse\nElenco completo: www.fipsasmantova.it (acque convenzionate).",
+  "notes": [
+   "Non è previsto il tesserino segnapesci. La pesca professionale non è consentita nel bacino."
+  ]
+ },
+ "classification": {
+  "page": 4,
+  "text": "Tutte le acque del bacino sono di tipo C.",
+  "groups": [],
+  "notes": []
+ },
+ "boat": {
+  "page": 4,
+  "text": "Solo con canna e senza ecoscandaglio, nel comune di Mantova:\n- Zona 1: Lago Superiore, da loc. Angeli al Ponte dei Mulini (belly boat ammesso solo qui)\n- Zona 2: Lago di Mezzo, dal Ponte dei Mulini al Ponte di S. Giorgio\n- Zona 3: Lago Inferiore, dal Ponte di S. Giorgio alla Diga Masetti\n- Zona 4: Mincio dal ponte dell'A22 alla foce\nIl natante deve essere ancorato, salvo per la pesca con esche artificiali; vietata la traina. Non intralciare la navigazione né disturbare chi pesca da riva."
+ },
+ "closures": {
+  "page": 5,
+  "notes": [
+   "Si pesca tutto l'anno rispettando i divieti per specie.",
+   "Nei siti Natura 2000 «Ansa e Valli del Mincio» e «Vallazza» è sempre vietato trattenere pigo e vairone."
+  ],
+  "groups": [
+   {
+    "scope": "Mincio da Pozzolo al Po, Laghi di Mantova e valli annesse",
+    "rows": [
+     {
+      "species": "Alborella",
+      "from": "1 maggio",
+      "to": "30 giugno",
+      "note": "pescabile solo nel Mincio dal partitore di Casale (Sacca di Goito) al Po, corso principale e zone raggiungibili in barca, max 500 g; altrove sempre vietata"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Carpa",
+      "from": "15 aprile",
+      "to": "15 giugno",
+      "note": "da Pozzolo al Ponte dei Mulini (Lago Superiore e valli) sempre vietato trattenerla"
+     },
+     {
+      "species": "Cavedano",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Lucioperca",
+      "from": "1 aprile",
+      "to": "31 maggio",
+      "note": "in questo tratto è sempre vietato trattenerlo: solo pesca con rilascio"
+     },
+     {
+      "species": "Luccio",
+      "from": "1 gennaio",
+      "to": "15 aprile",
+      "note": "in questo tratto è sempre vietato trattenerlo: solo pesca con rilascio"
+     },
+     {
+      "species": "Pesce persico",
+      "from": "1 aprile",
+      "to": "31 maggio",
+      "note": "in questo tratto è sempre vietato trattenerlo: solo pesca con rilascio"
+     },
+     {
+      "species": "Persico trota",
+      "from": "15 aprile",
+      "to": "15 giugno",
+      "note": "in questo tratto è sempre vietato trattenerlo: solo pesca con rilascio"
+     },
+     {
+      "species": "Pigo",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Tinca",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Triotto",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Vairone",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Luccio, Pesce persico, Persico trota e Lucioperca",
+      "text": "sempre vietato trattenerli (rilascio obbligatorio)"
+     }
+    ]
+   },
+   {
+    "scope": "Resto del bacino",
+    "rows": [
+     {
+      "species": "Alborella",
+      "from": "1 maggio",
+      "to": "30 giugno",
+      "note": "pescabile solo nel Mincio dal partitore di Casale (Sacca di Goito) al Po, corso principale e zone raggiungibili in barca, max 500 g; altrove sempre vietata"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Carpa",
+      "from": "15 aprile",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Cavedano",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Lucioperca",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Luccio",
+      "from": "1 gennaio",
+      "to": "15 aprile"
+     },
+     {
+      "species": "Pesce persico",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Persico trota",
+      "from": "15 aprile",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Pigo",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Tinca",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Triotto",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Vairone",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     }
+    ]
+   }
+  ]
+ },
+ "protected": {
+  "page": 5,
+  "species": [
+   "Anguilla",
+   "Barbo canino",
+   "Cheppia",
+   "Cobite comune",
+   "Cobite mascherato",
+   "Cobite barbatello",
+   "Lampreda padana",
+   "Lasca",
+   "Panzarolo",
+   "Savetta",
+   "Scazzone",
+   "Spinarello",
+   "Ghiozzo padano",
+   "Cagnetta",
+   "Trota marmorata (e ibridi)",
+   "Temolo"
+  ],
+  "notes": [
+   "Alborella protetta tranne nel Mincio da Casale (Goito) al Po (vedi divieti)."
+  ]
+ },
+ "sizes": {
+  "page": 5,
+  "notes": [
+   "Lunghezza misurata dall'apice del muso all'estremità della pinna caudale.",
+   "Lucci oltre 90 cm e carpe oltre 8 kg vanno sempre rilasciati."
+  ],
+  "groups": [
+   {
+    "rows": [
+     {
+      "species": "Barbo comune",
+      "cm": 30
+     },
+     {
+      "species": "Carpa",
+      "cm": 35
+     },
+     {
+      "species": "Cavedano",
+      "cm": 30
+     },
+     {
+      "species": "Lucioperca",
+      "cm": 35
+     },
+     {
+      "species": "Luccio",
+      "cm": 60,
+      "note": "esemplari oltre 90 cm vanno rilasciati"
+     },
+     {
+      "species": "Pesce persico",
+      "cm": 20
+     },
+     {
+      "species": "Persico trota",
+      "cm": 30
+     },
+     {
+      "species": "Pigo",
+      "cm": 40
+     },
+     {
+      "species": "Tinca",
+      "cm": 35
+     }
+    ]
+   }
+  ]
+ },
+ "limits": {
+  "page": 6,
+  "notes": [
+   "Nel Mincio da Pozzolo al Po (laghi e valli compresi) è sempre vietato trattenere luccio, persico reale, persico trota e lucioperca; da Pozzolo al Ponte dei Mulini anche la carpa."
+  ],
+  "groups": [
+   {
+    "rows": [
+     {
+      "species": "Luccio",
+      "limit": "1 capo"
+     },
+     {
+      "species": "Persico reale",
+      "limit": "5 capi"
+     },
+     {
+      "species": "Persico trota",
+      "limit": "1 capo"
+     },
+     {
+      "species": "Triotto",
+      "limit": "500 g"
+     },
+     {
+      "species": "Vairone",
+      "limit": "500 g"
+     },
+     {
+      "species": "Alborella",
+      "limit": "500 g (solo dove consentita)"
+     }
+    ]
+   }
+  ]
+ },
+ "invasive": {
+  "page": 6,
+  "species": [
+   "Pesce siluro",
+   "Carpa erbivora",
+   "Abramide",
+   "Blicca",
+   "Carassio",
+   "Pseudorasbora",
+   "Tilapia",
+   "Alburno",
+   "Barbo europeo",
+   "Persico sole",
+   "Aspio",
+   "Rodeo amaro",
+   "Gardon",
+   "Misgurno",
+   "Pesce gatto punteggiato",
+   "Pesce gatto africano",
+   "Pesce gatto",
+   "Acerina",
+   "Gambusia"
+  ],
+  "notes": [
+   "Specie alloctone dannose: è vietato rilasciarle e non hanno limiti di cattura."
+  ]
+ },
+ "rules": [
+  {
+   "title": "Attrezzi",
+   "page": 6,
+   "text": "Massimo 2 ami per canna (ancorette ammesse a spinning con esche artificiali). Raffio solo per recuperare il siluro già allamato.\nBilancia: maglia ≥ 10 mm, palo max 10 m, solo di giorno da riva a piede asciutto, a 15 m da altre bilance, max 1/3 della larghezza; vietata dal 1 maggio al 30 giugno."
+  },
+  {
+   "title": "Esche, pasture e pesce vivo",
+   "page": 7,
+   "text": "Max 500 g di larve di mosca carnaria e 2,5 kg di esche e pasture (asciutte; il doppio se bagnate).\nPesce vivo: solo carassio, scardola e triotto; anche cefalo, e gardon, abramide (bremes) e aspio se catturati e usati sul posto. Da Pozzolo al Ponte dei Mulini l'esca (viva o morta) deve misurare almeno 25 cm.\nNei siti Natura 2000 «Valli del Mincio» e «Vallazza» vietata ogni pasturazione."
+  },
+  {
+   "title": "Pesca notturna",
+   "page": 8,
+   "text": "Consentita da riva e da natante ancorato (nelle zone dove è ammessa la barca), da un'ora dopo il tramonto a un'ora prima dell'alba. Esche: lombrico, pesce vivo o morto, boiles, artificiali. Di notte si trattengono obbligatoriamente le specie alloctone; tutte le altre vanno rilasciate."
+  },
+  {
+   "title": "Altre disposizioni",
+   "page": 7,
+   "text": "Vietato pescare dai ponti, nei porti e nelle darsene, dalle briglie o chiuse e a meno di 40 m dalle scale di risalita. Vietati boe, gavitelli e pali al largo, lenze break-line e lenze tese da sponda a sponda."
+  }
+ ],
+ "prohibitions": {
+  "page": 7,
+  "items": [
+   "Pescare dai ponti, nei porti, nelle darsene, dalle briglie o chiuse e a meno di 40 m dalle scale di risalita",
+   "Usare l'ecoscandaglio dalla barca; pescare a traina",
+   "Posizionare boe, gavitelli, pali o riferimenti al largo",
+   "Lenze break-line o tese da sponda a sponda",
+   "Rilasciare siluri e altre specie alloctone dannose",
+   "Pasturare nei siti Natura 2000 «Valli del Mincio» e «Vallazza»"
+  ],
+  "notes": [
+   "Valgono inoltre i divieti generali della LR 31/2008 e del Regolamento Regionale 2/2018 (esplosivi, corrente elettrica, sostanze tossiche, fonti luminose, pesca a strappo o con le mani, ecc.)."
+  ]
+ },
+ "zones": [
+  {
+   "kind": "protection",
+   "title": "Zone dove la pesca è sempre vietata",
+   "page": 7,
+   "items": [
+    "Zona A – Lago Superiore: vegetazione al largo e 10 m attorno all'«Isola dei fiori di loto» (tra Belfiore e la Canottieri Mincio)",
+    "Zona B – Lago di Mezzo: vegetazione tra la foce del Correntino e la Fossa Serena e 10 m attorno all'«Isola dei Trigoli»; tutta la sponda di via dei Mulini tra la Cittadella e la Vasarina di Porta Mulina (postazione riservata a pescatori disabili lun, mer, ven)",
+    "Zona C – Mincio per 1 km a valle dello sbarramento di Pozzolo (loc. «Ferri», Volta Mantovana e Marmirolo)",
+    "Zona D – Mincio per circa 1 km a valle del tratto a mosca («Isola Moschini», Goito)",
+    "Riserve naturali «Valli del Mincio», «Vallazza», «Complesso morenico di Castellaro Lagusello» e «Palude di Ostiglia»"
+   ]
+  },
+  {
+   "kind": "nokill",
+   "title": "Zona di pesca a mosca no-kill: Mincio a Goito",
+   "page": 7,
+   "text": "Circa 4 km tra la zona «i Ferri» e la zona «Isola Moschini»: solo mosca con coda di topo, max 3 artificiali ad amo singolo senza ardiglione, rilascio immediato."
+  },
+  {
+   "kind": "special",
+   "title": "Siti Natura 2000 «Ansa e Valli del Mincio» e «Vallazza»",
+   "page": 8,
+   "text": "Vietata ogni pasturazione, vietato trattenere pigo e vairone, vietato rilasciare specie alloctone."
+  },
+  {
+   "kind": "competition",
+   "title": "Campi gara permanenti",
+   "page": 9,
+   "text": "Canale Scaricatore del Mincio; Fissero Tartaro – Canalbianco (esclusa la Riserva Paludi di Ostiglia); Laghi di Mezzo e Inferiore (anche da natante); Mincio dal «Vecchio mulino» di Pozzolo allo Scaricatore e dal ponte dell'A22 al Po; Gherardo; Bolognina; Canale Fossamana; Seriola Piubega; Vaso Gozzolina; Seriola di Castellucchio."
+  }
+ ]
+}

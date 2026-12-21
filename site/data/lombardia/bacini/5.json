@@ -1,0 +1,869 @@
+{
+  "id": 5,
+  "name": "Verbano, Ceresio e Lario",
+  "updated": "2026",
+  "pdf": "Prontuario bacino 5 - Verbano Ceresio e Lario (2026).pdf",
+  "authority": {
+    "name": "Strutture AFCP di Varese, Como e Lecco · concessionario: FIPSAS (ATS Varese, Como, Lecco)",
+    "email": "agricolturavacolc@pec.regione.lombardia.it",
+    "phone": "Varese 0332 338375 · Como 031 320570 · Lecco 0341 358946",
+    "address": "Varese: Viale Belforte 22 · Como: Viale Einaudi 1 · Lecco: Corso Promessi Sposi 132 (lun–ven 9.00–12.30). FIPSAS: APS Como 031 302747 (www.aps-como.it), Lecco 0341 350117 (www.fipsaslecco.it), Varese 0332 280386 (www.fipsasva.it)"
+  },
+  "territory": {
+    "page": 7,
+    "text": "Bacino dei grandi laghi prealpini lombardi: Lago Maggiore (Verbano), Lago di Lugano (Ceresio), Lago di Como (Lario) con i laghi di Mezzola, Garlate, Olginate, Annone, Pusiano, Alserio, Segrino, Montorfano, Piano, i laghi del Varesotto (Varese, Monate, Comabbio, Ghirla, Ganna, Delio, Brinzio), il fiume Tresa, l'Adda lecchese e tutti i corsi d'acqua delle province di Varese, Como e Lecco del bacino.\nNel Verbano, nel Ceresio e nel Tresa la pesca è regolata dalla Convenzione italo-svizzera (https://www.cispp.org/)."
+  },
+  "license": {
+    "page": 10,
+    "text": "Oltre alla licenza servono quasi sempre la tessera FIPSAS (30 €; 6 € per i nati dopo il 1/1/2011; gratuita per disabili L. 104 art. 3 c. 3) e, secondo le acque, un contributo di gestione e il tesserino segnapesci del concessionario.\n### Provincia di Varese\n- Lago Maggiore (acque FIPSAS) da riva: tessera FIPSAS + contributo ridotto FIPSAS Varese (15 €) + tesserino VCO/NO/VA. Da barca: tessera FIPSAS + contributo FIPSAS VCO (50 €) + tesserino.\n- Lago Maggiore a Ranco e Angera: permesso dei Comuni + tesserino. Diritti «Il Girolo» e «Brughera» (Ispra): pesca non consentita.\n- Lago di Varese da riva: tessera + contributo ridotto (15 €); da barca: permesso della Cooperativa Pescatori del Lago di Varese + tessera.\n- Laghi di Comabbio e Monate: solo da riva e solo per i residenti dei comuni rivieraschi (permesso del Comune); barca sempre vietata.\n- Ceresio da riva: tessera + contributo ridotto; da barca: tessera + contributo annuale FIPSAS Varese (30 €).\n- Lago di Ghirla da riva: tessera + contributo ridotto; belly boat (solo mosca o spinning): contributo annuale 30 €. Niente imbarcazioni.\n- Lago Delio: solo da riva (tessera + contributo ridotto). Lago di Brinzio e Rio Brivola: tessera dell'Associazione Pescatori di Brinzio.\n- Bardello, Acquanegra, Brabbia: tessera + contributo ridotto. Altri fiumi e torrenti: tessera + contributo annuale 30 €.\n### Province di Como e Lecco\n- Laghi di Como e Lecco, Alserio, Darengo, Ceresio (anche Campione d'Italia) da riva: tessera FIPSAS + tesserino; da barca: anche contributo annuale (30 €). I residenti a Lecco possono pescare nel Lago di Como nel proprio comune senza tessera.\n- Lago di Pusiano (solo no kill): permesso Società Egirent (342 6831440).\n- Lago del Segrino: permesso Massironipesca (www.lagodelsegrino.com). Lago di Montorfano: permesso dell'Associazione Pescatori.\n- Diritto esclusivo di Gera Lario e Sorico: permesso dei Comuni.\n- Lago di Annone: come Lario; nella parte «Eredi Carlo Citterio» serve il loro permesso (www.pescalagoannone.com).\n- Lago di Garlate e Adda (uso civico di Pescarenico): basta la licenza.\n- Torrente Pioverna, zona di pesca facilitata: permesso FIPSAS Lecco.",
+    "notes": [
+      "Il contributo di gestione annuale (30 €) vale per l'anno solare ed è necessario per pescare da barca nei laghi e nelle acque di tipo B (anche belly boat e carp fishing con barca). Chi lo ha non deve pagare quello ridotto.",
+      "Esenti dal contributo di gestione: nati dopo il 1/1/2008 e disabili; dal contributo natante VA/NO/VCO: nati dopo il 1/1/2011 e disabili.",
+      "Pagamenti anche con l'app GEOTICKET. Moduli per non tesserati su www.ats-prealpi.it e www.aps-como.it.",
+      "Tesserino segnapesci obbligatorio nelle acque in concessione (escluso il Lago Maggiore): vanno annotate le catture trattenute di Trote, Temolo, Salmerino, Coregone, Luccio, Lucioperca, Siluro e Persico reale."
+    ]
+  },
+  "classification": {
+    "page": 22,
+    "groups": [
+      {
+        "type": "A",
+        "label": "Acque di tipo A (laghi maggiori)",
+        "items": [
+          "Lario, laghi di Mezzola, Garlate, Olginate, Annone, Pusiano, Alserio, Varese, Monate, Comabbio, Montorfano, Segrino, Piano"
+        ]
+      },
+      {
+        "type": "C",
+        "label": "Acque di tipo C (laghi minori e corsi d'acqua a ciprinidi)",
+        "items": [
+          "Laghi di Ghirla, Ganna, Delio, Brinzio, Crezzo, Gironico, Monguzzo; stagni di Peschiera – Sorico",
+          "Fiume Bardello, Fiume Tresa, Torrente Acquanegra, Canale Brabbia, Rio Torto",
+          "Fiume Adda dal Ponte Kennedy al Ponte Manzoni e dalla diga di Olginate allo scarico della cartiera dell'Adda",
+          "Lambro emissario (tratto del bacino), Canale del Mera (dal Sasso di Dascio al Lario), acque della Riserva Pian di Spagna e Lago di Mezzola"
+        ]
+      },
+      {
+        "type": "B",
+        "label": "Acque di tipo B (laghi d'alta quota e corsi d'acqua a salmonidi)",
+        "items": [
+          "Tutte le restanti acque del bacino"
+        ]
+      }
+    ],
+    "notes": [
+      "Verbano e Ceresio seguono le regole della Convenzione italo-svizzera."
+    ]
+  },
+  "boat": {
+    "page": 21,
+    "text": "Consentita solo in: Lario, laghi di Alserio, Garlate, Pusiano, Olginate, Annone (no canoa o belly boat nel diritto Eredi Citterio), Segrino (vietato il belly boat), Comabbio, Mezzola, Piano, Montorfano, Monate, Varese, e Adda tra il ponte Kennedy e il ponte Manzoni (Lecco, Malgrate, Galbiate, Pescate) solo da natante non ancorato e in deriva. Il belly boat è equiparato al natante.\nNel lago di Ghirla è ammesso solo il belly boat per pesca a mosca o spinning.\nNel Verbano e nel Ceresio la pesca da barca è vietata da un'ora dopo il tramonto a un'ora prima dell'alba; vietati i sonar «live» ad alta definizione."
+  },
+  "closures": {
+    "page": 19,
+    "notes": [
+      "Nelle acque diverse da Verbano, Ceresio e Tresa i divieti decorrono da un'ora dopo il tramonto del giorno di inizio a un'ora prima dell'alba del giorno di fine; nel Verbano, Ceresio e Tresa dalle ore 12 del giorno di inizio alle ore 12 del giorno di fine.",
+      "Alborella: dal 1 settembre al 15 marzo si possono catturare 5 esemplari al giorno, da tenere vivi (pesca a vivo)."
+    ],
+    "groups": [
+      {
+        "scope": "Laghi e corsi d'acqua (esclusi Verbano, Ceresio e Tresa)",
+        "rows": [
+          {
+            "species": "Agone",
+            "from": "15 maggio",
+            "to": "15 giugno"
+          },
+          {
+            "species": "Alborella",
+            "from": "15 marzo",
+            "to": "31 agosto"
+          },
+          {
+            "species": "Barbo comune",
+            "from": "1 maggio",
+            "to": "30 giugno",
+            "note": "sempre protetto nel Lago di Piano"
+          },
+          {
+            "species": "Carpa",
+            "from": "1 maggio",
+            "to": "30 giugno",
+            "note": "sempre protetta nel Lago del Segrino e nel diritto Eredi Citterio (Lago di Annone)"
+          },
+          {
+            "species": "Cavedano",
+            "from": "1 maggio",
+            "to": "30 giugno"
+          },
+          {
+            "species": "Coregone",
+            "from": "1 novembre",
+            "to": "31 gennaio"
+          },
+          {
+            "species": "Luccio",
+            "from": "1 febbraio",
+            "to": "15 aprile",
+            "note": "sempre protetto nei laghi di Alserio, Piano, Montorfano e nel diritto Eredi Citterio (Annone)"
+          },
+          {
+            "species": "Lucioperca",
+            "from": "1 aprile",
+            "to": "31 maggio",
+            "note": "nel Lago di Varese: 1 marzo – 15 maggio"
+          },
+          {
+            "species": "Persico reale",
+            "from": "15 marzo",
+            "to": "31 maggio",
+            "note": "sempre protetto nei laghi di Alserio, Segrino e nel diritto Eredi Citterio (Annone)"
+          },
+          {
+            "species": "Persico trota",
+            "from": "15 aprile",
+            "to": "15 giugno"
+          },
+          {
+            "species": "Pigo",
+            "from": "1 aprile",
+            "to": "31 maggio"
+          },
+          {
+            "species": "Temolo",
+            "from": "15 dicembre",
+            "to": "30 aprile",
+            "note": "sempre protetto nel Lago di Mezzola e nei torrenti Pioverna e Margorabbia"
+          },
+          {
+            "species": "Tinca",
+            "from": "1 maggio",
+            "to": "30 giugno"
+          },
+          {
+            "species": "Triotto",
+            "from": "1 maggio",
+            "to": "30 giugno"
+          },
+          {
+            "species": "Trota (qualsiasi specie) nelle acque lacustri",
+            "from": "1 dicembre",
+            "to": "15 gennaio"
+          },
+          {
+            "species": "Salmerino alpino nelle acque lacustri",
+            "from": "1 dicembre",
+            "to": "31 gennaio"
+          },
+          {
+            "species": "Trota fario e marmorata nelle altre acque",
+            "from": "prima domenica di ottobre",
+            "to": "ultima domenica di febbraio"
+          },
+          {
+            "species": "Vairone",
+            "from": "1 aprile",
+            "to": "31 maggio"
+          }
+        ]
+      },
+      {
+        "scope": "Acque di tipo B (corsi d'acqua a salmonidi e laghi alpini)",
+        "note": "Si pesca da un'ora prima dell'alba a un'ora dopo il tramonto, solo domenica, lunedì, giovedì e sabato più 25 aprile, 1 maggio, 2 giugno e 15 agosto. Tutti i giorni negli affluenti del Lago Maggiore, del Lago di Varese e del Tresa, negli affluenti del Ceresio tra Porto Ceresio e Lavena Ponte Tresa, nell'Olona e affluenti (escluso il Lanza), nei torrenti Lenza, Strona, roggia Riale e Breggia.",
+        "openDays": [
+          0,
+          1,
+          4,
+          6
+        ],
+        "openDates": [
+          "04-25",
+          "05-01",
+          "06-02",
+          "08-15"
+        ],
+        "rows": [
+          {
+            "species": "Tutte le specie",
+            "from": "prima domenica di ottobre",
+            "to": "ultima domenica di febbraio",
+            "note": "salvo i tratti con pesca invernale (vedi zone speciali)"
+          }
+        ]
+      },
+      {
+        "scope": "Lago Maggiore e Lago di Lugano",
+        "rows": [
+          {
+            "species": "Agone",
+            "from": "15 maggio",
+            "to": "15 giugno",
+            "note": "nel Lago Maggiore la pesca dell'agone è vietata per motivi sanitari, salvo ordinanze annuali"
+          },
+          {
+            "species": "Barbo comune",
+            "from": "15 maggio",
+            "to": "15 giugno"
+          },
+          {
+            "species": "Carpa",
+            "from": "1 giugno",
+            "to": "30 giugno"
+          },
+          {
+            "species": "Coregone",
+            "from": "1 novembre",
+            "to": "31 gennaio"
+          },
+          {
+            "species": "Luccio",
+            "from": "15 marzo",
+            "to": "31 maggio",
+            "note": "ord. 4/2024"
+          },
+          {
+            "species": "Lucioperca",
+            "from": "15 marzo",
+            "to": "31 maggio",
+            "note": "ord. 4/2024"
+          },
+          {
+            "species": "Persico reale",
+            "from": "15 marzo",
+            "to": "31 maggio",
+            "note": "ord. 4/2024"
+          },
+          {
+            "species": "Persico trota",
+            "from": "1 maggio",
+            "to": "30 giugno"
+          },
+          {
+            "species": "Tinca",
+            "from": "1 giugno",
+            "to": "30 giugno"
+          },
+          {
+            "species": "Trota (nel lago)",
+            "from": "26 settembre",
+            "to": "20 dicembre"
+          },
+          {
+            "species": "Salmerino",
+            "from": "15 novembre",
+            "to": "24 gennaio"
+          },
+          {
+            "species": "Alborella",
+            "always": true
+          },
+          {
+            "species": "Temolo",
+            "always": true
+          },
+          {
+            "species": "Pigo",
+            "always": true
+          }
+        ]
+      },
+      {
+        "scope": "Fiume Tresa",
+        "rows": [
+          {
+            "species": "Barbo comune",
+            "from": "15 maggio",
+            "to": "15 giugno"
+          },
+          {
+            "species": "Carpa",
+            "from": "1 giugno",
+            "to": "30 giugno"
+          },
+          {
+            "species": "Coregone",
+            "from": "15 novembre",
+            "to": "24 gennaio"
+          },
+          {
+            "species": "Luccio",
+            "from": "15 marzo",
+            "to": "30 aprile"
+          },
+          {
+            "species": "Lucioperca",
+            "from": "1 aprile",
+            "to": "31 maggio"
+          },
+          {
+            "species": "Persico reale",
+            "from": "1 aprile",
+            "to": "31 maggio"
+          },
+          {
+            "species": "Persico trota",
+            "from": "1 maggio",
+            "to": "30 giugno"
+          },
+          {
+            "species": "Tinca",
+            "from": "1 giugno",
+            "to": "30 giugno"
+          },
+          {
+            "species": "Trota fario e lacustre",
+            "from": "30 settembre",
+            "to": "15 marzo"
+          },
+          {
+            "species": "Salmerino",
+            "from": "15 novembre",
+            "to": "24 gennaio"
+          },
+          {
+            "species": "Trota marmorata",
+            "always": true
+          },
+          {
+            "species": "Alborella",
+            "always": true
+          },
+          {
+            "species": "Temolo",
+            "always": true
+          },
+          {
+            "species": "Pigo",
+            "always": true
+          }
+        ]
+      }
+    ]
+  },
+  "protected": {
+    "page": 18,
+    "species": [
+      "Anguilla",
+      "Savetta",
+      "Storione comune",
+      "Storione cobice",
+      "Storione ladano"
+    ],
+    "groups": [
+      {
+        "scope": "Laghi e corsi d'acqua (esclusi Verbano, Ceresio e Tresa)",
+        "species": [
+          "Cobite comune",
+          "Cobite mascherato",
+          "Cobite barbatello",
+          "Cagnetta",
+          "Ghiozzo padano",
+          "Lampreda padana",
+          "Lasca",
+          "Panzarolo",
+          "Scazzone",
+          "Spinarello",
+          "Barbo canino"
+        ]
+      }
+    ],
+    "notes": [
+      "Anguilla, Savetta e storioni sono protetti in tutte le acque del bacino.",
+      "Nel Lago Maggiore, nel Lago di Lugano e nel Tresa sono inoltre sempre protetti Alborella, Temolo e Pigo; nel Tresa anche la Trota marmorata (vedi periodi di divieto)."
+    ]
+  },
+  "sizes": {
+    "page": 18,
+    "notes": [
+      "Lunghezza misurata dall'apice del muso all'estremità della pinna caudale."
+    ],
+    "groups": [
+      {
+        "scope": "Laghi e corsi d'acqua (esclusi Verbano, Ceresio e Tresa)",
+        "rows": [
+          {
+            "species": "Agone",
+            "cm": 15
+          },
+          {
+            "species": "Barbo comune",
+            "cm": 30
+          },
+          {
+            "species": "Carpa",
+            "cm": 35
+          },
+          {
+            "species": "Cavedano",
+            "cm": 30
+          },
+          {
+            "species": "Coregone",
+            "cm": 30
+          },
+          {
+            "species": "Luccio",
+            "cm": 60
+          },
+          {
+            "species": "Lucioperca",
+            "cm": 40
+          },
+          {
+            "species": "Persico reale",
+            "cm": 16,
+            "note": "18 cm nei laghi di Varese, Comabbio, Monate, Ghirla e Segrino"
+          },
+          {
+            "species": "Persico trota",
+            "cm": 30
+          },
+          {
+            "species": "Pigo",
+            "cm": 40
+          },
+          {
+            "species": "Salmerino alpino",
+            "cm": 25,
+            "note": "30 cm nel lago di Ghirla"
+          },
+          {
+            "species": "Temolo",
+            "cm": 35
+          },
+          {
+            "species": "Tinca",
+            "cm": 35
+          },
+          {
+            "species": "Trota (qualsiasi specie) nelle acque lacustri di tipo A",
+            "cm": 40
+          },
+          {
+            "species": "Trota marmorata nelle altre acque",
+            "cm": 40
+          },
+          {
+            "species": "Trota fario in acque diverse dal tipo A",
+            "cm": 25,
+            "note": "22 cm nei campi gara"
+          }
+        ]
+      },
+      {
+        "scope": "Lago Maggiore e Lago di Lugano",
+        "rows": [
+          {
+            "species": "Agone",
+            "cm": 20
+          },
+          {
+            "species": "Carpa",
+            "cm": 30
+          },
+          {
+            "species": "Coregone bondella",
+            "cm": 25
+          },
+          {
+            "species": "Coregone lavarello",
+            "cm": 30
+          },
+          {
+            "species": "Luccio",
+            "cm": 45
+          },
+          {
+            "species": "Lucioperca",
+            "cm": 40
+          },
+          {
+            "species": "Persico reale",
+            "cm": 18
+          },
+          {
+            "species": "Persico trota",
+            "cm": 20
+          },
+          {
+            "species": "Salmerino alpino",
+            "cm": 25
+          },
+          {
+            "species": "Tinca",
+            "cm": 30
+          },
+          {
+            "species": "Trota (qualsiasi specie)",
+            "cm": 40
+          }
+        ]
+      },
+      {
+        "scope": "Fiume Tresa",
+        "rows": [
+          {
+            "species": "Barbo",
+            "cm": 20
+          },
+          {
+            "species": "Carpa",
+            "cm": 30
+          },
+          {
+            "species": "Coregone",
+            "cm": 30
+          },
+          {
+            "species": "Luccio",
+            "cm": 45
+          },
+          {
+            "species": "Lucioperca",
+            "cm": 40
+          },
+          {
+            "species": "Persico reale",
+            "cm": 18
+          },
+          {
+            "species": "Persico trota",
+            "cm": 20
+          },
+          {
+            "species": "Salmerino alpino",
+            "cm": 25
+          },
+          {
+            "species": "Tinca",
+            "cm": 25
+          },
+          {
+            "species": "Trota lacustre",
+            "cm": 40
+          },
+          {
+            "species": "Trota fario",
+            "cm": 24
+          }
+        ]
+      }
+    ]
+  },
+  "limits": {
+    "page": 20,
+    "notes": [
+      "Dal limite di 10 coregoni vanno sottratte le trote, i temoli e i salmerini catturati (es. con 4 salmerini si possono tenere al massimo 6 coregoni).",
+      "Raggiunto il limite del luccio o dei salmonidi bisogna smettere di pescare per il resto della giornata.",
+      "Il limite di 5 kg può essere superato con un ultimo esemplare di grosse dimensioni e non vale per le specie alloctone dannose."
+    ],
+    "groups": [
+      {
+        "scope": "Laghi e corsi d'acqua (esclusi Verbano, Ceresio e Tresa)",
+        "rows": [
+          {
+            "species": "Luccio",
+            "limit": "1 capo"
+          },
+          {
+            "species": "Alborella",
+            "limit": "5 capi, dal 1 settembre al 15 marzo, da tenere vivi"
+          },
+          {
+            "species": "Trota marmorata",
+            "limit": "1 capo"
+          },
+          {
+            "species": "Persico trota",
+            "limit": "2 capi"
+          },
+          {
+            "species": "Lucioperca",
+            "limit": "2 capi (solo nel Lario)"
+          },
+          {
+            "species": "Temolo",
+            "limit": "2 capi"
+          },
+          {
+            "species": "Trote, salmerini e temoli",
+            "limit": "6 capi complessivi (oppure 10 coregoni)"
+          },
+          {
+            "species": "Coregone",
+            "limit": "10 capi (meno trote, temoli e salmerini catturati)"
+          },
+          {
+            "species": "Persico reale",
+            "limit": "30 capi (15 nel lago di Mezzola)"
+          },
+          {
+            "species": "Vairone",
+            "limit": "500 g"
+          },
+          {
+            "species": "Triotto",
+            "limit": "500 g"
+          },
+          {
+            "species": "Peso complessivo",
+            "limit": "5 kg"
+          }
+        ]
+      },
+      {
+        "scope": "Lago Maggiore e Lago di Lugano",
+        "rows": [
+          {
+            "species": "Salmonidi (trote, salmerini, coregoni)",
+            "limit": "15 capi complessivi, di cui massimo 5 trote o salmerini (Lago Maggiore: massimo 3 tra trote e salmerini, esclusa l'iridea)"
+          },
+          {
+            "species": "Pesce persico",
+            "limit": "50 capi (25 nel Lago Maggiore)"
+          },
+          {
+            "species": "Lucioperca",
+            "limit": "5 capi (2 nel Lago Maggiore)"
+          },
+          {
+            "species": "Luccio",
+            "limit": "2 capi"
+          }
+        ]
+      },
+      {
+        "scope": "Fiume Tresa",
+        "rows": [
+          {
+            "species": "Salmonidi",
+            "limit": "3 capi complessivi"
+          },
+          {
+            "species": "Altre specie (escluso il gardon)",
+            "limit": "5 kg"
+          }
+        ]
+      }
+    ]
+  },
+  "invasive": {
+    "page": 20,
+    "species": [
+      "Abramide",
+      "Blicca",
+      "Carassio",
+      "Carassio dorato",
+      "Pseudorasbora",
+      "Rodeo",
+      "Gardon",
+      "Barbo esotico",
+      "Aspio",
+      "Pesce gatto",
+      "Pesce siluro",
+      "Acerina"
+    ],
+    "notes": [
+      "Specie alloctone dannose: il limite di peso non si applica, non possono essere rimesse in acqua e devono essere soppresse."
+    ]
+  },
+  "rules": [
+    {
+      "title": "Posto di pesca",
+      "page": 21,
+      "text": "Chi occupa per primo il posto può chiedere che gli altri pescatori si mettano ad almeno 10 metri in linea d'aria."
+    },
+    {
+      "title": "Pesca notturna",
+      "page": 21,
+      "text": "Consentita (da un'ora dopo il tramonto a un'ora prima dell'alba) solo nelle acque di tipo A e C:\n- canna con o senza mulinello, massimo cinque ami, solo da riva. Nel Lago di Varese di notte è vietato trattenere il lucioperca; nel Lario, durante la protezione del lucioperca, vietata di notte la pesca con esche artificiali e con pesce vivo o morto;\n- bilancia per agoni e fiocina, solo nel Lario.\nNel Lario, nelle zone riservate alla pesca dilettantistica, si può pescare da barca di notte dal 15 giugno al 30 settembre fino alle 24, solo con la canna, senza traina: va rilasciato tutto tranne il siluro (a bordo solo siluri e pesce esca vivo).\nNel Verbano e nel Ceresio la pesca da riva è sempre consentita; da barca è vietata di notte."
+    },
+    {
+      "title": "Attrezzi: acque di tipo B",
+      "page": 22,
+      "text": "- Solo una canna, con massimo tre esche naturali o artificiali; ami senza ardiglione o con ardiglione schiacciato (ammesso l'ardiglione nei campi gara).\n- Vietate pasturazione, larva di mosca carnaria (cagnotto) e pesce vivo o morto come esca.\n- Vietata la pesca dai ponti e con la barca.\n- Stagione: dall'ultima domenica di febbraio alla prima domenica di ottobre, da un'ora prima dell'alba a un'ora dopo il tramonto, nei giorni consentiti (vedi periodi di divieto)."
+    },
+    {
+      "title": "Attrezzi: acque di tipo A e C",
+      "page": 23,
+      "text": "- Fino a tre canne, ciascuna con massimo cinque esche, occupando al massimo 10 m di sponda.\n- Pesca a sonda (amettiere da 6 a 15 ami) per coregone e salmerino nel Lario e nei laghi di Olginate, Garlate e Mezzola: solo da barca, vietata durante il divieto dei salmerini; si trattengono solo coregoni e salmerini.\n- Moschette per agone vietate durante il divieto dell'agone; scoubidou vietato dal 1 aprile al 15 giugno; traina vietata durante il divieto delle trote.\n- Nel Lario, durante la protezione del lucioperca, vietati da barca spinning e pesce vivo o morto a meno di 100 m da riva.\n- Tirlindana: solo nei laghi, massimo 10 esche, vietata durante la tutela del persico reale.\n### Solo acque di tipo A\n- Bilancia per pesce da esca (non nel Lago di Mezzola): lato massimo 1,5 m, maglia massimo 8 mm, a mano, solo di giorno, massimo 50 pesci al giorno tenuti vivi.\n- Bilancia per agoni (solo Lario, da riva): lato massimo 1,5 m, maglia minima 17 mm, dal termine del divieto dell'agone al 10 agosto, anche di notte.\n- Molagna (Lario, Olginate, Garlate, Mezzola) e cavedanera (Lario, Mezzola, Varese): vietate durante la protezione della trota (cavedanera anche del cavedano); massimo 20 esche per barca.\n- Fiocina (massimo 7 punte): solo nel Lario, di notte, da barca a remi, dal 15 gennaio al 1 aprile e dal 30 giugno al 15 novembre; vietata tra Punta del Pizzo e il pontile di Blevio.\n- Fucile subacqueo: solo nelle zone del Lago di Como indicate (vedi zone speciali)."
+    },
+    {
+      "title": "Esche e pasture",
+      "page": 24,
+      "text": "- Pesce vivo ammesso solo di: alborella (5 esemplari, 1 settembre – 15 marzo), agone, vairone, triotto, scardola, cavedano, gobione; gardon, carassio e persico sole solo nello stesso corpo idrico in cui sono catturati e nello stesso giorno. Massimo 50 pesci esca al giorno.\n- Nelle acque di tipo B è vietato il pesce vivo o morto come esca.\n- Camolera vietata dall'inizio del divieto della trota fino al 30 aprile.\n- Limiti giornalieri: 500 g di larve di mosca carnaria; 2,5 kg complessivi di esche e pasture (asciutte; il doppio se bagnate). Durante il divieto della carpa vietate le boiles."
+    },
+    {
+      "title": "Verbano e Ceresio: attrezzi",
+      "page": 29,
+      "text": "- Canna: massimo due canne per pescatore e 10 esche in totale.\n- Traina: canna con o senza downrigger, cavedanera e molagna vietate durante il divieto della trota; tirlindana vietata durante il divieto del persico. Massimo 6 canne e 25 esche per barca (tirlindana e cavedanera massimo 8 esche ciascuna).\n- Pesce esca: quadrato o bilancino (maglia 6–8 mm, lato massimo 1,5 m, non radente il fondo, non di notte), nassetta, bottiglia; i pesci vanno tenuti vivi.\n- Vietato usare pesci esca estranei alla fauna dei due laghi o di specie protette. Vietati live sonar e pesca a strappo."
+    },
+    {
+      "title": "Fiume Tresa",
+      "page": 32,
+      "text": "- Pesca solo da riva con una sola canna, massimo 5 ami, su tutto il corso (compreso il bacino di Creva).\n- Tra il Ponte della Dogana e la chiusa di regolazione: ammessi di notte una canna con massimo 5 ami e gli attrezzi per pesce esca.\n- Pesca notturna alla sola bottatrice a monte della diga di Creva fino al ponte di ferro di Biviglione e nel bacino.\n- Vietati sangue e uova di pesce come esca e ogni pasturazione."
+    },
+    {
+      "title": "Lago di Piano e Lago di Varese (carp fishing)",
+      "page": 25,
+      "text": "### Riserva Naturale Lago di Piano\n- Obbligatorio anche il libretto segna catture della Riserva.\n- Vietati pesce vivo, pastura con larve di mosca carnaria, ami con ardiglione e barche a motore.\n- Con artificiali oltre 4 cm: cavetto d'acciaio e monofilo oltre 0,25 mm (salvo gomme e pesci galleggianti), pinza slamatrice di almeno 20 cm e guadino a maglia morbida.\n### Carp fishing sul Lago di Varese\n- Vietato dal 1 maggio al 30 giugno; dal 1 luglio al 30 settembre vietato tra Pizzo Bodio e Pizzo di Cazzago.\n- Con barche (anche radiocomandate) solo da un'ora prima del tramonto a un'ora dopo l'alba e solo nelle postazioni numerate; area di 50 m di larghezza e massimo 200 m verso il centro.\n- Per ogni canna al giorno: 500 g di boiles e 2 kg di pastura; la pasturazione va segnalata con un gavitello."
+    }
+  ],
+  "prohibitions": {
+    "page": 26,
+    "items": [
+      "Pescare specie protette o in periodo di divieto, sotto misura o oltre i limiti di cattura",
+      "Pescare a strappo",
+      "Pescare da barca dove non consentito (es. laghi di Comabbio, Monate, Delio)",
+      "Nel Verbano e nel Ceresio: usare live sonar e pesci esca non appartenenti alla fauna dei due laghi",
+      "Nelle acque di tipo B: pasturare, usare cagnotto e pesce vivo o morto, pescare dai ponti o con la barca"
+    ],
+    "notes": [
+      "Valgono inoltre i divieti generali previsti dalla LR 31/2008 e dal Regolamento Regionale 2/2018 (esplosivi, corrente elettrica, sostanze tossiche, fonti luminose, ecc.)."
+    ]
+  },
+  "zones": [
+    {
+      "kind": "protection",
+      "title": "Lago Maggiore e Ticino: divieti di pesca",
+      "page": 37,
+      "items": [
+        "Brebbia e Ispra: area a canneto, per 20 m dalla costa",
+        "Maccagno: raggio di 50 m dalla foce del torrente Giona",
+        "Foci con divieto permanente (raggio = metà larghezza del fiume + 50 m): Cannobino, Toce, Giona, San Bernardino (anche dal ponte della SS 34 alla foce), Maggia, Ticino immissario, Verzasca; Tresa immissario (ammessa solo la pesca da riva con una canna e massimo 5 ami)",
+        "T. San Giovanni: divieto dalla prima domenica di settembre alla prima domenica di marzo",
+        "Ticino a Sesto Calende: dal prolungamento della cappella «Madonnina» al fosso Becchemia (diritto Bellini Fauser)",
+        "Angera, insenatura dell'isolino Partegora: solo da riva, una canna, massimo 5 ami"
+      ]
+    },
+    {
+      "kind": "protection",
+      "title": "Lago di Lugano e Fiume Tresa: divieti di pesca",
+      "page": 38,
+      "items": [
+        "Lavena Ponte Tresa: Lungo Argine Tresa, Piazza Europa, Piazza Mercato (Tresa)",
+        "Lavena Ponte Tresa, loc. Fontana: 20 m dalla costa lungo il canneto dello stretto di Lavena",
+        "Lavena Ponte Tresa: Ponte della Dogana e aree doganali adiacenti",
+        "Arcate del ponte diga di Melide",
+        "Foci con divieto permanente: Cuccio, Vedeggio, Cassarate, Magliasina, Laveggio",
+        "Porlezza (T. Rezzo), Claino con Osteno (T. Telo), Valsolda (T. Soldo): nel raggio di 50 m solo da riva, una canna, massimo 3 ami"
+      ]
+    },
+    {
+      "kind": "protection",
+      "title": "Lago di Como: zone di protezione (divieto di pesca)",
+      "page": 39,
+      "text": "Divieto di pesca dal 1 dicembre al 30 aprile all'interno di circa 60 porti, porticcioli e aree di ormeggio del Lario (Lecco, Malgrate, Valmadrera, Oliveto Lario, Abbadia, Mandello, Lierna, Varenna, Bellano, Dervio, Colico, Gera Lario, Domaso, Gravedona, Dongo, Musso, San Siro, Menaggio, Griante, Tremezzina, Colonno, Argegno, Brienno, Laglio, Carate Urio, Moltrasio, Cernobbio, Como, Blevio, Torno, Faggeto, Lezzeno, Bellagio): elenco completo nel prontuario.\nDivieto anche davanti a Villa Monastero (Varenna), fino a metà lago."
+    },
+    {
+      "kind": "restriction",
+      "title": "Lago di Como: zone di tutela ittica (solo da terra, una canna, massimo tre ami)",
+      "page": 40,
+      "items": [
+        "Colico e Gera Lario: foce dell'Adda (circa 400 m, fino a 100 m dalla costa)",
+        "Colico: dal torrente Inganna fino a circa 100 m a nord della foce del Perlino (840 m)",
+        "Perledo e Varenna: dallo scivolo del Lido di Varenna alla punta del «Faro»",
+        "Varenna, Fiumelatte (1 marzo – 10 agosto) e Mandello del Lario, Lido – Riva Grande (1 marzo – 10 agosto)",
+        "Argegno (albergo Belvedere – foce del Telo), Menaggio (Minigolf – lido), Dongo (confine Musso – chiesa di S. Stefano), Gravedona (foce del Liro), Domaso (foce del Livo), Laglio (cimitero – ex cantiere Branduardi)"
+      ]
+    },
+    {
+      "kind": "special",
+      "title": "Lago di Como: zone riservate alla pesca dilettantistica",
+      "page": 41,
+      "items": [
+        "Como, Blevio, Cernobbio: a sud della congiungente Punta del Pizzo – pontile di Blevio (vietata la fiocina)",
+        "Lezzeno (Sossana), Tremezzo, Menaggio, S. Siro, Bellagio, Musso (tutto il comune), Gravedona: fasce di 100 m dalla riva",
+        "Lierna (250 m da riva, circa 1300 m), Colico loc. Campeggio (250 m da riva, circa 800 m), Perledo (90 m da riva, circa 500 m)"
+      ]
+    },
+    {
+      "kind": "special",
+      "title": "Lago di Como e Garlate: zone dove è consentita la pesca subacquea",
+      "page": 42,
+      "text": "Solo per maggiori di 16 anni con licenza, in apnea, dall'alba al tramonto, con fucile senza carica esplosiva e senza fonti luminose.",
+      "items": [
+        "Musso: tutto il litorale; S. Siro: dalla punta di Gaeta alla foce del Serio",
+        "Cernobbio e Moltrasio: dalla scalinata a sud di Punta di Pizzo a villa Fontanelle; Tremezzina: dal pontile di Azzano alla punta di Balbianello",
+        "Bellagio: da Punta Spartivento a Pescallo; Torno e Faggeto Lario: dalla «Plinianina» al Cantiere Mostes",
+        "Malgrate e Valmadrera; Colico (Laghetto di Piona e loc. Campeggio); Abbadia Lariana e Lecco (golfo delle Caviate – «La Rosa»)",
+        "Perledo e Bellano (Riva di Gittana esclusa); Mandello (Moregallo – confine Valbrona); Oliveto Lario (1 km dal confine con Como)",
+        "Lago di Garlate (Lecco): da 100 m a nord del molino natante di Vercurago alla riva del Campeggio di Rivabella"
+      ]
+    },
+    {
+      "kind": "restriction",
+      "title": "Lago di Como: altre zone con limitazioni (1 marzo – 10 agosto)",
+      "page": 43,
+      "items": [
+        "Dervio: dal porto al cantiere della Navigazione, 100 m dalla costa: solo da riva, una canna, massimo 5 esche, senza pasturare; barca oltre 100 m da riva",
+        "Bellano: dalla darsena del Circolo Velico allo scivolo dopo il Lido e torrente Pioverna fino alla prima briglia: solo da riva, una canna, massimo 5 esche, senza pasturare; barca vietata tutto l'anno entro 100 m"
+      ]
+    },
+    {
+      "kind": "protection",
+      "title": "Provincia di Varese: laghi con divieto di pesca",
+      "page": 43,
+      "items": [
+        "Lago di Varese, Schiranna: davanti alla Società Canottieri (250 m, fino a 50 m dalla riva)",
+        "Lago di Varese, Gavirate loc. Oltrona: davanti alla foce del Tinella",
+        "Lago di Biandronno, Lago di Ganna, laghetto dell'area «Puraa» (Comabbio): pesca vietata in tutto il lago"
+      ]
+    },
+    {
+      "kind": "protection",
+      "title": "Acque correnti: zone di protezione e ripopolamento (divieto di pesca)",
+      "page": 44,
+      "items": [
+        "Varese: T. Giona (Maccagno, foce – seconda briglia), T. Margorabbia (confluenza Tresa – prima briglia), T. Tarca (Cadegliano Viconago), T. Chiesone (Mesenzana), T. Trallo (Brusimpiano), T. Lisascora (intero corso), T. Boggione e affluenti (Valganna), T. Valmolina e Rio Brivola (Brinzio), T. Viganella (Gemonio), T. Acquanegra e Barona (Travedona Monate), T. Tinella (Gavirate), T. Brugo e Roggia di Rialto (Laveno), T. Bevera (Cantello, Varese)",
+        "Como: Lambro immissario (Caslino d'Erba), T. Telo di Argegno (Schignano), T. Nosee (Nesso), Roggia di Alserio",
+        "Lecco: T. Caldone (Morterone, alta Val Boazzo), T. Troggia (Introbio, sopra Bocca di Biandino), Adda a Lecco sui letti di frega artificiali (1 aprile – 30 giugno)"
+      ]
+    },
+    {
+      "kind": "restriction",
+      "title": "Acque correnti: zona di tutela ittica",
+      "page": 45,
+      "items": [
+        "Adda a Olginate e Calolziocorte: in doppia sponda dalle paratoie della diga di Olginate al ponte stradale – solo da terra, una canna, massimo tre ami"
+      ]
+    },
+    {
+      "kind": "nokill",
+      "title": "Tratti no kill (mosca con coda di topo o esche artificiali)",
+      "page": 45,
+      "text": "Amo senza ardiglione (o schiacciato) e rilascio immediato di tutto il pescato.",
+      "items": [
+        "Mosca con coda di topo: T. Meria (Mandello, dallo stabilimento Carcano alla foce), T. Varrone (Dervio, dal ponte alla foce al ponte della SP 72), T. Lambro (Castelmarte – stazione di Canzo-Asso)",
+        "Esche artificiali: T. Margorabbia (dal ponte di Grantola alla briglia di Mesenzana; da ottobre a febbraio solo a piede asciutto), T. Breggia (Como, Cernobbio, Maslianico: tutto l'anno e tutti i giorni), T. Varrone (Dervio, rete anti-alluvione – briglia della centrale), T. Pioverna (Bellano, circa 800 m dalla foce, fine dell'orrido)"
+      ]
+    },
+    {
+      "kind": "winter",
+      "title": "Acque di tipo B con pesca invernale",
+      "page": 46,
+      "text": "Qui si può pescare anche dalla prima domenica di ottobre all'ultima domenica di febbraio:",
+      "items": [
+        "Fiume Olona (VA): dalle sorgenti al Ponte di Vedano, con rilascio di tutto il pescato",
+        "Torrente Pioverna (LC): dal ponte di Prato San Pietro a 200 m a valle della Rossiga; si può trattenere solo la trota iridea",
+        "Torrente Breggia (CO): dalla foce al ponte presso la frontiera",
+        "Torrente Margorabbia (VA): dal ponte di Grantola alla briglia di Mesenzana, solo artificiali, no kill, a piede asciutto"
+      ]
+    },
+    {
+      "kind": "special",
+      "title": "Tratti di pesca facilitata (riserve turistiche)",
+      "page": 46,
+      "items": [
+        "Torrente Pioverna (Cortenova): da 200 m a valle della Rossiga al ponte di Prato S. Pietro (1400 m). Permesso FIPSAS Lecco; aperto tutti i giorni tranne il mercoledì (festivi esclusi); giovedì solo mosca no kill. Orari: 1 aprile – 30 settembre 7–20; 1 ottobre – 31 marzo 8–17",
+        "Torrente Livo (Domaso): da 200 m a valle del Ponte dell'Eden alla briglia selettiva circa 800 m a monte"
+      ]
+    },
+    {
+      "kind": "competition",
+      "title": "Campi gara",
+      "page": 47,
+      "text": "Campi gara in acque di tipo B (Varrone, Varroncello, Caldone – anche invernale, Gallavesa, Pioverna e altri torrenti di Lecco e Como) e in acque di tipo A e C (Lario, Adda, laghi di Garlate, Olginate, Pusiano, Annone, Varese, Ceresio): elenco completo nel prontuario.\nNelle gare con pesce tenuto vivo e liberato a fine gara si possono trattenere barbo, carpa, cavedano, pigo, tinca, persico reale e savetta anche sotto misura o in periodo di divieto."
+    }
+  ]
+}

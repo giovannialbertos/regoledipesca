@@ -1,0 +1,372 @@
+{
+ "id": 2,
+ "name": "Asta del fiume Po",
+ "updated": "2022",
+ "pdf": "Prontuario bacino 2 - Asta fiume Po (2022).pdf",
+ "warning": "Il prontuario di questo bacino risale al 2022: alcune norme potrebbero essere cambiate (ad esempio le disposizioni nazionali sull'anguilla del 2026). Verifica presso gli uffici regionali.",
+ "authority": {
+  "name": "AFCP / UTR territorialmente competente (Pavia, Lodi, Cremona, Mantova)"
+ },
+ "territory": {
+  "page": 1,
+  "text": "L'asta del fiume Po nelle province di Pavia, Lodi, Cremona e Mantova, compresi lanche, morte e mortizze, più i territori in destra Po dell'Oltrepò mantovano (fiume Secchia e tutti i canali di bonifica e irrigazione).\nA nord è delimitato dal confine col Piemonte (Frascarolo – Mezzana Bigli) e poi dall'argine maestro del Po fino a Ostiglia; da Ostiglia a Felonica e a est dal confine col Veneto; a sud dall'argine maestro in destra Po in provincia di Pavia e poi dal confine con l'Emilia-Romagna. Alle confluenze, il confine è la linea che congiunge gli apici delle foci degli immissari."
+ },
+ "license": {
+  "page": 2,
+  "text": "Nelle acque in concessione o soggette a diritto esclusivo di pesca (elencate in appendice) serve, oltre alla licenza, il permesso del concessionario o del titolare del diritto (in gran parte tessera FIPSAS)."
+ },
+ "classification": {
+  "page": 2,
+  "text": "Tutte le acque del bacino sono classificate come acque di tipo C (art. 137 LR 31/2008)."
+ },
+ "boat": {
+  "page": 2,
+  "text": "- Consentita solo sul fiume Po e nei luoghi raggiungibili in barca dall'alveo principale, solo con canna-lenza e senza ecoscandaglio, da un'ora prima dell'alba a un'ora dopo il tramonto.\n- Sempre vietata la pesca da barconi e case galleggianti, anche se ancorati alla sponda. Ammessa la canna-lenza da pontili o altre strutture fisse di attracco, nel rispetto della proprietà privata.\n- Non si devono disturbare i pescatori da riva, pena l'obbligo di spostarsi.\n- Vietata la pesca «a traina» con esche artificiali e naturali.\n- Non consentito il belly boat («ciambellone»)."
+ },
+ "closures": {
+  "page": 3,
+  "notes": [
+   "Anguilla: Decreto n. 2539 del 27/02/2020 (D.M. n. 403 del 25 luglio 2019). Il prontuario è del 2022: verifica le disposizioni nazionali più recenti sull'anguilla."
+  ],
+  "groups": [
+   {
+    "rows": [
+     {
+      "species": "Alborella",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Anguilla",
+      "from": "1 gennaio",
+      "to": "31 dicembre",
+      "note": "il prontuario 2022 indica il divieto 1 ott–31 mar; nel 2026 la pesca dell'anguilla è vietata tutto l'anno dal D.M. 4 marzo 2026 (norma nazionale)"
+     },
+     {
+      "species": "Barbo",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Carpa",
+      "from": "15 aprile",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Cavedano",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Lucioperca",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Luccio",
+      "from": "1 gennaio",
+      "to": "15 aprile"
+     },
+     {
+      "species": "Pesce persico",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Persico trota",
+      "from": "15 aprile",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Pigo",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Tinca",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Triotto",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Trota fario",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     },
+     {
+      "species": "Vairone",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     }
+    ]
+   }
+  ]
+ },
+ "protected": {
+  "page": 3,
+  "species": [
+   "Barbo canino",
+   "Cheppia",
+   "Cobite comune",
+   "Cobite mascherato",
+   "Cobite barbatello",
+   "Lampreda padana",
+   "Lasca",
+   "Panzarolo",
+   "Savetta",
+   "Scazzone",
+   "Spinarello",
+   "Ghiozzo padano",
+   "Cagnetta",
+   "Trota marmorata",
+   "Temolo"
+  ],
+  "notes": [
+   "In caso di cattura accidentale di Storione comune, cobice o ladano è obbligatorio segnalarla all'ufficio regionale territorialmente competente."
+  ]
+ },
+ "sizes": {
+  "page": 3,
+  "notes": [
+   "Lunghezza misurata dall'apice del muso all'estremità della pinna caudale."
+  ],
+  "groups": [
+   {
+    "rows": [
+     {
+      "species": "Anguilla",
+      "cm": 50
+     },
+     {
+      "species": "Barbo",
+      "cm": 30
+     },
+     {
+      "species": "Carpa",
+      "cm": 35
+     },
+     {
+      "species": "Cavedano",
+      "cm": 30
+     },
+     {
+      "species": "Lucioperca",
+      "cm": 35
+     },
+     {
+      "species": "Luccio",
+      "cm": 60,
+      "note": "rilascio obbligatorio sopra i 90 cm"
+     },
+     {
+      "species": "Pesce persico",
+      "cm": 20
+     },
+     {
+      "species": "Persico trota",
+      "cm": 30
+     },
+     {
+      "species": "Pigo",
+      "cm": 40
+     },
+     {
+      "species": "Tinca",
+      "cm": 35
+     },
+     {
+      "species": "Trota fario",
+      "cm": 22
+     }
+    ]
+   }
+  ]
+ },
+ "limits": {
+  "page": 4,
+  "notes": [
+   "Obbligo di rilascio immediato dei Lucci oltre 90 cm e delle Carpe oltre 8 kg.",
+   "I limiti non si applicano a gare e manifestazioni. Il limite di peso può essere superato con un ultimo esemplare di grosse dimensioni. Raggiunti i limiti bisogna smettere di pescare."
+  ],
+  "groups": [
+   {
+    "rows": [
+     {
+      "species": "Persico reale",
+      "limit": "10 capi"
+     },
+     {
+      "species": "Persico trota",
+      "limit": "3 capi"
+     },
+     {
+      "species": "Luccio",
+      "limit": "2 capi"
+     },
+     {
+      "species": "Vairone",
+      "limit": "500 g"
+     },
+     {
+      "species": "Triotto",
+      "limit": "500 g"
+     },
+     {
+      "species": "Alborella",
+      "limit": "500 g"
+     },
+     {
+      "species": "Peso complessivo (comprese le specie sopra)",
+      "limit": "5 kg"
+     }
+    ]
+   }
+  ]
+ },
+ "invasive": {
+  "page": 4,
+  "species": [
+   "Abramide",
+   "Blicca",
+   "Carassio",
+   "Carassio dorato",
+   "Pseudorasbora",
+   "Rodeo",
+   "Gardon (Rutilo)",
+   "Barbo esotico",
+   "Aspio",
+   "Pesce gatto (tutte le specie)",
+   "Pesce siluro",
+   "Acerina"
+  ],
+  "notes": [
+   "Specie alloctone dannose: senza limiti di cattura, non possono essere rimesse in acqua e devono essere soppresse."
+  ]
+ },
+ "rules": [
+  {
+   "title": "Posto di pesca",
+   "page": 4,
+   "text": "Il posto spetta al primo pescatore arrivato, che può chiedere agli altri di stare ad almeno 10 metri, in tutte le direzioni."
+  },
+  {
+   "title": "Attrezzi consentiti",
+   "page": 4,
+   "text": "### Canna-lenza\n- Massimo due ami per canna, salvo lo spinning con esche artificiali dove sono ammesse le ancorette.\n- Camolera ammessa con massimo 5 ami, escluso il periodo di frega del barbo (1 maggio – 30 giugno).\n### Bilancia\n- Maglia non inferiore a 10 mm; manovrata solo a mano con palo di massimo 10 m (ammessa la carrucola; vietate funi attraverso il corpo idrico e impianti fissi, salvo la forcella).\n- Solo di giorno, da riva, a piede asciutto, in senso verticale; ad almeno 15 m da un'altra bilancia (anche tra rive opposte).\n- Vietata dal 1 maggio al 30 giugno e dove occupa più di un terzo della larghezza dello specchio d'acqua.\n- Con autorizzazione regionale è consentito il «bilancione» da natante sul Po tra la SP 27 (Castelnuovo Bocca d'Adda) e il ponte di Casalmaggiore (SP 343 R).\n### Altro\n- Il raffio è ammesso solo per recuperare un siluro già allamato."
+  },
+  {
+   "title": "Esche e pasture",
+   "page": 5,
+   "text": "- Massimo 500 g di larve di mosca carnaria e complessivi 2,5 kg di esche e pasture pronte all'uso al giorno (pastura asciutta; il doppio se bagnata).\n- Durante il divieto della carpa sono vietati boiles, pellets e mais."
+  },
+  {
+   "title": "Pesce vivo",
+   "page": 5,
+   "text": "- Come esca viva sono ammessi solo: Barbo, Carassio, Scardola, Triotto, Vairone (rispettando misure minime e periodi di divieto).\n- Gardon, Breme e Aspio possono essere usati come esca solo se catturati e usati sul luogo di pesca, senza rilasciarli vivi.\n- Nel fiume Po è ammesso il Cefalo come esca per il siluro."
+  },
+  {
+   "title": "Altre disposizioni sul Po",
+   "page": 6,
+   "text": "- Vietato usare natanti, anche radiocomandati, per posizionare esche o pasturare al largo pescando da riva.\n- Vietato posizionare al largo boe, gavitelli, pali o altri riferimenti.\n- Vietato il sistema break-line e tendere lenze da sponda a sponda o in modo da intralciare la navigazione: le lenze vanno posizionate con dispositivi affondatori."
+  },
+  {
+   "title": "Pesca notturna",
+   "page": 6,
+   "text": "- Consentita da riva, da un'ora dopo il tramonto a un'ora prima dell'alba.\n- Esche ammesse di notte: solo lombrico, pesce esca vivo o morto e boiles.\n- Di notte si può trattenere solo un esemplare di Anguilla.\n- Obbligo di trattenere le specie alloctone: Siluro, Carpa erbivora, Abramide, Blicca, Carassio, Pseudorasbora, Tilapia, Alborella europea, Barbo europeo, Persico sole, Aspio, Rodeo amaro, Gardon, Misgurno, Pesce gatto (tutte le specie), Acerina, Gambusia. Tutte le altre specie vanno rilasciate subito."
+  }
+ ],
+ "prohibitions": {
+  "page": 6,
+  "items": [
+   "Pescare con esplosivi, corrente elettrica o sostanze che stordiscono o uccidono i pesci",
+   "Collocare reti o attrezzi che occupino più di un terzo della larghezza del corpo idrico",
+   "Usare l'ecoscandaglio",
+   "Usare il guadino se non per recuperare il pesce già allamato",
+   "Pescare a strappo o con le mani",
+   "Prosciugare, deviare o ingombrare i corsi d'acqua, smuovere il fondo",
+   "Pescare quando il corpo idrico è in asciutta completa",
+   "Pasturare con sangue (solido o liquido) o sostanze chimiche; usare sangue solido come esca",
+   "Usare fonti luminose durante la pesca",
+   "Pescare attraverso aperture nel ghiaccio",
+   "Manovrare paratie",
+   "Collocare reti o attrezzi (esclusa la lenza) a meno di 40 m da scale di risalita, opere idrauliche trasversali, centrali idroelettriche e loro sbocchi, cascate e ponti",
+   "Abbandonare esche, pesce, attrezzi o rifiuti in acqua o a terra",
+   "Detenere sul luogo di pesca attrezzi non consentiti, o consentiti ma nei periodi in cui sono vietati",
+   "Qualsiasi commercio del pescato non professionale"
+  ]
+ },
+ "zones": [
+  {
+   "kind": "special",
+   "title": "Diritti esclusivi di pesca e acque in concessione (FIPSAS)",
+   "page": 9,
+   "text": "Nei diritti esclusivi la pesca è riservata ai detentori, che possono rilasciare permessi e introdurre regolamenti propri; sono segnalati da cartelli. Nelle acque seguenti serve la tessera FIPSAS.",
+   "items": [
+    "Cremona: Canale Cona (San Daniele Po – Motta Baluffi), Dosolo Dugale, Pozzolo Dugale, Canale Riolo (http://www.fipsascremona.it)",
+    "Mantova: Fiume Po e Fiume Secchia; elenco completo: http://www.fipsasmantova.it/it/pescare-a-mantova/acque-convenzionate",
+    "Lodi: elenco completo: http://www.fipsaslodi.it/files/seg_doc_acque_in_concessione.pdf",
+    "Pavia: Fiume Po dalla foce del Tanaro all'Agogna; dall'Agogna allo Staffora Vecchio; dallo Staffora Vecchio al Rotto di Rea Po; dal Rotto di Rea Po al Torrente Bardonezza (Arena Po) e tratti in sponda sinistra fino al colatore Olonetta (Pieve Porto Morone)",
+    "Pavia: Lancone di Portalbera; lanche, valli, mortizze, rami vivi e morti nei confini indicati",
+    "Pavia: Fiume Ticino dal Ponte Coperto di Pavia allo sbocco in Po; Lanca delle Ciottole",
+    "Pavia: Fiume Olona dal salto della «Ferma» o «Travacca» (Costa de' Nobili) allo sbocco in Po",
+    "Pavia: Fiume Sesia a Candia Lomellina e Lanca «Sesia Morta»; dal torrente Bona alla confluenza col Po (con la lanca «Del Conte»)"
+   ]
+  },
+  {
+   "kind": "special",
+   "title": "Zone a regolamentazione speciale",
+   "page": 11,
+   "items": [
+    "Riserva Naturale Lanca di Gerole (Motta Baluffi, Torricella del Pizzo - CR): pesca solo da terra con una sola canna, esclusivamente nelle postazioni individuate, nella lanca di pennello e nel tratto fluviale davanti alla riserva",
+    "Riserva naturale Bosco Ronchetti (Pieve d'Olmi, San Daniele Po, Stagno Lombardo - CR): pesca solo nel tratto fluviale davanti alla riserva, da terra, con una sola canna; vietata ogni pasturazione",
+    "Zona di tutela ittica Lanche dell'Antenna (Stagno Lombardo, Porto Polesine): pesca solo da terra con una sola canna-lenza"
+   ]
+  },
+  {
+   "kind": "protection",
+   "title": "Zone di protezione e divieto di pesca",
+   "page": 12,
+   "items": [
+    "Lancone di Gussola (zona di protezione e ripopolamento): tutto il lancone, escluse le due rive lungo la strada che dall'argine porta alla cascina Palazzo",
+    "Fiume Po: dalla diga della centrale Enel di Monticelli d'Ongina (PC) alla prima curva della strada arginale sterrata (400 m) – divieto di pesca"
+   ]
+  },
+  {
+   "kind": "restriction",
+   "title": "Zone di divieto di utilizzo della bilancia",
+   "page": 12,
+   "items": [
+    "Roggia Cona: da Cascina Bertolina, a valle dell'argine maestro, fino al Canale di Breme (Candia Lomellina, Breme)",
+    "Canale di Breme: tratto di competenza provinciale (Breme)",
+    "Sesia Morta: tratto in provincia di Pavia (Candia Lomellina, Breme)",
+    "Canale Morabiano: tratto in provincia di Pavia (Sartirana, Torreberetti, Frascarolo)",
+    "Canale Riadino: dalla strada Pieve del Cairo-Cambiò al ponte in loc. Lazzareto",
+    "Lanca del Molino (Suardi, Gambarana)",
+    "Torrente Agogna: dalla passerella di Casoni Borroni allo sbocco in Po (Mezzana Bigli), a valle dell'argine maestro",
+    "Colatore Ariazzolo (Mezzana Bigli, Sannazzaro, Pieve Albignola), a valle dell'argine maestro",
+    "Colatore Agognetta di Sannazzaro",
+    "Scolo Morciscia e Po Morto (Linarolo, Belgioioso, Spessa)",
+    "Canarolo di Torre de' Negri (Torre de' Negri, Spessa, Belgioioso)"
+   ]
+  },
+  {
+   "kind": "competition",
+   "title": "Campi gara permanenti",
+   "page": 10,
+   "items": [
+    "Sabbioncello (MN): dal ponte Bondanello - S. Giacomo delle Segnate al ponte di S. Lucia",
+    "Canale Parmigiana Moglia (MN) ed Emissario Parmigiana Moglia",
+    "Collettore Principale Bonifica Mantovana Reggiana (MN), vari tratti, e tratto in comune di Pegognaga",
+    "Canale Fossalta Inferiore (Sermide) e Superiore (Revere); Canale Diversivo-Reverese (Revere)",
+    "Fiume Po a Castelnuovo Bocca d'Adda (LO), km 13,800 – 15,000; a Caselle Landi (LO), km 16,000 – 16,500",
+    "Fiume Adda a Castelnuovo Bocca d'Adda (LO): da 100 m a valle dell'ultima briglia allo sbocco in Po",
+    "Fiume Po (PV): campi PO1 – PO10 (Pieve del Cairo, Mezzana Bigli, Zinasco, Bastida Pancarana, San Zenone, Spessa, Monticelli Pavese – Chignolo Po)",
+    "Fiume Ticino: dall'idrometro della Becca a risalire per circa 600 m (Valle Salimbene)"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,1134 @@
+{
+ "id": 14,
+ "name": "Sebino",
+ "updated": "2026",
+ "pdf": "Prontuario bacino 14 - Sebino (2026).pdf",
+ "authority": {
+  "name": "Strutture AFCP di Bergamo e Brescia",
+  "email": "agricolturabergamo@pec.regione.lombardia.it",
+  "phone": "Bergamo 035 273351/371 · Brescia 030 3462317/361/305/366",
+  "address": "Bergamo: Viale Papa Giovanni XXIII 106 · Brescia: Via Dalmazia 92/94 (lun–ven 9.00–12.30). Lago di Endine e campi gara BG: FIPSAS Bergamo, Via Monte Gleno 2/L, tel. 035 232586"
+ },
+ "territory": {
+  "page": 4,
+  "text": "Tutto il Lago d'Iseo (province di Bergamo e Brescia) con i tributari diretti (escluso l'Oglio prelacuale), i bacini dei fiumi Borlezza e Cherio con gli affluenti, i laghi di Endine e Gaiano, la Riserva «Torbiere del Sebino» e l'Oglio sublacuale da Sarnico/Paratico all'autostrada A4."
+ },
+ "license": {
+  "page": 5,
+  "text": "Licenza regionale di tipo B (vedi sopra).\n### Lago di Endine\nIl lago è in diritto esclusivo dei Comuni rivieraschi, affidato all'ATS Lago di Endine: oltre alla licenza servono la tessera FIPSAS e il tesserino segnacatture (info: FIPSAS Bergamo, tel. 035 232586).\n### Torbiere del Sebino\nNelle aree di pesca 1 e 2 serve il ticket d'accesso dagli erogatori all'ingresso.\n### Diritti esclusivi\nNei tratti con diritti esclusivi, segnalati, serve il permesso del concessionario o del proprietario."
+ },
+ "classification": {
+  "page": 4,
+  "groups": [
+   {
+    "type": "A",
+    "label": "Acque di tipo A",
+    "items": [
+     "Lago d'Iseo, dalla foce dell'Oglio a Costa Volpino al ponte Sarnico–Paratico"
+    ]
+   },
+   {
+    "type": "B",
+    "label": "Acque di tipo B (a salmonidi)",
+    "items": [
+     "Immissari del Lago d'Iseo",
+     "Immissari del Lago d'Endine, torrenti Guerna e Bragazzo, emissario del Lago di Gaiano"
+    ]
+   },
+   {
+    "type": "C",
+    "label": "Acque di tipo C",
+    "items": [
+     "Torbiere del Sebino, laghi di Endine e Gaiano, Fiume Oglio sublacuale e tutte le altre acque"
+    ]
+   }
+  ],
+  "notes": []
+ },
+ "boat": {
+  "page": 11,
+  "text": "Natante ancorato o in movimento solo nei laghi di Iseo, Endine e Gaiano; altrove solo se appoggiato con un'estremità alla riva. Belly boat consentito nelle acque di tipo A e C, salvo divieti per la sicurezza della navigazione. Non si deve disturbare chi pesca da riva."
+ },
+ "closures": {
+  "page": 7,
+  "notes": [
+   "I divieti decorrono da un'ora dopo il tramonto del giorno di inizio a un'ora prima dell'alba del giorno di fine.",
+   "È vietato detenere pesce in periodo di divieto vicino ai corpi idrici anche se non si pesca."
+  ],
+  "groups": [
+   {
+    "scope": "Lago d'Iseo (acque di tipo A)",
+    "rows": [
+     {
+      "species": "Agone",
+      "from": "15 maggio",
+      "to": "15 giugno",
+      "note": "dal 15 al 30 giugno si può trattenere solo il mercoledì, il sabato e la domenica"
+     },
+     {
+      "species": "Anguilla",
+      "from": "1 gennaio",
+      "to": "31 dicembre",
+      "note": "nel 2026 vietata tutto l'anno (D.M. 4 marzo 2026); negli anni normali divieto 1 ott–31 mar"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Carpa",
+      "from": "1 giugno",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Cavedano",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Coregone",
+      "from": "1 novembre",
+      "to": "15 gennaio"
+     },
+     {
+      "species": "Luccio",
+      "from": "1 marzo",
+      "to": "30 aprile"
+     },
+     {
+      "species": "Persico reale",
+      "from": "1 aprile",
+      "to": "15 maggio"
+     },
+     {
+      "species": "Persico trota",
+      "from": "1 maggio",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Pigo",
+      "from": "20 aprile",
+      "to": "20 maggio"
+     },
+     {
+      "species": "Salmerino alpino",
+      "from": "1 dicembre",
+      "to": "20 gennaio"
+     },
+     {
+      "species": "Temolo",
+      "from": "15 dicembre",
+      "to": "30 aprile"
+     },
+     {
+      "species": "Tinca",
+      "from": "15 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Trote di tutte le specie",
+      "from": "1 dicembre",
+      "to": "20 gennaio"
+     }
+    ]
+   },
+   {
+    "scope": "Laghi di Endine e Gaiano",
+    "rows": [
+     {
+      "species": "Anguilla",
+      "from": "1 gennaio",
+      "to": "31 dicembre",
+      "note": "nel 2026 vietata tutto l'anno (D.M. 4 marzo 2026); negli anni normali divieto 1 ott–31 mar"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Carpa",
+      "from": "20 maggio",
+      "to": "20 giugno",
+      "note": "nel Lago di Endine obbligo di rilascio (salvo manifestazioni autorizzate)"
+     },
+     {
+      "species": "Cavedano",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Luccio",
+      "from": "1 febbraio",
+      "to": "31 marzo",
+      "note": "nel Lago di Gaiano obbligo di rilascio"
+     },
+     {
+      "species": "Persico reale",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Persico trota",
+      "from": "1 aprile",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Tinca",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Trota fario",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     }
+    ]
+   },
+   {
+    "scope": "Fiume Oglio sublacuale",
+    "rows": [
+     {
+      "species": "Anguilla",
+      "from": "1 gennaio",
+      "to": "31 dicembre",
+      "note": "nel 2026 vietata tutto l'anno (D.M. 4 marzo 2026); negli anni normali divieto 1 ott–31 mar"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Carpa",
+      "from": "15 aprile",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Cavedano",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Luccio",
+      "from": "1 gennaio",
+      "to": "15 aprile"
+     },
+     {
+      "species": "Lucioperca",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Persico reale",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Persico trota",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Pigo",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Tinca",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Trota fario",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     },
+     {
+      "species": "Vairone",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     }
+    ]
+   },
+   {
+    "scope": "Altre acque di tipo C",
+    "rows": [
+     {
+      "species": "Anguilla",
+      "from": "1 gennaio",
+      "to": "31 dicembre",
+      "note": "nel 2026 vietata tutto l'anno (D.M. 4 marzo 2026); negli anni normali divieto 1 ott–31 mar"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Carpa",
+      "from": "15 aprile",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Cavedano",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Luccio",
+      "from": "1 gennaio",
+      "to": "15 aprile"
+     },
+     {
+      "species": "Persico reale",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Persico trota",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Scardola",
+      "from": "1 maggio",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Temolo",
+      "from": "15 dicembre",
+      "to": "30 aprile"
+     },
+     {
+      "species": "Tinca",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Trota fario e Trota marmorata (e ibridi)",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     },
+     {
+      "species": "Vairone",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     }
+    ]
+   },
+   {
+    "scope": "Acque di tipo B (immissari dei laghi, T. Guerna e Bragazzo)",
+    "rows": [
+     {
+      "species": "Tutte le specie",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio",
+      "note": "stagione di pesca chiusa nelle acque di tipo B"
+     },
+     {
+      "species": "Anguilla",
+      "from": "1 gennaio",
+      "to": "31 dicembre",
+      "note": "nel 2026 vietata tutto l'anno (D.M. 4 marzo 2026); negli anni normali divieto 1 ott–31 mar"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Cavedano",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Luccio",
+      "from": "20 febbraio",
+      "to": "31 marzo"
+     },
+     {
+      "species": "Temolo",
+      "from": "15 dicembre",
+      "to": "30 aprile"
+     },
+     {
+      "species": "Trota fario e Trota marmorata (e ibridi)",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     },
+     {
+      "species": "Vairone",
+      "from": "15 aprile",
+      "to": "31 maggio"
+     }
+    ]
+   },
+   {
+    "scope": "Torbiere del Sebino – Area 1 (Lame)",
+    "note": "Solo dalle piazzole numerate, a piede asciutto, max 2 persone per piazzola.",
+    "rows": [
+     {
+      "species": "Tutte le specie",
+      "from": "1 febbraio",
+      "to": "15 giugno",
+      "note": "divieto assoluto per la riproduzione di uccelli e pesci"
+     },
+     {
+      "species": "Anguilla",
+      "from": "1 gennaio",
+      "to": "31 dicembre",
+      "note": "nel 2026 vietata tutto l'anno (D.M. 4 marzo 2026); negli anni normali divieto 1 ott–31 mar"
+     },
+     {
+      "species": "Persico reale",
+      "from": "5 aprile",
+      "to": "20 maggio"
+     },
+     {
+      "species": "Luccio",
+      "from": "20 febbraio",
+      "to": "30 aprile"
+     },
+     {
+      "species": "Tinca",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Vairone",
+      "from": "15 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Cavedano",
+      "from": "1 maggio",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Carpa",
+      "from": "15 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Scardola",
+      "from": "1 maggio",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Persico trota",
+      "from": "15 aprile",
+      "to": "31 maggio"
+     }
+    ]
+   },
+   {
+    "scope": "Torbiere del Sebino – Area 2 (bacini meridionali)",
+    "note": "Solo da riva, tutto l'anno.",
+    "rows": [
+     {
+      "species": "Anguilla",
+      "from": "1 gennaio",
+      "to": "31 dicembre",
+      "note": "nel 2026 vietata tutto l'anno (D.M. 4 marzo 2026); negli anni normali divieto 1 ott–31 mar"
+     },
+     {
+      "species": "Persico reale",
+      "from": "5 aprile",
+      "to": "20 maggio"
+     },
+     {
+      "species": "Luccio",
+      "from": "20 febbraio",
+      "to": "30 aprile"
+     },
+     {
+      "species": "Tinca",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Vairone",
+      "from": "15 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Cavedano",
+      "from": "1 maggio",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Carpa",
+      "from": "15 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Scardola",
+      "from": "1 maggio",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Persico trota",
+      "from": "15 aprile",
+      "to": "31 maggio"
+     }
+    ]
+   }
+  ]
+ },
+ "protected": {
+  "page": 10,
+  "species": [
+   "Storione comune",
+   "Storione ladano",
+   "Storione cobice",
+   "Alborella"
+  ],
+  "groups": [
+   {
+    "scope": "Laghi di Endine e Gaiano",
+    "species": [
+     "Barbo canino",
+     "Cobite comune",
+     "Cobite mascherato",
+     "Ghiozzo padano",
+     "Lasca",
+     "Lampreda padana",
+     "Panzarolo",
+     "Scazzone",
+     "Pigo",
+     "Savetta",
+     "Spinarello"
+    ]
+   },
+   {
+    "scope": "Altre acque di tipo C",
+    "species": [
+     "Barbo canino",
+     "Cobite comune",
+     "Cobite mascherato",
+     "Ghiozzo padano",
+     "Lasca",
+     "Lampreda padana",
+     "Panzarolo",
+     "Scazzone",
+     "Pigo",
+     "Savetta",
+     "Spinarello"
+    ]
+   },
+   {
+    "scope": "Acque di tipo B (immissari dei laghi, T. Guerna e Bragazzo)",
+    "species": [
+     "Barbo canino",
+     "Cobite comune",
+     "Cobite mascherato",
+     "Ghiozzo padano",
+     "Lasca",
+     "Lampreda padana",
+     "Panzarolo",
+     "Scazzone",
+     "Pigo",
+     "Savetta",
+     "Spinarello"
+    ]
+   },
+   {
+    "scope": "Fiume Oglio sublacuale",
+    "species": [
+     "Barbo canino",
+     "Cheppia",
+     "Cobite comune",
+     "Cobite mascherato",
+     "Ghiozzo padano",
+     "Lasca",
+     "Lampreda padana",
+     "Panzarolo",
+     "Savetta",
+     "Scazzone",
+     "Spinarello",
+     "Temolo",
+     "Trota marmorata (e ibridi)"
+    ]
+   },
+   {
+    "scope": "Torbiere del Sebino – Area 1 (Lame)",
+    "species": [
+     "Lasca",
+     "Barbo canino",
+     "Scazzone",
+     "Cobite comune",
+     "Cobite mascherato",
+     "Lampreda padana",
+     "Pigo",
+     "Savetta",
+     "Spinarello",
+     "Ghiozzo padano",
+     "Panzarolo",
+     "Triotto"
+    ]
+   },
+   {
+    "scope": "Torbiere del Sebino – Area 2 (bacini meridionali)",
+    "species": [
+     "Lasca",
+     "Barbo canino",
+     "Scazzone",
+     "Cobite comune",
+     "Cobite mascherato",
+     "Lampreda padana",
+     "Pigo",
+     "Savetta",
+     "Spinarello",
+     "Ghiozzo padano",
+     "Panzarolo",
+     "Triotto"
+    ]
+   }
+  ],
+  "notes": [
+   "Nel Lago d'Iseo è protetta solo l'alborella (oltre agli storioni).",
+   "Le catture accidentali di storioni vanno segnalate alla Struttura AFCP competente."
+  ]
+ },
+ "sizes": {
+  "page": 7,
+  "notes": [
+   "Lunghezza misurata dall'apice del muso all'estremità della pinna caudale.",
+   "Trota fario: 22 cm nelle gare nei campi fissi."
+  ],
+  "groups": [
+   {
+    "scope": "Lago d'Iseo (acque di tipo A)",
+    "rows": [
+     {
+      "species": "Agone",
+      "cm": 15
+     },
+     {
+      "species": "Anguilla",
+      "cm": 50
+     },
+     {
+      "species": "Barbo comune",
+      "cm": 25
+     },
+     {
+      "species": "Carpa",
+      "cm": 30
+     },
+     {
+      "species": "Cavedano",
+      "cm": 25
+     },
+     {
+      "species": "Coregone",
+      "cm": 30
+     },
+     {
+      "species": "Luccio",
+      "cm": 60
+     },
+     {
+      "species": "Persico reale",
+      "cm": 16
+     },
+     {
+      "species": "Persico trota",
+      "cm": 22
+     },
+     {
+      "species": "Pigo",
+      "cm": 30
+     },
+     {
+      "species": "Salmerino alpino",
+      "cm": 30
+     },
+     {
+      "species": "Temolo",
+      "cm": 35
+     },
+     {
+      "species": "Tinca",
+      "cm": 25
+     },
+     {
+      "species": "Trote di tutte le specie",
+      "cm": 30
+     }
+    ]
+   },
+   {
+    "scope": "Laghi di Endine e Gaiano",
+    "rows": [
+     {
+      "species": "Anguilla",
+      "cm": 50
+     },
+     {
+      "species": "Barbo comune",
+      "cm": 30
+     },
+     {
+      "species": "Carpa",
+      "cm": 30
+     },
+     {
+      "species": "Cavedano",
+      "cm": 30
+     },
+     {
+      "species": "Luccio",
+      "cm": 60
+     },
+     {
+      "species": "Persico reale",
+      "cm": 16
+     },
+     {
+      "species": "Persico trota",
+      "cm": 22
+     },
+     {
+      "species": "Tinca",
+      "cm": 25
+     },
+     {
+      "species": "Trota fario",
+      "cm": 25
+     }
+    ]
+   },
+   {
+    "scope": "Fiume Oglio sublacuale",
+    "rows": [
+     {
+      "species": "Anguilla",
+      "cm": 50
+     },
+     {
+      "species": "Barbo comune",
+      "cm": 30
+     },
+     {
+      "species": "Carpa",
+      "cm": 35
+     },
+     {
+      "species": "Cavedano",
+      "cm": 30
+     },
+     {
+      "species": "Luccio",
+      "cm": 60
+     },
+     {
+      "species": "Lucioperca",
+      "cm": 35
+     },
+     {
+      "species": "Persico reale",
+      "cm": 20
+     },
+     {
+      "species": "Persico trota",
+      "cm": 30
+     },
+     {
+      "species": "Pigo",
+      "cm": 40
+     },
+     {
+      "species": "Tinca",
+      "cm": 35
+     },
+     {
+      "species": "Trota fario",
+      "cm": 25
+     }
+    ]
+   },
+   {
+    "scope": "Altre acque di tipo C",
+    "rows": [
+     {
+      "species": "Anguilla",
+      "cm": 50
+     },
+     {
+      "species": "Barbo comune",
+      "cm": 30
+     },
+     {
+      "species": "Carpa",
+      "cm": 35
+     },
+     {
+      "species": "Cavedano",
+      "cm": 30
+     },
+     {
+      "species": "Luccio",
+      "cm": 60
+     },
+     {
+      "species": "Persico reale",
+      "cm": 20
+     },
+     {
+      "species": "Persico trota",
+      "cm": 30
+     },
+     {
+      "species": "Trota fario",
+      "cm": 25
+     }
+    ]
+   },
+   {
+    "scope": "Acque di tipo B (immissari dei laghi, T. Guerna e Bragazzo)",
+    "rows": [
+     {
+      "species": "Anguilla",
+      "cm": 50
+     },
+     {
+      "species": "Barbo comune",
+      "cm": 25
+     },
+     {
+      "species": "Cavedano",
+      "cm": 25
+     },
+     {
+      "species": "Luccio",
+      "cm": 60
+     },
+     {
+      "species": "Temolo",
+      "cm": 35
+     },
+     {
+      "species": "Trota fario",
+      "cm": 25
+     },
+     {
+      "species": "Trota iridea",
+      "cm": 18
+     },
+     {
+      "species": "Trota marmorata (e ibridi)",
+      "cm": 40
+     }
+    ]
+   },
+   {
+    "scope": "Torbiere del Sebino",
+    "rows": [
+     {
+      "species": "Persico reale",
+      "cm": 18
+     },
+     {
+      "species": "Luccio",
+      "cm": 50
+     },
+     {
+      "species": "Tinca",
+      "cm": 30
+     },
+     {
+      "species": "Barbo comune",
+      "cm": 25
+     },
+     {
+      "species": "Cavedano",
+      "cm": 25
+     },
+     {
+      "species": "Carpa",
+      "cm": 35
+     },
+     {
+      "species": "Persico trota",
+      "cm": 35
+     },
+     {
+      "species": "Anguilla",
+      "cm": 50
+     }
+    ]
+   }
+  ]
+ },
+ "limits": {
+  "page": 10,
+  "notes": [
+   "I limiti non si applicano a gare e manifestazioni.",
+   "Raggiunti i limiti bisogna smettere di pescare; il limite di peso può essere superato con un ultimo esemplare di grosse dimensioni."
+  ],
+  "groups": [
+   {
+    "scope": "Lago d'Iseo (acque di tipo A)",
+    "rows": [
+     {
+      "species": "Salmonidi (trote e salmerini, esclusi i coregoni)",
+      "limit": "6 capi, di cui al massimo 1 trota marmorata"
+     },
+     {
+      "species": "Temolo",
+      "limit": "2 capi"
+     },
+     {
+      "species": "Luccio",
+      "limit": "2 capi"
+     },
+     {
+      "species": "Coregone",
+      "limit": "10 capi"
+     },
+     {
+      "species": "Peso complessivo",
+      "limit": "5 kg di pesce"
+     }
+    ]
+   },
+   {
+    "scope": "Laghi di Endine e Gaiano e altre acque di tipo C",
+    "rows": [
+     {
+      "species": "Salmonidi (trote e salmerini, esclusi i coregoni)",
+      "limit": "4 capi, di cui al massimo 1 trota marmorata o ibrido"
+     },
+     {
+      "species": "Temolo",
+      "limit": "1 capo"
+     },
+     {
+      "species": "Luccio",
+      "limit": "1 capo (rilascio obbligatorio nel Lago di Gaiano)"
+     },
+     {
+      "species": "Vairone",
+      "limit": "1 kg"
+     },
+     {
+      "species": "Triotto",
+      "limit": "500 g"
+     },
+     {
+      "species": "Peso complessivo",
+      "limit": "3 kg di pesce"
+     }
+    ]
+   },
+   {
+    "scope": "Fiume Oglio sublacuale",
+    "rows": [
+     {
+      "species": "Salmonidi",
+      "limit": "4 capi"
+     },
+     {
+      "species": "Luccio",
+      "limit": "1 capo"
+     },
+     {
+      "species": "Persico reale",
+      "limit": "10 capi"
+     },
+     {
+      "species": "Vairone",
+      "limit": "500 g"
+     },
+     {
+      "species": "Triotto",
+      "limit": "500 g"
+     },
+     {
+      "species": "Peso complessivo",
+      "limit": "5 kg di pesce"
+     }
+    ]
+   },
+   {
+    "scope": "Acque di tipo B (immissari dei laghi, T. Guerna e Bragazzo)",
+    "rows": [
+     {
+      "species": "Salmonidi (trote e salmerini, esclusi i coregoni)",
+      "limit": "6 capi, di cui al massimo 1 trota marmorata"
+     },
+     {
+      "species": "Temolo",
+      "limit": "2 capi"
+     },
+     {
+      "species": "Luccio",
+      "limit": "2 capi"
+     },
+     {
+      "species": "Peso complessivo",
+      "limit": "5 kg di pesce"
+     }
+    ]
+   },
+   {
+    "scope": "Torbiere del Sebino",
+    "rows": [
+     {
+      "species": "Luccio",
+      "limit": "1 capo"
+     },
+     {
+      "species": "Persico trota, Tinca, Anguilla e Carpa",
+      "limit": "2 capi ciascuno"
+     },
+     {
+      "species": "Vairone, Gobione e Sanguinerola",
+      "limit": "1 kg complessivo"
+     },
+     {
+      "species": "Peso complessivo",
+      "limit": "5 kg di pesce (esclusi carassio e siluro)"
+     }
+    ]
+   }
+  ]
+ },
+ "invasive": {
+  "page": 11,
+  "species": [
+   "Abramide",
+   "Blicca",
+   "Carassio",
+   "Carassio dorato",
+   "Pseudorasbora",
+   "Rodeo",
+   "Gardon",
+   "Barbo esotico",
+   "Aspio",
+   "Pesce gatto",
+   "Pesce siluro",
+   "Acerina"
+  ],
+  "notes": [
+   "Specie alloctone dannose: i limiti non si applicano, non possono essere rimesse in acqua e devono essere soppresse."
+  ]
+ },
+ "rules": [
+  {
+   "title": "Tempi e orari di pesca",
+   "page": 6,
+   "text": "Acque di tipo A e C: tutto l'anno rispettando i divieti per specie. Acque di tipo B: chiuse dalla prima domenica di ottobre (un'ora dopo il tramonto) all'ultima domenica di febbraio (un'ora prima dell'alba).\nOrario: da un'ora prima dell'alba a un'ora dopo il tramonto, salvo la pesca notturna dove ammessa."
+  },
+  {
+   "title": "Pesca notturna",
+   "page": 6,
+   "text": "- Lago d'Iseo: carpa (carpfishing), siluro e anguilla (vietata nel 2026), max 3 canne, solo da riva a piede asciutto.\n- Lago di Gaiano: solo anguilla, da riva, max 3 canne.\n- Lago di Endine: carpfishing (rilascio obbligatorio di notte) e siluro, max 3 canne, con orari per portare l'esca al largo in barca (20.30–6.30 da aprile a settembre, 18.00–8.00 da ottobre a marzo).\n- Altre acque di tipo C: solo da riva, max 3 canne «a fondo», per anguilla, carpa, pesce gatto e siluro; esche: lombrico, pesce vivo o morto, boiles.\n- Acque di tipo B e Torbiere: vietata."
+  },
+  {
+   "title": "Posto di pesca",
+   "page": 11,
+   "text": "Chi occupa per primo il posto può chiedere che gli altri pescatori si mettano ad almeno 10 metri."
+  },
+  {
+   "title": "Attrezzi nel Lago d'Iseo",
+   "page": 12,
+   "text": "- Fino a 3 canne con 5 ami ciascuna.\n- Coregone da barca: max 2 canne con amettiera da 10 ami.\n- Tirlindana/timoniera a un amo (luccio, persico): 1 per pescatore, vietata durante il divieto di luccio e persico.\n- Tirlindana, timoniera e cavedanera fino a 15 ami (trota, salmerino, cavedano): 1 per pescatore, vietata durante il divieto di trota e salmerino.\n- Bilancia: lato max 1,5 m, maglia ≥ 25 mm, solo da riva a piede asciutto; vietata durante il divieto di agone e coregone, sempre vietata a Castro (Lucchini – Bögn) e entro 30 m dalle foci di Zù, Valle dei Foppi, Rino (Predore) e Rino (Tavernola).\n- Spaderna (max 50 ami) solo ai residenti nel censuario di Monte Isola."
+  },
+  {
+   "title": "Attrezzi in altre acque",
+   "page": 12,
+   "text": "- Laghi di Endine e Gaiano: fino a 3 canne con 5 ami; una tirlindana a un amo; vietate bilancia e reti.\n- Oglio sublacuale e altre acque C: fino a 3 canne con 5 ami; bilancia (maglia ≥ 10 mm, solo da riva, a 40 m da sbarramenti, ponti e scale di risalita, vietata dal 1 maggio al 30 giugno; sempre vietata nel Cherio dall'incile del Lago di Endine al Ponte Vecchio di Gorlago); raffio solo per il siluro.\n- Acque di tipo B: una sola canna con massimo 3 esche."
+  },
+  {
+   "title": "Esche, pasture e pesce vivo",
+   "page": 14,
+   "text": "- Iseo, Endine, Gaiano, Oglio e acque C: max 500 g di larve di mosca carnaria e 2,5 kg di esche e pasture (asciutte); pesce vivo solo scardola, triotto e vairone; durante il divieto della carpa vietati mais, boiles, pellet e sfarinati.\n- Acque di tipo B: vietati larve di mosca carnaria, pasturazione e pesce vivo."
+  },
+  {
+   "title": "Riserva «Torbiere del Sebino»",
+   "page": 25,
+   "text": "Pesca solo nelle Aree 1 (sponda nord-est delle Lame, chiusa dal 1 febbraio al 15 giugno, solo dalle piazzole) e 2 (bacini meridionali, da riva tutto l'anno), con ticket d'accesso. Max 2 canne con un amo o un artificiale con una sola ancoretta; pasture solo mais, polenta, pane; max 50 g di larve di mosca carnaria; pesce vivo solo della Riserva. Vietate la pesca notturna e le gare."
+  },
+  {
+   "title": "Pesca subacquea nel Lago d'Iseo",
+   "page": 19,
+   "text": "Solo maggiori di 16 anni con licenza, in apnea, dall'alba al tramonto, senza fonti luminose, entro 60 m dalla riva nelle zone: 1) Bogn di Castro – km 5,7 SS 469 (Riva di Solto, esclusa la zona di tutela); 2) Campeggio Trentapassi – foce del Zù; 3) Punta della Pietra (Parzanica) – cementifici di Tavernola; 4) Cantieri Riva (Sarnico) – Villa Nicotra (Predore); 5) galleria Colomber (Vello di Marone) – loc. Cavallo (Pisogne)."
+  },
+  {
+   "title": "Taglio della pinna caudale",
+   "page": 14,
+   "text": "Ai pesci trattenuti va reciso il lobo inferiore della pinna caudale prima di riprendere a pescare: trote, lucci, coregoni, persico reale, salmerini, temoli e siluri."
+  }
+ ],
+ "prohibitions": {
+  "page": 14,
+  "items": [
+   "Esplosivi, corrente elettrica, sostanze che stordiscono o uccidono i pesci",
+   "Pescare dai ponti nelle acque di tipo B",
+   "Reti o attrezzi che occupano più di un terzo della larghezza del corpo idrico",
+   "Usare il guadino se non per recuperare il pesce già allamato",
+   "Pescare a strappo o con le mani",
+   "Prosciugare, deviare o ingombrare i corsi d'acqua, smuovere il fondo; pescare in asciutta completa",
+   "Pasturare con sangue o sostanze chimiche; usare sangue solido come esca",
+   "Usare fonti luminose; pescare attraverso il ghiaccio; manovrare paratie",
+   "Reti o attrezzi (esclusa la lenza) a meno di 40 m da scale di risalita, opere trasversali delle centrali, cascate e ponti",
+   "Abbandonare esche, pesce, attrezzi o rifiuti; detenere attrezzi non consentiti",
+   "Commerciare il pescato"
+  ]
+ },
+ "zones": [
+  {
+   "kind": "protection",
+   "title": "Zone di protezione e ripopolamento (divieto assoluto)",
+   "page": 16,
+   "items": [
+    "Lago d'Iseo a Sarnico: tra il Lido Nettuno e i Cantieri Riva, entro 100 m dalla riva",
+    "Torrente Guerna (Adrara San Rocco): da Segrone basso al ponte di Valle Sentiero Cucche (600 m)",
+    "Fiume Cherio (Monasterolo del Castello): dall'incile al «Ponte Castello» (300 m)",
+    "Torrente Zerra e Roggia Borgogna (Albano Sant'Alessandro): tratti nel centro abitato",
+    "Lago d'Endine: «Riservino» in loc. Foppa (Monasterolo) e «Canneto» (Endine Gaiano)",
+    "Canale Centrale Niggeler e Kupfer (Capriolo, 514 m)"
+   ]
+  },
+  {
+   "kind": "restriction",
+   "title": "Lago d'Iseo: zone di tutela ittica",
+   "page": 17,
+   "text": "Pesca ammessa solo da terra con una canna e massimo 3 ami (quasi sempre a piede asciutto).",
+   "items": [
+    "Perenni: Tavernola – Predore (galleria «del Corno» – Villa Stoppani, 250 m dalla riva); foce dell'Oglio a Costa Volpino (100 m per lato, 100 m dalla riva); Costa Volpino fino a loc. Pizzo (100 m dal 1 nov al 20 giu, 30 m dal 21 giu al 31 ott); loc. «Bogn» a Riva di Solto (100 m); Pisogne da Govine a Costa Volpino (250 m dal 1 dic al 31 gen, poi 30 m); Marone, loc. Calchera – porto nuovo (30 m); Iseo, ospedale – riserva «Lamette» (30 m)",
+    "Temporanee (1 dicembre – 31 gennaio, 250 m dalla riva): Monte Isola da Peschiera Maraglio a Carzano; Marone dalla galleria Colomberì (Vello) a loc. Calchera"
+   ]
+  },
+  {
+   "kind": "nokill",
+   "title": "Zone no-kill (esche artificiali e lombrico)",
+   "page": 18,
+   "text": "Un solo amo senza ardiglione con esche artificiali (anche metalliche) o lombrico; rilascio immediato; guadino obbligatorio, mani bagnate; prima di pescare va depositato il pesce trattenuto.",
+   "items": [
+    "Fiume Cherio a Luzzana ed Entratico: dalla Valle dell'Acqua al ponte di Entratico (900 m)",
+    "Fiume Oglio a Paratico: dallo sbarramento del lago alla prima briglia in cemento (630 m)"
+   ]
+  },
+  {
+   "kind": "competition",
+   "title": "Campi gara fissi",
+   "page": 20,
+   "text": "Lago d'Iseo, parte bergamasca (escluso il tratto Ristorante «La Sirena» – Bar «Roma» a Tavernola); T. Borlezza a Sovere; T. Valle del Ferro a Endine Gaiano; T. Guerna a Villongo–Sarnico; Cherio a Entratico–Trescore e a Gorlago; Lago d'Endine (escluse le ZPR); Oglio a Capriolo (1.150 m sotto lo sbarramento)."
+  }
+ ]
+}

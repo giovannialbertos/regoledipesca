@@ -1,0 +1,480 @@
+{
+ "id": 13,
+ "name": "Provincia di Sondrio (Valtellina e Valchiavenna)",
+ "updated": "2026",
+ "pdf": "Regolamento acque a salmonidi della Provincia di Sondrio - anno 2026.pdf",
+ "warning": "In provincia di Sondrio le acque a salmonidi sono in concessione all'Unione Pesca Sportiva (UPS): oltre alla licenza regionale serve sempre un permesso UPS. Questa scheda riassume il regolamento UPS 2026 (Determina Provincia di Sondrio n. 83 del 22/01/2026); per le specie non salmonidi valgono le norme regionali (R.R. 2/2018).",
+ "authority": {
+  "name": "Unione Pesca Sportiva della Provincia di Sondrio (UPS) · Provincia di Sondrio",
+  "email": "info@unionepescasondrio.it",
+  "phone": "UPS 0342 217257 · Vigilanza 345 2634883",
+  "address": "Via Trieste 8, Sondrio · www.unionepescasondrio.it"
+ },
+ "territory": {
+  "page": 1,
+  "text": "Tutte le acque a salmonidi della provincia di Sondrio (Valtellina, Valchiavenna, Livigno): Adda e affluenti, Mera, Spoel, Liro, Mallero, Masino, laghi alpini e bacini artificiali (Livigno, Val di Lei, Montespluga, Frera, Publino, Trona...). Sono esclusi dal regolamento il Lago di Mezzola, il Pozzo di Riva e il canale che li collega."
+ },
+ "license": {
+  "page": 1,
+  "text": "Servono la licenza regionale e un permesso UPS.\n### Permessi stagionali\n- Adulti con catture (nati nel 2008 e prima): 150 € – max 200 trote e 15 temoli a stagione\n- Donne e ragazzi (nati 2009–2013) con catture: 70 € – 70 trote e 5 temoli\n- Bambini (nati 2014–2021): 30 € – 50 trote e 5 temoli\n- «Senza catture» (no-kill con artificiali): 120 € (donne 60 €)\n- «Plus no kill» (tutte le zone no-kill tranne bambini, trofeo e divieto): 250 € (donne 125 €)\n- Abbonamento zone di fascia A: 150 €; zone di fascia B–C–D: 50 € (15 pesci trattenibili nelle zone C)\n- «Zona trofeo» Lago del Foscagno: 80 € (10 pesci)\n### Permessi giornalieri e abbonamenti\n- Giornaliero con catture: 35 € (dal 12 giugno; a Livigno e Val di Lei dal 2 maggio), max 1 temolo\n- Giornaliero no-kill: 30 € (dall'apertura generale)\n- Giornaliero zona trofeo Foscagno: 35 € (3 pesci)\n- Giornaliero zone di fascia A: 20 € con stagionale UPS, 50 € senza\n- Weekend (3 giornate ven–dom): 70 €; Estivo (30 giorni, 30 trote e 5 temoli): 100 € – dal 12 giugno",
+  "notes": [
+   "Il libretto segnacatture va restituito entro fine marzo dell'anno successivo.",
+   "Ogni pesce trattenuto va registrato subito sul libretto o sul permesso, con penna indelebile."
+  ]
+ },
+ "classification": {
+  "page": 3,
+  "text": "Acque a salmonidi in concessione all'UPS, divise in zone segnalate da cartelli:",
+  "groups": [
+   {
+    "type": "N",
+    "label": "Regolamentazione normale (cartello nero)",
+    "items": [
+     "Tutte le acque in concessione non classificate come zone speciali"
+    ]
+   },
+   {
+    "type": "A",
+    "label": "Fascia A – mosca no-kill (cartello blu)",
+    "items": [
+     "Adda da 50 m a valle del ponte di Boffetto (Piateda) al ponte Navetto (Faedo)",
+     "Adda da 100 m a monte dello scarico Enel di Cosio Valtellino al ponte Cosio – Traona",
+     "Mera dal ponte di Gordona al ponte di S. Pietro e tratto terminale del T. Mengasca"
+    ]
+   },
+   {
+    "type": "B",
+    "label": "Fascia B – mosca no-kill (cartello blu)",
+    "items": [
+     "T. Vallaccia, laghi Turchino e Piccolo del Foscagno, T. Viola, Adda (Presure – Val Pola; Grosio; Tirano; Tresenda – Pescè), T. Mallero a Chiesa in Valmalenco, T. Masino, Val Loga, T. Scalcoggia, Mera a Chiavenna, T. Liro"
+    ]
+   },
+   {
+    "type": "C",
+    "label": "Fascia C – artificiali con prelievo (cartello blu)",
+    "items": [
+     "Adda a San Bernardo – Stazzona, S. Giacomo di Teglio – Nigola, Ardenno – Morbegno",
+     "Mera dal ponte di S. Pietro al ponte Nave"
+    ]
+   },
+   {
+    "type": "D",
+    "label": "Fascia D – artificiali no-kill (cartello blu)",
+    "items": [
+     "Spoel (Pont Bondi – Federia), Lago Viola, Adda a Sondalo e dal Mallero al ponte di Caiolo, T. Mallero a Sondrio, T. Liro a Campodolcino"
+    ]
+   },
+   {
+    "type": "E",
+    "label": "Fascia E – bambini (cartello blu)",
+    "items": [
+     "Spoel a Livigno, laghetto del Foscagno, Roasco a Grosotto, Adda a Tirano (Fontanino), Lanterna a Lanzada, Mallero a Sondrio (Gombaro), laghetto di San Martino (Masino), Bitto a Morbegno, pozza della Boggia (Gordona)"
+    ]
+   }
+  ],
+  "notes": []
+ },
+ "boat": {
+  "page": 6,
+  "text": "La pesca da natante è vietata, tranne nel Lago di Livigno: solo nella parte meridionale (dall'immissione dello Spoel alla linea di boe), dal 1 giugno alla chiusura, ad almeno 50 m dalla riva, secondo il regolamento di navigazione del lago."
+ },
+ "closures": {
+  "page": 2,
+  "notes": [
+   "Si pesca da un'ora prima dell'alba a un'ora dopo il tramonto, solo il lunedì, mercoledì, sabato, domenica e i giorni festivi nazionali; dal 12 giugno anche il venerdì; nel Lago di Livigno e in Val di Lei anche il martedì.",
+   "Con i permessi stagionali Plus no Kill o gli abbonamenti per le zone di fascia si può pescare anche il martedì e il venerdì, ma solo nelle zone di fascia A–D (dal 16 giugno il martedì anche con il giornaliero no-kill).",
+   "Le date sono quelle della stagione 2026; l'UPS può decidere prolungamenti o chiusure straordinarie."
+  ],
+  "groups": [
+   {
+    "scope": "Torrenti e fiumi (apertura generale, compresi i torrenti del bacino dello Spoel)",
+    "note": "Apertura generale dalle 6.30 dell'8 marzo 2026.",
+    "openDays": [
+     0,
+     1,
+     3,
+     6
+    ],
+    "openDates": [
+     "01-01",
+     "01-06",
+     "04-25",
+     "05-01",
+     "06-02",
+     "08-15",
+     "11-01",
+     "12-08",
+     "12-25",
+     "12-26"
+    ],
+    "extraDays": [
+     {
+      "days": [
+       5
+      ],
+      "from": "12 giugno",
+      "to": "4 ottobre"
+     }
+    ],
+    "rows": [
+     {
+      "species": "Tutte le specie",
+      "from": "5 ottobre",
+      "to": "7 marzo",
+      "note": "stagione chiusa (stagione 2026: dalle 6.30 del giorno di apertura al 4 ottobre)"
+     },
+     {
+      "species": "Temolo",
+      "from": "5 ottobre",
+      "to": "9 maggio",
+      "note": "vietato trattenerlo nel Mera, nel bacino della Valle Venina (con Scais), nell'Adda dal Baghetto alla zona no-kill di Piateda, nel fosso Adda Vecchia e nel bacino dello Spoel (escluso l'invaso di Livigno)"
+     },
+     {
+      "species": "Trota marmorata (e ibridi)",
+      "text": "sempre vietato trattenerla: solo rilascio"
+     }
+    ]
+   },
+   {
+    "scope": "Laghi alpini, bacini artificiali e loro immissari, Torrente Scalcoggia",
+    "note": "Apertura il 7 giugno 2026 (la zona trofeo del Foscagno apre insieme, se il lago non è ghiacciato).",
+    "openDays": [
+     0,
+     1,
+     3,
+     6
+    ],
+    "openDates": [
+     "01-01",
+     "01-06",
+     "04-25",
+     "05-01",
+     "06-02",
+     "08-15",
+     "11-01",
+     "12-08",
+     "12-25",
+     "12-26"
+    ],
+    "extraDays": [
+     {
+      "days": [
+       5
+      ],
+      "from": "12 giugno",
+      "to": "4 ottobre"
+     }
+    ],
+    "rows": [
+     {
+      "species": "Tutte le specie",
+      "from": "5 ottobre",
+      "to": "6 giugno",
+      "note": "stagione chiusa (stagione 2026: dalle 6.30 del giorno di apertura al 4 ottobre)"
+     },
+     {
+      "species": "Temolo",
+      "from": "5 ottobre",
+      "to": "9 maggio",
+      "note": "vietato trattenerlo nel Mera, nel bacino della Valle Venina (con Scais), nell'Adda dal Baghetto alla zona no-kill di Piateda, nel fosso Adda Vecchia e nel bacino dello Spoel (escluso l'invaso di Livigno)"
+     },
+     {
+      "species": "Trota marmorata (e ibridi)",
+      "text": "sempre vietato trattenerla: solo rilascio"
+     }
+    ]
+   },
+   {
+    "scope": "Lago di Livigno e bacino della Val di Lei",
+    "note": "Apertura il 1 maggio 2026; qui si pesca anche il martedì.",
+    "openDays": [
+     0,
+     1,
+     2,
+     3,
+     6
+    ],
+    "openDates": [
+     "01-01",
+     "01-06",
+     "04-25",
+     "05-01",
+     "06-02",
+     "08-15",
+     "11-01",
+     "12-08",
+     "12-25",
+     "12-26"
+    ],
+    "extraDays": [
+     {
+      "days": [
+       5
+      ],
+      "from": "12 giugno",
+      "to": "4 ottobre"
+     }
+    ],
+    "rows": [
+     {
+      "species": "Tutte le specie",
+      "from": "5 ottobre",
+      "to": "30 aprile",
+      "note": "stagione chiusa (stagione 2026: dalle 6.30 del giorno di apertura al 4 ottobre)"
+     },
+     {
+      "species": "Temolo",
+      "from": "5 ottobre",
+      "to": "9 maggio",
+      "note": "vietato trattenerlo nel Mera, nel bacino della Valle Venina (con Scais), nell'Adda dal Baghetto alla zona no-kill di Piateda, nel fosso Adda Vecchia e nel bacino dello Spoel (escluso l'invaso di Livigno)"
+     },
+     {
+      "species": "Trota marmorata (e ibridi)",
+      "text": "sempre vietato trattenerla: solo rilascio"
+     }
+    ]
+   }
+  ]
+ },
+ "protected": {
+  "page": 2,
+  "species": [],
+  "notes": [
+   "La trota marmorata e i suoi ibridi non si possono mai trattenere.",
+   "Il temolo si pesca dal 10 maggio; massimo 15 temoli a stagione."
+  ]
+ },
+ "sizes": {
+  "page": 3,
+  "notes": [
+   "Nelle zone di fascia C la misura minima è 40 cm per tutte le specie (max 2 capi, di cui 1 temolo; nel Mera temolo vietato).",
+   "Nella zona trofeo del Foscagno: fario e iridea 25 cm, salmerino 22, temolo 35."
+  ],
+  "groups": [
+   {
+    "scope": "Adda dalla sorgente alla zona no-kill Val Pola (con gli affluenti fino al primo ponte o briglia)",
+    "rows": [
+     {
+      "species": "Trota fario",
+      "cm": 25
+     },
+     {
+      "species": "Trota iridea",
+      "cm": 25
+     },
+     {
+      "species": "Salmerino",
+      "cm": 22
+     },
+     {
+      "species": "Temolo",
+      "cm": 40
+     }
+    ]
+   },
+   {
+    "scope": "Adda da Val Pola al confine con Como (con gli affluenti fino al primo ponte o briglia) e T. Poschiavino",
+    "rows": [
+     {
+      "species": "Trota fario",
+      "cm": 30
+     },
+     {
+      "species": "Trota iridea",
+      "cm": 25
+     },
+     {
+      "species": "Salmerino",
+      "cm": 22
+     },
+     {
+      "species": "Temolo",
+      "cm": 40
+     }
+    ]
+   },
+   {
+    "scope": "Fiume Mera (con gli affluenti fino al primo ponte o briglia)",
+    "rows": [
+     {
+      "species": "Trota fario",
+      "cm": 30
+     },
+     {
+      "species": "Trota iridea",
+      "cm": 25
+     },
+     {
+      "species": "Salmerino",
+      "cm": 22
+     },
+     {
+      "species": "Temolo",
+      "text": "vietato trattenerlo"
+     }
+    ]
+   },
+   {
+    "scope": "Torrenti e fossi a monte del primo ponte o briglia, bacini artificiali, laghi e stagni",
+    "rows": [
+     {
+      "species": "Trota fario",
+      "cm": 25
+     },
+     {
+      "species": "Trota iridea",
+      "cm": 25
+     },
+     {
+      "species": "Salmerino",
+      "cm": 22
+     },
+     {
+      "species": "Temolo",
+      "cm": 35
+     }
+    ]
+   }
+  ]
+ },
+ "limits": {
+  "page": 3,
+  "notes": [
+   "Raggiunto il numero di capi o 5 kg complessivi bisogna smettere di pescare.",
+   "Nel Lago di Livigno chi ha un permesso con catture deve trattenere tutti i pesci di misura fino alla quota; vietato tenerli vivi (salvo la sanguinerola come esca)."
+  ],
+  "groups": [
+   {
+    "scope": "Zone a regolamentazione normale",
+    "rows": [
+     {
+      "species": "Salmonidi",
+      "limit": "5 capi al giorno, di cui al massimo 3 trote fario e 1 temolo (nel Mera nessun temolo)"
+     }
+    ]
+   },
+   {
+    "scope": "Bacini di Frera, Montespluga, Val di Lei e Livigno; laghi della Valfontana e Palù",
+    "rows": [
+     {
+      "species": "Salmonidi",
+      "limit": "10 capi complessivi, di cui al massimo 5 tra iridea, fario e temolo (max 3 fario e 1 temolo)"
+     }
+    ]
+   },
+   {
+    "scope": "Bacini Publino e Trona, laghi Scarolda, Emet e Nero di Avedo",
+    "rows": [
+     {
+      "species": "Salmonidi",
+      "limit": "5 capi (max 3 fario); salmerino alpino senza limiti di misura e numero"
+     }
+    ]
+   },
+   {
+    "scope": "Zone speciali",
+    "rows": [
+     {
+      "species": "Salmonidi",
+      "limit": "Fascia A, B, D: solo rilascio. Fascia C: 2 capi di almeno 40 cm (max 1 temolo). Zona trofeo Foscagno: 3 capi"
+     }
+    ]
+   },
+   {
+    "scope": "Limiti stagionali",
+    "rows": [
+     {
+      "species": "Trota (tutte le specie) e Temolo",
+      "limit": "secondo il permesso (adulti: 200 trote e 15 temoli)"
+     }
+    ]
+   }
+  ]
+ },
+ "rules": [
+  {
+   "title": "Stagione 2026",
+   "page": 2,
+   "text": "- 8 marzo (ore 6.30): apertura generale, compresi i torrenti del bacino dello Spoel, e permessi giornalieri no-kill\n- 1 maggio: apertura dei bacini di Livigno e Val di Lei (giornalieri con catture dal 2 maggio)\n- 10 maggio: apertura del temolo\n- 7 giugno: apertura dei laghi alpini, dei bacini artificiali e dei loro immissari e del T. Scalcoggia; zona trofeo del Foscagno\n- 12 giugno: giornalieri con catture, pesca anche il venerdì, abbonamenti Weekend ed Estivo\n- 4 ottobre: chiusura (salvo prolungamenti decisi dall'UPS)"
+  },
+  {
+   "title": "Zone a regolamentazione normale: attrezzi",
+   "page": 3,
+   "text": "Una sola canna; amo singolo con esche naturali; moschera con galleggiante (max 3 mosche); mosca con coda di topo, tenkara o valsesiana (max 3 mosche); spinning con max 2 ancorette senza ardiglione; camolera (max 3 camole) solo dopo l'apertura del temolo, nell'Adda e nel Mera fino al primo ponte o briglia degli affluenti. Tutti gli ami senza ardiglione, salvo la camolera. Guadino solo con rete siliconica o gommata."
+  },
+  {
+   "title": "Zone no-kill (fasce A, B, D)",
+   "page": 3,
+   "text": "Rilascio di tutti i pesci, ami singoli senza ardiglione, guadino con rete gommata, pesce sempre maneggiato in acqua con le mani bagnate.\n- Fascia A: solo coda di topo (secca, sommersa, ninfa, streamer), max 3 mosche distanti almeno 50 cm, senza piombi o galleggianti; accessi limitati (Piateda 60, Traona 40, Mera 40 pescatori al giorno, registrazione in bacheca).\n- Fascia B: come la A, ammessi anche tenkara, valsesiana e moschera.\n- Fascia D: come la A, ammesso anche lo spinning con max 2 ami singoli senza ardiglione e senza piombature; consentite le esche siliconiche.\nFino all'apertura del temolo nelle fasce A e C si entra in acqua solo fino al ginocchio e non si pesca durante il guado."
+  },
+  {
+   "title": "Ingresso in acqua",
+   "page": 6,
+   "text": "Nell'Adda e nel Mera si entra in acqua solo fino al ginocchio; dopo l'apertura del temolo fino all'altezza dello stivale cosciale. Il guado è ammesso, ma non si pesca durante il guado."
+  },
+  {
+   "title": "Esche",
+   "page": 6,
+   "text": "Vietati pasturazione, uova di pesce, larve di mosca carnaria e qualsiasi pasta. Vietato il pesce vivo o morto come esca, salvo la sanguinerola (bamalo) su amo singolo o ancoretta senza ardiglione nei laghi alpini e bacini dove è presente (vietato portarla via)."
+  }
+ ],
+ "prohibitions": {
+  "page": 5,
+  "items": [
+   "Pescare nelle scale di risalita, dai ponti, dalle dighe, dagli scarichi delle centrali e nelle zone recintate",
+   "Lasciare incustoditi attrezzi in pesca; pescare al posto di altri",
+   "Usare l'ecoscandaglio; usare il guadino se non per recuperare il pesce allamato",
+   "Zavorrare il terminale della coda di topo",
+   "Sostituire il pesce detenuto vivo con altro catturato dopo; detenere pesci vivi catturati nei giorni precedenti",
+   "Qualsiasi pasturazione; uova di pesce, larve di mosca carnaria e paste",
+   "Pesce vivo o morto come esca (salvo la sanguinerola nei laghi alpini dove presente)",
+   "Cedere o ricevere sul posto pesce allamato o trattenuto",
+   "Pesca da natante (salvo Livigno), pesca subacquea, a strappo e attraverso il ghiaccio",
+   "Detenere temoli o trote dove la loro cattura è vietata",
+   "Gare e immissioni di pesce senza autorizzazione UPS",
+   "Pescare pesci in frega o entrare in acqua sulle freghe visibili del temolo",
+   "Appoggiare i pesci su sassi asciutti, sabbia o erba; abbandonare interiora e rifiuti"
+  ]
+ },
+ "zones": [
+  {
+   "kind": "protection",
+   "title": "Zone di divieto (cartello rosso)",
+   "page": 5,
+   "items": [
+    "T. Val Loga dal primo ponte all'invaso di Montespluga (fino al 30 giugno); T. Scalcoggia dall'apertura generale all'apertura dei laghi alpini",
+    "T. Frodolfo a monte del ponte di S. Caterina e le acque del Parco Nazionale dello Stelvio (tranne quelle incluse nel 1977)",
+    "Livigno: T. Foscagno e T. Cadangola da via Producena, Rio Cagnola da piazzale Levissima alla foce",
+    "Adda in Val Pola (dal guado a valle del T. Massaniga al T. Presure); rogge di Bolladore, Pradella e dei Turchi",
+    "T. Roasco dallo scarico A2A all'Adda; Adda a valle dello sbarramento di Sernio; T. Belviso (Baregazze – diga di Frera); bacino di Ganda",
+    "T. Aprica (Madonna – Liscidini); due tratti del T. Valfontana; Adda dal Baghetto al primo ponte; canale Boffetto; T. Venina nella riserva Bosco dei Bordighi",
+    "T. Mallero e Adda attorno alle scale di risalita (Sondrio, traversa di Ardenno); T. Masino dal ponte statale di Ardenno all'Adda; T. Bitto (Promor – San Giovanni); T. Cosio (SS 38 – strada per Traona)",
+    "Valchiavenna: foce del Mera nella Riserva Pian di Spagna; T. Boggia, Mengasca e Acquafraggia (tratti); Meretta n. 5; due tratti del T. Liro"
+   ]
+  },
+  {
+   "kind": "nokill",
+   "title": "Zone di fascia A, B, D (no-kill)",
+   "page": 3,
+   "text": "Elenco nella sezione «Classificazione delle acque». Per pescarci servono permessi o abbonamenti specifici (Plus no kill, fascia A, fascia B–C–D, giornaliero no-kill)."
+  },
+  {
+   "kind": "special",
+   "title": "Zone di fascia C – artificiali con prelievo",
+   "page": 4,
+   "text": "Mosca, tenkara, valsesiana, moschera e spinning con max 2 ancorette senza ardiglione e senza piombature; camolera (anche con ardiglione) solo in Adda e Mera dopo l'apertura del temolo. Si possono trattenere 2 pesci di almeno 40 cm (max 1 temolo, vietato nel Mera), registrati sull'abbonamento B–C–D."
+  },
+  {
+   "kind": "special",
+   "title": "Zona trofeo – Lago del Foscagno",
+   "page": 5,
+   "text": "Solo con l'abbonamento o il giornaliero «zona trofeo». Una canna, amo singolo senza ardiglione; esche naturali, moschera, mosca, spinning con cucchiaini, pesciolini e siliconi. Con esche naturali si deve trattenere il pescato di misura. Al termine, imbucare le fustelle nelle cassette presso il lago."
+  },
+  {
+   "kind": "special",
+   "title": "Zone di fascia E – bambini",
+   "page": 5,
+   "text": "Solo con il permesso stagionale Bambini; si applicano le regole delle zone a regolamentazione normale. Elenco nella sezione «Classificazione delle acque»."
+  }
+ ]
+}

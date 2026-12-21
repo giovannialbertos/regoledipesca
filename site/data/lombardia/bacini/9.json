@@ -1,0 +1,348 @@
+{
+ "id": 9,
+ "name": "Oglio sublacuale",
+ "updated": "2026",
+ "pdf": "Prontuario bacino 9 - Oglio (2026).pdf",
+ "authority": {
+  "name": "Strutture AFCP di Brescia, Bergamo e Val Padana (Mantova, Cremona)",
+  "email": "agricolturabrescia@pec.regione.lombardia.it",
+  "phone": "Brescia 030 3462305/345/361 · Bergamo 035 273351/371 · Mantova 0376 232505 · Cremona 0372 485369/485375",
+  "address": "Brescia: Via Dalmazia 92/94 · Bergamo: Viale Papa Giovanni XXIII 106 · Mantova: Corso V. Emanuele 57 · Cremona: Via Dante 136 (lun–ven 9.00–12.30)"
+ },
+ "territory": {
+  "page": 4,
+  "text": "Fiume Oglio sublacuale dall'autostrada A4 alla confluenza nel Po, con gli affluenti (tra cui Mella, Chiese e Cherio) e il reticolo di bonifica interno. Nel Cremonese anche Naviglio Grande, Naviglio Città di Cremona e Cavo Ciria (vecchio e nuovo). Alle foci nel Po il confine è la linea che unisce gli apici delle foci."
+ },
+ "license": {
+  "page": 5,
+  "text": "Licenza regionale di tipo B (vedi sopra). Chi pesca con attrezzi diversi dalla canna (quadrato, tirlindana, fiocina) deve sempre avere la licenza.\nNelle acque in concessione o soggette a diritto esclusivo serve anche il permesso del concessionario: elenchi su www.fipsascremona.it (Cremona) e www.fipsasmantova.it (Mantova)."
+ },
+ "classification": {
+  "page": 6,
+  "text": "Tutte le acque del bacino sono di tipo C.",
+  "groups": [],
+  "notes": []
+ },
+ "boat": {
+  "page": 6,
+  "text": "Consentita solo nel fiume Oglio: il natante deve essere fermo e appoggiato con un'estremità alla riva."
+ },
+ "closures": {
+  "page": 6,
+  "notes": [
+   "Si pesca tutto l'anno rispettando i divieti per specie.",
+   "I divieti decorrono da un'ora dopo il tramonto del giorno di inizio a un'ora prima dell'alba del giorno di fine."
+  ],
+  "groups": [
+   {
+    "rows": [
+     {
+      "species": "Alborella",
+      "from": "1 maggio",
+      "to": "30 giugno",
+      "note": "pescabile solo nell'Oglio dallo sbarramento di Isola Dovarese al Po (corso principale e zone raggiungibili in barca), max 500 g al giorno; altrove sempre vietata"
+     },
+     {
+      "species": "Anguilla",
+      "from": "1 gennaio",
+      "to": "31 dicembre",
+      "note": "nel 2026 vietata tutto l'anno (D.M. 4 marzo 2026); negli anni normali divieto 1 gen–31 mar e 1 ott–31 dic"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Carpa",
+      "from": "15 aprile",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Cavedano",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Coregone",
+      "from": "1 dicembre",
+      "to": "15 gennaio"
+     },
+     {
+      "species": "Lucioperca",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Luccio",
+      "from": "1 gennaio",
+      "to": "15 aprile"
+     },
+     {
+      "species": "Persico reale",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Persico trota",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Pigo",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Tinca",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Trota fario",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     },
+     {
+      "species": "Vairone",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     }
+    ]
+   }
+  ]
+ },
+ "protected": {
+  "page": 7,
+  "species": [
+   "Storione comune",
+   "Storione ladano",
+   "Storione cobice",
+   "Barbo canino",
+   "Cheppia",
+   "Cobite comune",
+   "Cobite mascherato",
+   "Ghiozzo padano",
+   "Lasca",
+   "Lampreda padana",
+   "Panzarolo",
+   "Scazzone",
+   "Savetta",
+   "Spinarello",
+   "Temolo",
+   "Trota marmorata (e ibridi)"
+  ],
+  "notes": [
+   "Alborella protetta tranne nell'Oglio da Isola Dovarese al Po (vedi divieti).",
+   "Le catture accidentali di storioni vanno segnalate alla Struttura AFCP competente."
+  ]
+ },
+ "sizes": {
+  "page": 7,
+  "notes": [
+   "Lunghezza misurata dall'apice del muso all'estremità della pinna caudale."
+  ],
+  "groups": [
+   {
+    "rows": [
+     {
+      "species": "Anguilla",
+      "cm": 50,
+      "note": "pesca vietata nel 2026"
+     },
+     {
+      "species": "Barbo comune",
+      "cm": 30
+     },
+     {
+      "species": "Carpa",
+      "cm": 35
+     },
+     {
+      "species": "Cavedano",
+      "cm": 30
+     },
+     {
+      "species": "Coregone",
+      "cm": 30
+     },
+     {
+      "species": "Luccio",
+      "cm": 60
+     },
+     {
+      "species": "Lucioperca",
+      "cm": 35
+     },
+     {
+      "species": "Persico reale",
+      "cm": 20
+     },
+     {
+      "species": "Persico trota",
+      "cm": 30
+     },
+     {
+      "species": "Pigo",
+      "cm": 40
+     },
+     {
+      "species": "Tinca",
+      "cm": 35
+     },
+     {
+      "species": "Trota fario",
+      "cm": 25,
+      "note": "22 cm nelle gare nei campi fissi"
+     }
+    ]
+   }
+  ]
+ },
+ "limits": {
+  "page": 7,
+  "notes": [
+   "I limiti non si applicano a gare e manifestazioni.",
+   "Raggiunti i limiti bisogna smettere di pescare; il limite di peso può essere superato con un ultimo esemplare di grosse dimensioni."
+  ],
+  "groups": [
+   {
+    "rows": [
+     {
+      "species": "Salmonidi",
+      "limit": "4 capi complessivi"
+     },
+     {
+      "species": "Luccio",
+      "limit": "1 capo"
+     },
+     {
+      "species": "Persico reale",
+      "limit": "10 capi"
+     },
+     {
+      "species": "Vairone",
+      "limit": "500 g"
+     },
+     {
+      "species": "Triotto",
+      "limit": "500 g"
+     },
+     {
+      "species": "Alborella",
+      "limit": "500 g (solo dove consentita)"
+     },
+     {
+      "species": "Peso complessivo",
+      "limit": "5 kg di pesce"
+     }
+    ]
+   }
+  ]
+ },
+ "invasive": {
+  "page": 8,
+  "species": [
+   "Abramide",
+   "Blicca",
+   "Carassio",
+   "Carassio dorato",
+   "Pseudorasbora",
+   "Rodeo",
+   "Gardon",
+   "Barbo esotico",
+   "Aspio",
+   "Pesce gatto",
+   "Pesce siluro",
+   "Acerina"
+  ],
+  "notes": [
+   "Specie alloctone dannose: i limiti non si applicano, non possono essere rimesse in acqua e devono essere soppresse."
+  ]
+ },
+ "rules": [
+  {
+   "title": "Tempi e orari di pesca",
+   "page": 8,
+   "text": "Si pesca tutto l'anno rispettando i divieti per specie, da un'ora prima dell'alba a un'ora dopo il tramonto (salvo la pesca notturna dove consentita)."
+  },
+  {
+   "title": "Posto di pesca",
+   "page": 8,
+   "text": "Chi arriva per primo può chiedere che gli altri pescatori si mettano ad almeno 10 metri, in tutte le direzioni."
+  },
+  {
+   "title": "Attrezzi",
+   "page": 8,
+   "text": "- Fino a 3 canne, con un totale di 5 ami o esche.\n- Bilancia: lato max 1,5 m, maglia ≥ 10 mm, palo max 10 m, solo a mano da riva e a piede asciutto, a 15 m da altre bilance, max 1/3 della larghezza; vietata dal 1 maggio al 30 giugno e sempre da natante.\n- Raffio solo per recuperare il siluro già allamato."
+  },
+  {
+   "title": "Esche, pasture e pesce vivo",
+   "page": 8,
+   "text": "Massimo 500 g di larve di mosca carnaria e 2,5 kg di esche e pasture (asciutte; il doppio se bagnate). Durante il divieto della carpa vietati boiles, mais, pastura e sfarinati come esca.\nPesce vivo: solo Scardola, Triotto, Vairone e Carassio. Per siluro e lucioperca nell'Oglio a valle di Isola Dovarese anche Abramide, Aspio, Cefalo e Gardon, se catturati e usati sul posto (vietato rilasciarli)."
+  },
+  {
+   "title": "Pesca notturna",
+   "page": 9,
+   "text": "Da un'ora dopo il tramonto a un'ora prima dell'alba, solo da riva, fino a 3 canne «a fondo» (no ballerina e simili), solo per Carpa, Pesce gatto, Siluro (e Anguilla, 1 capo, vietata nel 2026). Esche: lombrico, pesce vivo o morto, boiles, artificiali."
+  },
+  {
+   "title": "Taglio della pinna caudale",
+   "page": 9,
+   "text": "Ai pesci trattenuti va reciso il lobo inferiore della pinna caudale prima di riprendere a pescare: trote, lucci, coregoni, persico reale, salmerini, temoli e siluri."
+  }
+ ],
+ "prohibitions": {
+  "page": 9,
+  "items": [
+   "Esplosivi, corrente elettrica, sostanze che stordiscono o uccidono i pesci",
+   "Usare l'ecoscandaglio",
+   "Reti o attrezzi che occupano più di un terzo della larghezza del corpo idrico",
+   "Usare il guadino se non per recuperare il pesce già allamato",
+   "Pescare a strappo o con le mani",
+   "Prosciugare, deviare o ingombrare i corsi d'acqua, smuovere il fondo; pescare in asciutta completa",
+   "Pasturare con sangue o sostanze chimiche; usare sangue solido come esca",
+   "Usare fonti luminose; pescare attraverso il ghiaccio; manovrare paratie",
+   "Reti o attrezzi (esclusa la lenza) a meno di 40 m da scale di risalita, opere trasversali delle centrali, cascate e ponti",
+   "Abbandonare esche, pesce, attrezzi o rifiuti; detenere attrezzi non consentiti",
+   "Commerciare il pescato"
+  ]
+ },
+ "zones": [
+  {
+   "kind": "protection",
+   "title": "Zone con divieto assoluto di pesca",
+   "page": 15,
+   "items": [
+    "Riserve naturali Torbiere di Marcaria, Le Bine, Cascina S. Alberto, Lanche di Runate, Gerre Gavazzi (con le fasce di rispetto) e zona «Foce Oglio», escluse le rive e il corso dell'Oglio",
+    "Lanche Ca' Rossa (Pieve d'Olmi): bacini dell'oasi, escluse le piazzole a nord-est",
+    "Scolo Morta e Bodrio Vacchelli (Cremona): da Via Carpenella al ponte della tangenziale",
+    "Roggia Gambara a Gottolengo (1.668 m); Naviglio San Zeno a San Zeno (1.186 m)"
+   ]
+  },
+  {
+   "kind": "restriction",
+   "title": "Chiese da Bizzolano all'Oglio",
+   "page": 15,
+   "text": "Vietato pescare dalla sponda sinistra dal 15 aprile al 15 giugno."
+  },
+  {
+   "kind": "nokill",
+   "title": "Zone no-kill",
+   "page": 16,
+   "text": "Ami singoli senza ardiglione (anche a spinning), rilascio di tutto il pescato; nelle zone a mosca solo coda di topo con max 3 mosche. Prima di pescare va depositato il pesce catturato altrove.",
+   "items": [
+    "Chiese a Calcinato (BS): solo esche artificiali (2.507 m)",
+    "Chiese a Calvisano (BS): tutte le esche (2.930 m)",
+    "Oglio a Rudiano (BS), parte del campo gara: tutte le esche (400 m)",
+    "Mella a Offlaga (BS), campo gara: tutte le esche (1.587 m)"
+   ]
+  },
+  {
+   "kind": "competition",
+   "title": "Campi gara fissi",
+   "page": 11,
+   "text": "Cherio a Palosco; Roggia Gambara a Gottolengo; Oglio a Rudiano e Roccafranca (Lanca Uomo); Castrina a Chiari; Mella a Castelmella–Capriano e Offlaga; Chiese a Calvisano; Naviglio di Isorella, Roggia Girelli, Roggia S. Giovanna; Seriola Gambara a Volongo; nel Cremonese (FIPSAS Cremona) Riglio Delmonazza, Canale Acque Alte, Delmona Tagliata; nel Mantovano Canale Osone, Fossola, Navarolo, Acque Alte Mantovane."
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+# Python
+.venv/
+__pycache__/
+# downloads and caches used by the tools
+tools/cache/
+# original archives from Regione Lombardia (re-downloadable, see sources.lock.json)
+/data/
+changes.md

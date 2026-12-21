@@ -1,0 +1,398 @@
+{
+ "id": 8,
+ "name": "Valle Seriana",
+ "updated": "2026",
+ "pdf": "Prontuario bacino 8 - Valle Seriana (2026).pdf",
+ "authority": {
+  "name": "Struttura Agricoltura, Foreste, Caccia e Pesca (AFCP) Bergamo",
+  "email": "agricolturabergamo@pec.regione.lombardia.it",
+  "phone": "035 273351 – 371",
+  "address": "Viale Papa Giovanni XXIII 106, 24121 Bergamo (lun–ven 9.00–12.30). Campi gara fissi: ASD Pescatori Sezione Provinciale di Bergamo (FIPSAS), tel. 035 232586"
+ },
+ "territory": {
+  "page": 4,
+  "text": "Tutto il bacino del Fiume Serio dalla sorgente al ponte dell'autostrada A4 a Seriate, con gli affluenti fino alla confluenza del T. Nesa (Bondione, Fiumenero, Valgoglio, Valsanguigno, Acqualina, Rino, Valzurio, Nossana, Riso, Vertova, Romna, Valle Rossa, Luio, Albina, Carso, Nesa) e i laghi alpini: Campelli, Cernello, Succotto, Aviasco, Nero (Valgoglio), Barbellino naturale e artificiale (Valbondione)."
+ },
+ "license": {
+  "page": 5,
+  "text": "Basta la licenza regionale di tipo B (vedi sopra): non servono permessi aggiuntivi, salvo per le gare."
+ },
+ "classification": {
+  "page": 4,
+  "groups": [
+   {
+    "type": "B",
+    "label": "Acque di tipo B (a salmonidi)",
+    "items": [
+     "Fiume Serio dalla sorgente allo sbarramento del Consorzio di Bonifica della Media Pianura Bergamasca ad Albino",
+     "Tutti gli affluenti fino alla confluenza del T. Nesa",
+     "Laghi alpini e bacini idroelettrici"
+    ]
+   },
+   {
+    "type": "C",
+    "label": "Acque di tipo C",
+    "items": [
+     "Fiume Serio dallo sbarramento del Consorzio di Bonifica ad Albino al ponte dell'A4 a Seriate"
+    ]
+   }
+  ],
+  "notes": []
+ },
+ "boat": {
+  "page": 7,
+  "text": "La pesca da natante non è consentita in nessuna acqua del bacino."
+ },
+ "closures": {
+  "page": 6,
+  "notes": [
+   "Orario: si pesca solo da un'ora prima dell'alba a un'ora dopo il tramonto.",
+   "I divieti decorrono da un'ora dopo il tramonto del giorno di inizio a un'ora prima dell'alba del giorno di fine.",
+   "Il pesce catturato in periodo di divieto va liberato subito; è vietato detenerlo vicino ai corpi idrici anche se non si pesca."
+  ],
+  "groups": [
+   {
+    "scope": "Acque di tipo B (Serio a monte di Albino e affluenti)",
+    "rows": [
+     {
+      "species": "Tutte le specie",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio",
+      "note": "stagione di pesca chiusa nelle acque di tipo B"
+     },
+     {
+      "species": "Anguilla",
+      "from": "1 gennaio",
+      "to": "31 dicembre",
+      "note": "nel 2026 pesca vietata tutto l'anno (D.M. 4 marzo 2026)"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Cavedano",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Temolo",
+      "from": "15 dicembre",
+      "to": "30 aprile"
+     },
+     {
+      "species": "Tinca",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Trota fario, Trota marmorata e Salmerino alpino",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     },
+     {
+      "species": "Vairone",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     }
+    ]
+   },
+   {
+    "scope": "Laghi alpini sopra 1.500 m (Campelli, Cernello, Succotto, Aviasco, Nero, Barbellino)",
+    "rows": [
+     {
+      "species": "Tutte le specie",
+      "from": "prima domenica di ottobre",
+      "to": "30 aprile",
+      "note": "si pesca dalle 6.00 del 1 maggio alle 18.00 della prima domenica di ottobre"
+     },
+     {
+      "species": "Anguilla",
+      "from": "1 gennaio",
+      "to": "31 dicembre",
+      "note": "nel 2026 pesca vietata tutto l'anno (D.M. 4 marzo 2026)"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Cavedano",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Temolo",
+      "from": "15 dicembre",
+      "to": "30 aprile"
+     },
+     {
+      "species": "Tinca",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Trota fario, Trota marmorata e Salmerino alpino",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     },
+     {
+      "species": "Vairone",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     }
+    ]
+   },
+   {
+    "scope": "Acque di tipo C (Serio da Albino a Seriate)",
+    "note": "Si pesca tutto l'anno, rispettando i divieti per specie.",
+    "rows": [
+     {
+      "species": "Anguilla",
+      "from": "1 gennaio",
+      "to": "31 dicembre",
+      "note": "nel 2026 pesca vietata tutto l'anno (D.M. 4 marzo 2026)"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Cavedano",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Temolo",
+      "from": "15 dicembre",
+      "to": "30 aprile"
+     },
+     {
+      "species": "Tinca",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Trota fario, Trota marmorata e Salmerino alpino",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     },
+     {
+      "species": "Vairone",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     }
+    ]
+   }
+  ]
+ },
+ "protected": {
+  "page": 7,
+  "species": [
+   "Barbo canino",
+   "Ghiozzo padano",
+   "Scazzone",
+   "Storione comune",
+   "Storione ladano",
+   "Storione cobice"
+  ],
+  "notes": [
+   "Le catture accidentali di storioni vanno segnalate alla Struttura AFCP Bergamo."
+  ]
+ },
+ "sizes": {
+  "page": 7,
+  "notes": [
+   "Lunghezza misurata dall'apice del muso all'estremità della pinna caudale; le misure valgono anche per gli ibridi."
+  ],
+  "groups": [
+   {
+    "rows": [
+     {
+      "species": "Anguilla",
+      "cm": 50
+     },
+     {
+      "species": "Barbo comune",
+      "cm": 25,
+      "note": "30 cm nelle acque di tipo C"
+     },
+     {
+      "species": "Cavedano",
+      "cm": 25,
+      "note": "30 cm nelle acque di tipo C"
+     },
+     {
+      "species": "Salmerino alpino",
+      "cm": 22
+     },
+     {
+      "species": "Temolo",
+      "cm": 35
+     },
+     {
+      "species": "Tinca",
+      "cm": 25
+     },
+     {
+      "species": "Trota fario",
+      "cm": 25,
+      "note": "22 cm nelle gare nei campi fissi"
+     },
+     {
+      "species": "Trota iridea",
+      "cm": 18
+     },
+     {
+      "species": "Trota marmorata (e ibridi)",
+      "cm": 40
+     }
+    ]
+   }
+  ]
+ },
+ "limits": {
+  "page": 7,
+  "notes": [
+   "I limiti non si applicano a gare e manifestazioni.",
+   "Raggiunti i limiti bisogna smettere di pescare; il limite di peso può essere superato con un ultimo esemplare di grosse dimensioni."
+  ],
+  "groups": [
+   {
+    "rows": [
+     {
+      "species": "Salmonidi (trote di tutte le specie e salmerini)",
+      "limit": "4 capi complessivi"
+     },
+     {
+      "species": "Trota marmorata (e ibridi)",
+      "limit": "1 capo (compreso nei 4)"
+     },
+     {
+      "species": "Temolo",
+      "limit": "1 capo"
+     },
+     {
+      "species": "Vairone",
+      "limit": "1 kg"
+     },
+     {
+      "species": "Peso complessivo",
+      "limit": "3 kg di pesce, comprese le specie sopra elencate"
+     }
+    ]
+   }
+  ]
+ },
+ "invasive": {
+  "page": 7,
+  "species": [
+   "Abramide",
+   "Blicca",
+   "Carassio",
+   "Carassio dorato",
+   "Pseudorasbora",
+   "Rodeo",
+   "Gardon",
+   "Barbo esotico",
+   "Aspio",
+   "Pesce gatto",
+   "Pesce siluro",
+   "Acerina"
+  ],
+  "notes": [
+   "Specie alloctone dannose: i limiti non si applicano, non possono essere rimesse in acqua e devono essere soppresse."
+  ]
+ },
+ "rules": [
+  {
+   "title": "Tempi e orari di pesca",
+   "page": 6,
+   "text": "- Acque di tipo B: dall'ultima domenica di febbraio (da un'ora prima dell'alba) alla prima domenica di ottobre (fino a un'ora dopo il tramonto).\n- Laghi alpini sopra 1.500 m: dalle 6.00 del 1 maggio alle 18.00 della prima domenica di ottobre.\n- Acque di tipo C: tutto l'anno, rispettando i divieti per specie.\nOgni giorno solo da un'ora prima dell'alba a un'ora dopo il tramonto: la pesca notturna non è consentita."
+  },
+  {
+   "title": "Posto di pesca",
+   "page": 8,
+   "text": "Chi occupa per primo il posto può chiedere che gli altri pescatori si mettano ad almeno 10 metri."
+  },
+  {
+   "title": "Attrezzi",
+   "page": 8,
+   "text": "- Acque di tipo B: una sola canna con massimo 3 esche naturali o artificiali.\n- Acque di tipo C: fino a 3 canne con un totale di 5 ami o esche.\nDalla sorgente del Serio fino al ponte della SP 35 ad Alzano Lombardo vietati uso e detenzione di attrezzi per pesca radente il fondo (camolera, temolera e simili)."
+  },
+  {
+   "title": "Esche e pasture",
+   "page": 8,
+   "text": "- Acque di tipo B: vietati larve di mosca carnaria e qualsiasi pasturazione.\n- Acque di tipo C: massimo 500 g di larve di mosca carnaria e 2,5 kg di esche e pasture (asciutte; il doppio se bagnate).\nIl pesce vivo come esca è sempre vietato."
+  },
+  {
+   "title": "Taglio della pinna caudale",
+   "page": 8,
+   "text": "Ai pesci trattenuti va reciso il lobo inferiore della pinna caudale prima di riprendere a pescare: trote, lucci, coregoni, persico reale, salmerini, temoli e siluri."
+  }
+ ],
+ "prohibitions": {
+  "page": 8,
+  "items": [
+   "Esplosivi, corrente elettrica, sostanze che stordiscono o uccidono i pesci",
+   "Usare l'ecoscandaglio",
+   "Pescare dai ponti",
+   "Reti o attrezzi che occupano più di un terzo della larghezza del corpo idrico",
+   "Usare il guadino se non per recuperare il pesce già allamato",
+   "Pescare a strappo o con le mani",
+   "Prosciugare, deviare o ingombrare i corsi d'acqua, smuovere il fondo; pescare in asciutta completa",
+   "Pasturare con sangue o sostanze chimiche; usare sangue solido come esca",
+   "Usare fonti luminose; pescare attraverso il ghiaccio; manovrare paratie",
+   "Reti o attrezzi (esclusa la lenza) a meno di 40 m da scale di risalita, opere trasversali delle centrali, cascate e ponti",
+   "Abbandonare esche, pesce, attrezzi o rifiuti; detenere attrezzi non consentiti",
+   "Commerciare il pescato"
+  ]
+ },
+ "zones": [
+  {
+   "kind": "protection",
+   "title": "Zone di protezione e ripopolamento (divieto assoluto)",
+   "page": 10,
+   "items": [
+    "Torrente Fiumenero (Valbondione): dallo scarico della centrale al Serio (250 m)",
+    "Torrente Rino (Ardesio): dal Serio all'acquedotto comunale (1.300 m)",
+    "Torrente Vertova (Vertova): tratto terminale prima del Serio (1.500 m)",
+    "Risorgiva Ramello e Torrente Nossana (Ponte Nossa): dalla sorgente al Serio",
+    "Torrente Albina (Albino): dal ponte «delle schisade» al Serio (600 m)",
+    "Torrente Carso: dalla loc. «Cappelletta Calce Cugini» al Serio (1.000 m)",
+    "Torrente Zerra e Roggia Borgogna (Albano Sant'Alessandro): tratti nel centro abitato"
+   ]
+  },
+  {
+   "kind": "nokill",
+   "title": "Zone no-kill: norme comuni",
+   "page": 11,
+   "text": "Rilascio immediato di tutto il pescato, guadino obbligatorio per ogni cattura, mani bagnate prima di toccare il pesce; prima di pescare va depositato il pesce trattenuto altrove."
+  },
+  {
+   "kind": "nokill",
+   "title": "No-kill pesca a mosca: Serio a Casnigo",
+   "page": 11,
+   "text": "Dallo sbocco del canale Pratomele (a monte del ponte Somet) allo sbarramento del canale in loc. Mele (1.200 m): solo mosca con coda di topo, valsesiana o simili, amo singolo senza ardiglione, massimo 3 mosche."
+  },
+  {
+   "kind": "nokill",
+   "title": "No-kill esche artificiali e lombrico",
+   "page": 11,
+   "text": "Un solo amo senza ardiglione con esche artificiali; l'unica esca naturale ammessa è il lombrico.",
+   "items": [
+    "Serio a Ponte Nossa: dall'imbocco della Val del Riso allo sbarramento S.T.E.R. a Ponte Selva (2.400 m)",
+    "Serio ad Albino e Cene: dalla loc. Isola Zio Bruno allo scolmatore del canale del Consorzio di Bonifica (900 m)"
+   ]
+  },
+  {
+   "kind": "competition",
+   "title": "Campi gara fissi",
+   "page": 12,
+   "text": "Tipo B: Serio ad Ardesio–Gromo (da Valle Glera), Ponte Nossa–Casnigo (metanodotto – Ponte del Costone), Albino–Cene (presa Honegger – passerella ciclopedonale), Albino (isola del Serio – confluenza Albina). Tipo C: Serio ad Alzano Lombardo (briglia – ponte SP 35). Gestione: ASD Pescatori Sez. Prov. Bergamo (FIPSAS)."
+  }
+ ]
+}

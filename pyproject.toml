@@ -1,0 +1,12 @@
+[project]
+name = "pesca-tools"
+version = "0.1.0"
+requires-python = ">=3.11"
+dependencies = [
+    "pymupdf>=2.3",
+    "pyproj>=3.7.2",
+    "rasterio>=1.4.4",
+    "scikit-image>=0.26.0",
+    "scipy>=1.17.1",
+    "shapely>=2.2.0",
+]

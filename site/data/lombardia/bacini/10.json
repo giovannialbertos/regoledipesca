@@ -1,0 +1,518 @@
+{
+ "id": 10,
+ "name": "Valle Camonica",
+ "updated": "2026",
+ "pdf": "Prontuario bacino 10 - Valle Camonica (2026).pdf",
+ "authority": {
+  "name": "Strutture AFCP di Brescia e Bergamo",
+  "email": "agricolturabrescia@pec.regione.lombardia.it",
+  "phone": "Brescia 030 3462305/345/361/317 · Bergamo 035 273390/356/371",
+  "address": "Brescia: Via Dalmazia 92/94 · Bergamo: Via XX Settembre 18/A (lun–ven 9.00–12.30)"
+ },
+ "territory": {
+  "page": 1,
+  "text": "Intera asta del Fiume Oglio prelacuale (province di Brescia e Bergamo) fino alla foce nel Sebino, con i bacini di Dezzo, Allione, Ogliolo, Re, Degna e Grigna e i loro affluenti, i laghi alpini d'alta quota e il Lago Moro."
+ },
+ "license": {
+  "page": 3,
+  "text": "Basta la licenza regionale di tipo B (vedi sopra). Chi pesca con attrezzi diversi dalla canna (quadrato, tirlindana, fiocina) deve sempre avere la licenza.",
+  "notes": [
+   "L'introduzione del tesserino segnapesci nel bacino 10 è stata sospesa (Decreto n. 120 del 12.01.2026)."
+  ]
+ },
+ "classification": {
+  "page": 4,
+  "groups": [
+   {
+    "type": "B",
+    "label": "Acque di tipo B (a salmonidi)",
+    "items": [
+     "Fiume Oglio prelacuale e tutti i suoi affluenti",
+     "Tutti i laghi alpini (escluso il Lago Moro)"
+    ]
+   },
+   {
+    "type": "C",
+    "label": "Acque di tipo C",
+    "items": [
+     "Lago Moro"
+    ]
+   }
+  ],
+  "notes": []
+ },
+ "boat": {
+  "page": 4,
+  "text": "Solo nel Lago Moro: natante ancorato o in movimento; belly boat consentito salvo divieti per sicurezza e navigazione. Non si deve disturbare chi pesca da riva."
+ },
+ "closures": {
+  "page": 4,
+  "notes": [
+   "I divieti decorrono da un'ora dopo il tramonto del giorno di inizio a un'ora prima dell'alba del giorno di fine.",
+   "Orario: si pesca da un'ora prima dell'alba a un'ora dopo il tramonto (notturna solo nel Lago Moro)."
+  ],
+  "groups": [
+   {
+    "scope": "Acque di tipo B (Oglio prelacuale e affluenti)",
+    "rows": [
+     {
+      "species": "Tutte le specie",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio",
+      "note": "stagione chiusa nelle acque di tipo B (eccezione: Oglio da Darfo a Pisogne, no-kill a mosca fino alla prima domenica di dicembre)"
+     },
+     {
+      "species": "Agone",
+      "from": "15 maggio",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Anguilla",
+      "from": "1 gennaio",
+      "to": "31 dicembre",
+      "note": "il prontuario indica il divieto 1 ott–31 dic; nel 2026 la pesca dell'anguilla è vietata tutto l'anno dal D.M. 4 marzo 2026 (norma nazionale)"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Cavedano",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Coregone",
+      "from": "1 dicembre",
+      "to": "15 gennaio"
+     },
+     {
+      "species": "Luccio",
+      "from": "20 febbraio",
+      "to": "31 marzo"
+     },
+     {
+      "species": "Persico reale",
+      "from": "5 aprile",
+      "to": "20 maggio"
+     },
+     {
+      "species": "Salmerino alpino",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     },
+     {
+      "species": "Temolo",
+      "always": true
+     },
+     {
+      "species": "Tinca",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Trota fario, Trota lacustre e Trota marmorata (e ibridi)",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     },
+     {
+      "species": "Vairone",
+      "from": "15 aprile",
+      "to": "31 maggio"
+     }
+    ]
+   },
+   {
+    "scope": "Laghi alpini sopra 1.500 m",
+    "rows": [
+     {
+      "species": "Tutte le specie",
+      "from": "prima domenica di ottobre",
+      "to": "30 aprile",
+      "note": "si pesca dal 1 maggio (un'ora prima dell'alba) alla prima domenica di ottobre (un'ora dopo il tramonto)"
+     },
+     {
+      "species": "Agone",
+      "from": "15 maggio",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Anguilla",
+      "from": "1 gennaio",
+      "to": "31 dicembre",
+      "note": "il prontuario indica il divieto 1 ott–31 dic; nel 2026 la pesca dell'anguilla è vietata tutto l'anno dal D.M. 4 marzo 2026 (norma nazionale)"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Cavedano",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Coregone",
+      "from": "1 dicembre",
+      "to": "15 gennaio"
+     },
+     {
+      "species": "Luccio",
+      "from": "20 febbraio",
+      "to": "31 marzo"
+     },
+     {
+      "species": "Persico reale",
+      "from": "5 aprile",
+      "to": "20 maggio"
+     },
+     {
+      "species": "Salmerino alpino",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     },
+     {
+      "species": "Temolo",
+      "always": true
+     },
+     {
+      "species": "Tinca",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Trota fario, Trota lacustre e Trota marmorata (e ibridi)",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     },
+     {
+      "species": "Vairone",
+      "from": "15 aprile",
+      "to": "31 maggio"
+     }
+    ]
+   },
+   {
+    "scope": "Acque di tipo C (Lago Moro)",
+    "note": "Si pesca tutto l'anno, rispettando i divieti per specie.",
+    "rows": [
+     {
+      "species": "Agone",
+      "from": "15 maggio",
+      "to": "15 giugno"
+     },
+     {
+      "species": "Anguilla",
+      "from": "1 gennaio",
+      "to": "31 dicembre",
+      "note": "il prontuario indica il divieto 1 ott–31 dic; nel 2026 la pesca dell'anguilla è vietata tutto l'anno dal D.M. 4 marzo 2026 (norma nazionale)"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Carpa",
+      "from": "15 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Cavedano",
+      "from": "1 maggio",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Coregone",
+      "from": "1 dicembre",
+      "to": "15 gennaio"
+     },
+     {
+      "species": "Luccio",
+      "from": "20 febbraio",
+      "to": "30 aprile"
+     },
+     {
+      "species": "Persico reale",
+      "from": "5 aprile",
+      "to": "20 maggio"
+     },
+     {
+      "species": "Persico trota",
+      "from": "15 aprile",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Salmerino alpino",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     },
+     {
+      "species": "Scardola",
+      "from": "1 maggio",
+      "to": "31 maggio"
+     },
+     {
+      "species": "Temolo",
+      "from": "15 dicembre",
+      "to": "30 aprile"
+     },
+     {
+      "species": "Tinca",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Trota fario, Trota lacustre e Trota marmorata (e ibridi)",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     },
+     {
+      "species": "Vairone",
+      "from": "15 aprile",
+      "to": "31 maggio"
+     }
+    ]
+   }
+  ]
+ },
+ "protected": {
+  "page": 5,
+  "species": [
+   "Alborella",
+   "Barbo canino",
+   "Cobite comune",
+   "Cobite mascherato",
+   "Ghiozzo padano",
+   "Lasca",
+   "Lampreda padana",
+   "Panzarolo",
+   "Scazzone",
+   "Pigo",
+   "Savetta",
+   "Spinarello",
+   "Triotto"
+  ],
+  "notes": [
+   "Il temolo è protetto nell'Oglio prelacuale e negli affluenti fino alla foce nel Sebino.",
+   "Le catture accidentali di storioni vanno segnalate alla Struttura AFCP competente."
+  ]
+ },
+ "sizes": {
+  "page": 5,
+  "notes": [
+   "Lunghezza misurata dall'apice del muso all'estremità della pinna caudale; misure uguali per acque B e C."
+  ],
+  "groups": [
+   {
+    "rows": [
+     {
+      "species": "Barbo comune",
+      "cm": 25
+     },
+     {
+      "species": "Carpa",
+      "cm": 30
+     },
+     {
+      "species": "Cavedano",
+      "cm": 25
+     },
+     {
+      "species": "Coregone",
+      "cm": 30
+     },
+     {
+      "species": "Luccio",
+      "cm": 60
+     },
+     {
+      "species": "Persico reale",
+      "cm": 18
+     },
+     {
+      "species": "Persico trota",
+      "cm": 28
+     },
+     {
+      "species": "Salmerino alpino",
+      "cm": 22
+     },
+     {
+      "species": "Tinca",
+      "cm": 25
+     },
+     {
+      "species": "Trota fario",
+      "cm": 25,
+      "note": "22 cm nelle gare nei campi fissi"
+     },
+     {
+      "species": "Trota iridea",
+      "cm": 18
+     },
+     {
+      "species": "Trota lacustre",
+      "cm": 40
+     },
+     {
+      "species": "Trota marmorata (e ibridi)",
+      "cm": 40
+     }
+    ]
+   }
+  ]
+ },
+ "limits": {
+  "page": 5,
+  "notes": [
+   "I limiti non si applicano a gare e manifestazioni.",
+   "Raggiunti i limiti bisogna smettere di pescare; il limite di peso può essere superato con un ultimo esemplare di grosse dimensioni."
+  ],
+  "groups": [
+   {
+    "rows": [
+     {
+      "species": "Salmonidi (trote e salmerini, esclusi i coregoni)",
+      "limit": "4 capi complessivi"
+     },
+     {
+      "species": "Trota marmorata (e ibridi)",
+      "limit": "1 capo (compreso nei 4)"
+     },
+     {
+      "species": "Trota lacustre",
+      "limit": "1 capo (compreso nei 4)"
+     },
+     {
+      "species": "Luccio",
+      "limit": "2 capi"
+     },
+     {
+      "species": "Coregone",
+      "limit": "10 capi"
+     },
+     {
+      "species": "Vairone, Gobione e Sanguinerola",
+      "limit": "1 kg complessivo"
+     },
+     {
+      "species": "Peso complessivo",
+      "limit": "3 kg di pesce"
+     }
+    ]
+   }
+  ]
+ },
+ "invasive": {
+  "page": 6,
+  "species": [
+   "Abramide",
+   "Blicca",
+   "Carassio",
+   "Carassio dorato",
+   "Pseudorasbora",
+   "Rodeo",
+   "Gardon",
+   "Barbo esotico",
+   "Aspio",
+   "Pesce gatto",
+   "Pesce siluro",
+   "Acerina"
+  ],
+  "notes": [
+   "Specie alloctone dannose: i limiti non si applicano, non possono essere rimesse in acqua e devono essere soppresse."
+  ]
+ },
+ "rules": [
+  {
+   "title": "Tempi e orari di pesca",
+   "page": 6,
+   "text": "- Acque di tipo B: dall'ultima domenica di febbraio (un'ora prima dell'alba) alla prima domenica di ottobre (un'ora dopo il tramonto).\n- Laghi alpini sopra 1.500 m: dal 1 maggio alla prima domenica di ottobre.\n- Acque di tipo C (Lago Moro): tutto l'anno.\n- Oglio da Darfo Boario Terme (Via Toroselle) alla foce a Pisogne (13,5 km): dalla prima domenica di ottobre alla prima domenica di dicembre solo no-kill a mosca; dal 1 novembre a piede asciutto.\nOgni giorno solo da un'ora prima dell'alba a un'ora dopo il tramonto."
+  },
+  {
+   "title": "Posto di pesca",
+   "page": 6,
+   "text": "Chi arriva per primo può chiedere che gli altri pescatori si mettano ad almeno 10 metri, in tutte le direzioni."
+  },
+  {
+   "title": "Attrezzi",
+   "page": 6,
+   "text": "- Acque di tipo B: una sola canna con massimo 3 esche naturali o artificiali. Nell'Oglio e affluenti fino alla foce nel Sebino vietati uso e detenzione di lenze con piombo terminale (camolera).\n- Acque di tipo C: fino a 3 canne con massimo 5 ami ciascuna; bilancia di lato max 1,5 m, maglia ≥ 10 mm, solo da riva a piede asciutto."
+  },
+  {
+   "title": "Esche, pasture e pesce vivo",
+   "page": 6,
+   "text": "- Acque di tipo B: vietati larve di mosca carnaria, pasturazione e pesce vivo.\n- Acque di tipo C: massimo 500 g di larve di mosca carnaria; pesce vivo solo di specie autoctone pescate nello stesso bacino."
+  },
+  {
+   "title": "Pesca notturna",
+   "page": 7,
+   "text": "Solo nel Lago Moro, per anguilla (vietata nel 2026), siluro e carpa (carpfishing), con massimo 2 canne e solo da riva."
+  },
+  {
+   "title": "Taglio della pinna caudale",
+   "page": 7,
+   "text": "Ai pesci trattenuti va reciso il lobo inferiore della pinna caudale prima di riprendere a pescare: trote, lucci, coregoni, persico reale, salmerini, temoli e siluri."
+  }
+ ],
+ "prohibitions": {
+  "page": 7,
+  "items": [
+   "Esplosivi, corrente elettrica, sostanze che stordiscono o uccidono i pesci",
+   "Usare l'ecoscandaglio",
+   "Pescare dai ponti nelle acque di tipo B",
+   "Reti o attrezzi che occupano più di un terzo della larghezza del corpo idrico",
+   "Usare il guadino se non per recuperare il pesce già allamato",
+   "Pescare a strappo o con le mani",
+   "Prosciugare, deviare o ingombrare i corsi d'acqua, smuovere il fondo; pescare in asciutta completa",
+   "Pasturare con sangue o sostanze chimiche; usare sangue solido come esca",
+   "Usare fonti luminose; pescare attraverso il ghiaccio; manovrare paratie",
+   "Reti o attrezzi (esclusa la lenza) a meno di 40 m da scale di risalita, opere trasversali delle centrali, cascate e ponti",
+   "Abbandonare esche, pesce, attrezzi o rifiuti; detenere attrezzi non consentiti",
+   "Commerciare il pescato"
+  ]
+ },
+ "zones": [
+  {
+   "kind": "protection",
+   "title": "Zone di protezione e ripopolamento (divieto assoluto)",
+   "page": 8,
+   "text": "Tratti segnalati sul posto (il prontuario indica solo corso d'acqua, comune e lunghezza).",
+   "items": [
+    "Oglio a Temù (434 m e 361 m), Vezza d'Oglio (527 m), Incudine (744 m), Esine (560 m), Sonico (251 m), Cedegolo (423 m), Darfo Boario Terme–Esine (1.326 m)",
+    "Valle di Grom (Monno–Incudine, 3.158 m); Davenino (Incudine, 655 m)",
+    "Ogliolo a Edolo (1.378 m) e Malonno (407 m); Remulo a Sonico (788 m)",
+    "Allione a Paisco Loveno (1.430 m); Cobello a Niardo (761 m); sorgenti 3 e 4 del Gaver (Breno)",
+    "Degna a Prestine (655 m); Re a Darfo Boario Terme (424 m)",
+    "Salarno–Poglia a Saviore dell'Adamello (4.240 m); Poglia a Cedegolo (280 m)",
+    "Torrente Dezzo a Schilpario (900 m); Risorgiva Canalino a Costa Volpino (1.100 m)"
+   ]
+  },
+  {
+   "kind": "nokill",
+   "title": "Zone no-kill",
+   "page": 9,
+   "text": "Esche artificiali su ami singoli senza ardiglione; a Vezza d'Oglio solo mosca (coda di topo, valsesiana o simili, max 3 mosche). Prima di pescare va depositato il pesce catturato altrove.",
+   "items": [
+    "Oglio a Vezza d'Oglio: mosca (1.620 m)",
+    "Oglio a Cedegolo (550 m), Sonico–Malonno (1.000 m), Ceto–Cerveno (1.495 m), Darfo Boario Terme (2.112 m): artificiali",
+    "Dezzo ad Angolo Terme: artificiali (1.100 m)"
+   ]
+  },
+  {
+   "kind": "winter",
+   "title": "Pesca invernale: Oglio da Darfo Boario Terme a Pisogne",
+   "page": 9,
+   "text": "Da Via Toroselle (confine nord della zona no-kill) alla foce (13,5 km): dalla prima domenica di ottobre alla prima domenica di dicembre solo pesca no-kill a mosca; dal 1 novembre obbligo di pescare a piede asciutto."
+  },
+  {
+   "kind": "competition",
+   "title": "Campi gara fissi",
+   "page": 8,
+   "text": "Oglio a Malonno, Ceto, Breno–Malegno, Darfo Boario Terme (fino a Bessimo), Niardo, Sellero, Berzo Demo, Costa Volpino; Frigidolfo a Ponte di Legno; Allione a Paisco Loveno; Valle delle Valli a Prestine; Dezzo ad Angolo Terme e Azzone–Colere; Grigna a Berzo Inferiore; Valle Cavena a Esine."
+  }
+ ]
+}

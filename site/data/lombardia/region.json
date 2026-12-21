@@ -1,0 +1,41 @@
+{
+  "id": "lombardia",
+  "name": "Lombardia",
+  "center": [
+    45.62,
+    9.75
+  ],
+  "zoom": 8,
+  "sourcePage": "https://www.regione.lombardia.it/agricoltura/esercizio-della-pesca--normativa-e-regolamentazione#attachment",
+  "sources": [
+    {
+      "title": "Bacini: prontuari regolamentazione della pesca",
+      "url": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/10-agricoltura/22-pesca/red-normativa-e-regolamentazione-agr/allegati/Prontuari%20(_bacini%20pesca).zip"
+    },
+    {
+      "title": "Delibere, decreti, regolamenti, normativa",
+      "url": "https://www.regione.lombardia.it/content/dam/rl/canali-tematici-servizi/10-agricoltura/22-pesca/red-normativa-e-regolamentazione-agr/allegati/Allegati%20(normativa%20e%20regolamenti).zip"
+    }
+  ],
+  "license": {
+    "title": "Licenza di pesca (tipo B)",
+    "summary": "Per la pesca dilettantistica nelle acque interne serve la licenza di tipo B: è la ricevuta del versamento della tassa regionale annuale di 23 €, da esibire con un documento d'identità.",
+    "items": [
+      "Il pagamento si effettua solo online, tramite pagoPA, dal Portale dei Pagamenti di Regione Lombardia.",
+      "Esenti (se pescano con la sola canna, con o senza mulinello, armata con uno o più ami): residenti in Italia con meno di 18 o più di 65 anni e persone di cui all'art. 3 della legge 104/1992.",
+      "Chi pesca con attrezzi diversi dalla canna (bilancia, tirlindana, fiocina…) deve sempre avere la licenza, anche se rientra nelle categorie esenti.",
+      "I residenti in altre regioni possono usare la licenza della propria regione, oppure versare 23 € a Regione Lombardia con la stessa modalità.",
+      "Gli stranieri senza codice fiscale possono pagare sulla stessa piattaforma scegliendo la lingua inglese."
+    ],
+    "payUrl": "https://pagamentinlombardia.servizirl.it/mypay4/cittadino/home",
+    "note": "In alcune acque (in concessione o con diritti esclusivi di pesca) serve anche il permesso del concessionario: vedi le note del singolo bacino."
+  },
+  "general": [
+    "I periodi di divieto decorrono da un'ora dopo il tramonto del giorno di inizio e terminano un'ora prima dell'alba del giorno di scadenza.",
+    "I pesci catturati in periodo di divieto o sotto misura vanno liberati subito, con la massima cura. È vietato detenerli vicino ai corpi idrici anche se non si sta pescando.",
+    "Anguilla: nel 2026 la pesca dilettantistica è vietata tutto l'anno in tutte le acque interne (D.M. 4 marzo 2026, art. 5 – G.U. n. 74 del 30.03.2026).",
+    "Per Trota (qualunque tipo), Luccio, Coregone, Persico reale, Salmerino, Temolo e Siluro trattenuti è obbligatorio recidere il lobo inferiore della pinna caudale subito dopo la cattura (art. 139 c. 7 bis LR 31/2008).",
+    "Informati anche su eventuali altre limitazioni stabilite da Comuni, Parchi, Comunità Montane, Navigazione e società idroelettriche."
+  ],
+  "dataAsOf": "2026-12-21"
+}

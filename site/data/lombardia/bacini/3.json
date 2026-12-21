@@ -1,0 +1,243 @@
+{
+  "id": 3,
+  "name": "Ticino, Terdoppio, Sesia e Agogna",
+  "updated": "2026",
+  "pdf": "Prontuario bacino 3 - Ticino Terdoppio Sesia Agogna (2026).pdf",
+  "authority": {
+    "name": "Strutture AFCP di Pavia-Lodi, Milano e Varese-Como",
+    "phone": "Pavia 0382 594240 · Milano 0767 650731 · Varese 0332 338375",
+    "address": "Pavia: Viale Cesare Battisti 152 · Milano: Piazza Città di Lombardia 1 · Varese: Viale Belforte 22 (lun–ven 9.30–12.30)"
+  },
+  "territory": {
+    "page": 1,
+    "text": "### Provincia di Varese\n- Fiume Ticino (tutto il tratto in provincia), Torrente Strona dal confine del bacino 5 alla foce, Canale Villoresi da Nosate a Castano Primo, Torrenti Arno e Rile (fino alla zona di spaglio), Torrente Tenore (Castelseprio, Cairate, Cassano Magnago), rogge e canali del reticolo irriguo.\n### Città metropolitana di Milano\n- Fiume Ticino da Nosate a Motta Visconti, Naviglio Grande da Nosate a Trezzano sul Naviglio, Canale Villoresi da Nosate a Castano Primo, rogge e canali.\n### Provincia di Pavia\n- Fiume Sesia (Palestro – Candia Lomellina), Torrente Agogna (Confienza – confluenza in Po), Arbogna-Erbognone, Cavo Plezza, Torrente Terdoppio (Vigevano – Sommo), Torrente Refreddo, Fiume Ticino (Cassolnovo – confluenza in Po, a monte dell'argine maestro), Roggia Castellana, Naviglio Pavese (Rognano – Pavia), rogge e canali."
+  },
+  "license": {
+    "page": 4,
+    "text": "Nelle acque in concessione o soggette a diritto esclusivo di pesca (elencate in appendice) serve, oltre alla licenza, il permesso del concessionario o del titolare del diritto. Molte acque del Ticino sono gestite da FIPSAS (tessera) o da altri titolari (Riserva Crippa, Parco del Ticino, Comune di Vigevano, Riserva «La Zelata»…)."
+  },
+  "classification": { "page": 4, "text": "Tutte le acque del bacino sono classificate come acque di tipo C (art. 137 LR 31/2008)." },
+  "boat": {
+    "page": 4,
+    "text": "Consentita solo di giorno ed esclusivamente:\n- dall'incile del Lago Maggiore alla diga di Porto della Torre;\n- nei laghi di cava;\n- nel Sesia a valle del ponte della SS 596 Dir (Ponte di Terrasa, Candia Lomellina).\nVietato l'ecoscandaglio. Belly boat («ciambellone») ammesso solo nei laghi di cava, di giorno."
+  },
+  "closures": {
+    "page": 5,
+    "groups": [
+      {
+        "rows": [
+          { "species": "Salmerino alpino", "from": "prima domenica di ottobre", "to": "ultima domenica di febbraio" },
+          { "species": "Trota fario", "from": "prima domenica di ottobre", "to": "ultima domenica di febbraio" },
+          { "species": "Pesce persico", "from": "1 aprile", "to": "31 maggio" },
+          { "species": "Luccio", "from": "1 febbraio", "to": "15 aprile" },
+          { "species": "Tinca", "from": "1 maggio", "to": "30 giugno" },
+          { "species": "Pigo", "from": "1 aprile", "to": "31 maggio" },
+          { "species": "Barbo", "from": "15 maggio", "to": "20 giugno" },
+          { "species": "Alborella", "from": "1 maggio", "to": "30 giugno", "note": "pescabile solo nel Ticino dal ponte di Vigevano alla confluenza col Po e nel Naviglio Pavese in provincia di Pavia (max 500 g)" },
+          { "species": "Cavedano", "from": "1 maggio", "to": "30 giugno" },
+          { "species": "Carpa", "from": "15 aprile", "to": "15 giugno" },
+          { "species": "Savetta", "from": "1 aprile", "to": "31 maggio" },
+          { "species": "Vairone", "from": "1 aprile", "to": "31 maggio" },
+          { "species": "Persico trota", "from": "15 aprile", "to": "15 giugno" },
+          { "species": "Triotto", "from": "1 maggio", "to": "30 giugno" },
+          { "species": "Lucioperca", "from": "1 aprile", "to": "31 maggio" }
+        ]
+      }
+    ]
+  },
+  "protected": {
+    "page": 5,
+    "species": ["Anguilla", "Barbo canino", "Cagnetta", "Cobite comune", "Cobite barbatello", "Cobite mascherato", "Ghiozzo padano", "Lampreda padana", "Lasca", "Panzarolo", "Scazzone", "Spinarello", "Temolo", "Trota marmorata (e ibridi)", "Storione (tutte le specie)"],
+    "notes": [
+      "Anguilla: D.M. 0107712 del 4 marzo 2026.",
+      "Storioni catturati accidentalmente vanno rilasciati subito e la cattura va segnalata alla Struttura AFCP competente."
+    ]
+  },
+  "sizes": {
+    "page": 6,
+    "notes": ["Lunghezza misurata dall'apice del muso all'estremità della pinna caudale."],
+    "groups": [
+      {
+        "rows": [
+          { "species": "Salmerino alpino", "cm": 25 },
+          { "species": "Trota fario", "cm": 22 },
+          { "species": "Pesce persico", "cm": 20 },
+          { "species": "Luccio", "cm": 60 },
+          { "species": "Tinca", "cm": 30 },
+          { "species": "Pigo", "cm": 40 },
+          { "species": "Barbo", "cm": 30 },
+          { "species": "Cavedano", "cm": 30 },
+          { "species": "Carpa", "cm": 35 },
+          { "species": "Savetta", "cm": 35 },
+          { "species": "Persico trota", "cm": 30 },
+          { "species": "Lucioperca", "cm": 40 }
+        ]
+      }
+    ]
+  },
+  "limits": {
+    "page": 6,
+    "notes": ["I limiti non si applicano a gare e manifestazioni. Il limite di peso può essere superato con un ultimo esemplare di grosse dimensioni. Raggiunti i limiti bisogna smettere di pescare."],
+    "groups": [
+      {
+        "rows": [
+          { "species": "Luccio", "limit": "1 capo" },
+          { "species": "Persico reale", "limit": "20 capi" },
+          { "species": "Vairone", "limit": "500 g" },
+          { "species": "Triotto", "limit": "500 g" },
+          { "species": "Alborella", "limit": "500 g (solo nei tratti consentiti)" },
+          { "species": "Peso complessivo (comprese le specie sopra)", "limit": "5 kg" }
+        ]
+      }
+    ]
+  },
+  "invasive": {
+    "page": 7,
+    "species": ["Abramide (Breme)", "Blicca", "Carassio", "Carassio dorato", "Pseudorasbora", "Rodeo amaro", "Gardon (Rutilo)", "Barbo esotico", "Aspio", "Pesce gatto (tutte le specie)", "Pesce siluro", "Acerina"],
+    "notes": ["Specie alloctone dannose: senza limiti di cattura, non possono essere rimesse in acqua e devono essere soppresse."]
+  },
+  "rules": [
+    { "title": "Posto di pesca", "page": 7, "text": "Il posto spetta al primo pescatore arrivato, che può chiedere agli altri di stare ad almeno 10 metri, in tutte le direzioni." },
+    {
+      "title": "Attrezzi consentiti",
+      "page": 7,
+      "text": "- Canna-lenza con o senza mulinello, massimo 5 ami o altre esche singole per canna, massimo 3 canne per pescatore.\n- Durante il divieto della trota, fino al 30 aprile, sono vietate le attrezzature radenti il fondo.\n- Bilancia o quadrato di lato non superiore a 1,5 m: maglia non inferiore a 10 mm; manovrata solo a mano con palo di massimo 10 m (ammessa la carrucola, vietate funi attraverso il corpo idrico e impianti fissi salvo la forcella); solo di giorno, da riva, a piede asciutto, in senso verticale; ad almeno 15 m da un'altra bilancia; vietata dal 1 maggio al 30 giugno e dove occupa più di un terzo della larghezza dello specchio d'acqua."
+    },
+    {
+      "title": "Esche e pasture",
+      "page": 7,
+      "text": "- Massimo 500 g di larve di mosca carnaria e complessivi 2,5 kg di esche e pasture al giorno.\n- Durante il divieto della carpa sono vietate le boiles."
+    },
+    { "title": "Pesce vivo", "page": 7, "text": "Come esca viva sono ammesse solo specie autoctone: Barbo comune, Scardola, Triotto, Vairone (rispettando misure minime e periodi di divieto)." },
+    { "title": "Pesca notturna", "page": 8, "text": "Consentita solo con canna, con o senza mulinello, massimo cinque ami, esclusivamente da riva." },
+    { "title": "Gare", "page": 9, "text": "Nelle gare vige l'obbligo di conservare vivo il pescato e di rimetterlo in acqua al termine, salvo le specie alloctone dannose. Dall'immissione del pesce fino all'inizio della gara la pesca è vietata." }
+  ],
+  "prohibitions": {
+    "page": 8,
+    "items": [
+      "Pescare con esplosivi, corrente elettrica o sostanze che stordiscono o uccidono i pesci",
+      "Collocare reti o attrezzi che occupino più di un terzo della larghezza del corpo idrico",
+      "Usare l'ecoscandaglio",
+      "Usare il guadino se non per recuperare il pesce già allamato",
+      "Pescare a strappo o con le mani",
+      "Prosciugare, deviare o ingombrare i corsi d'acqua, smuovere il fondo",
+      "Pescare quando il corpo idrico è in asciutta completa",
+      "Pasturare con sangue (solido o liquido) o sostanze chimiche; usare sangue solido come esca",
+      "Usare fonti luminose durante la pesca",
+      "Pescare attraverso aperture nel ghiaccio",
+      "Manovrare paratie",
+      "Collocare reti o attrezzi (esclusa la lenza) a meno di 40 m da scale di risalita, opere idrauliche trasversali, centrali idroelettriche e loro sbocchi, cascate e ponti",
+      "Abbandonare esche, pesce, attrezzi o rifiuti in acqua o a terra",
+      "Detenere sul luogo di pesca attrezzi non consentiti, o consentiti ma nei periodi in cui sono vietati",
+      "Qualsiasi commercio del pescato non professionale"
+    ]
+  },
+  "zones": [
+    {
+      "kind": "protection",
+      "title": "Zone con divieto assoluto di pesca",
+      "page": 18,
+      "items": [
+        "Navigli in Città metropolitana di Milano: tutte le conche",
+        "Fiume Sesia (PV): dallo sbarramento di Palestro a scendere per circa 500 m",
+        "Canale Morto (PV): acque minori in sponda destra del Terdoppio subito a monte della chiusa del Boschetto (Tromello)",
+        "Colatori Cerro e Lago (PV): tutto il corso (Borgo San Siro, Gambolò)",
+        "Colatore Gravellone (PV): tratto in sponda destra al limite del Bosco Negri (Pavia)",
+        "Fiume Ticino, Golasecca: 100 m a monte e 100 m a valle della diga della Miorina (zona di salvaguardia)",
+        "Fiume Ticino, Somma Lombardo: dal cancello a valle dell'incubatoio FIPSAS alla diga di Porto della Torre (300 m)",
+        "Fiume Ticino, Somma Lombardo: dalla diga Crocetta del Panperduto per 100 m a valle",
+        "Bacini di carico dei canali Villoresi e Industriale (Panperduto, Somma Lombardo): intero bacino da 50 m a monte dell'opera di presa",
+        "Scaricatore del Canale Industriale (Somma Lombardo): dalla spiaggia in loc. Maddalena, tutto il canale (860 m)",
+        "Canale Industriale (Vizzola Ticino): da 300 m a monte della centrale ENEL fino alla confluenza col ramo principale, e 250 m a valle della centrale",
+        "Torrente Tenore (Albizzate): tra il ponte di Sumirago e il ponte della ferrovia",
+        "Naviglio Grande Vecchio: tutto il corso"
+      ]
+    },
+    {
+      "kind": "protection",
+      "title": "Zone di protezione e ripopolamento (divieto assoluto di pesca)",
+      "page": 19,
+      "items": [
+        "Canale Don Antonio (Abbiategrasso): tra l'immissione nel canale Fortino e la ferrovia Milano-Mortara (800 m)",
+        "Canale Nasino/Fortino (Morimondo): tutto il corso",
+        "Fiume Ticino (Turbigo): tutta la lanca in sponda sinistra",
+        "Fiume Ticino, Ramo Delizia (Robecco sul Naviglio): tutto il corso (1800 m)",
+        "Ramo Morto del Ticino (Turbigo): tutto il corso (1200 m)",
+        "Roggia Fagiolo (Robecchetto con Induno): tutto il corso (500 m)",
+        "Roggia Fosson Morto (Morimondo): tra l'immissione nella roggia Rabica e la strada Cascina Terza Cerina – Cascina Molino dell'Ospitale (600 m)",
+        "Roggia Gambarino (Abbiategrasso): dal canale Nasino Fortino alla strada per Cascinello Gamberina (400 m)",
+        "Roggia Rabica (Morimondo): tutto il corso, compreso lo «scaricatore del Rile» (3500 m)",
+        "Roggia Rile (Morimondo): tra l'immissione nella Rabica e il primo ponticello (200 m)",
+        "Scaricatore Tre Salti (Turbigo): dal terzo salto alla confluenza in Ticino (400 m)",
+        "Scaricatore Turbighetto (Turbigo): tutto il corso (1500 m)"
+      ]
+    },
+    {
+      "kind": "nokill",
+      "title": "Zona No Kill di marmorata e temolo",
+      "page": 23,
+      "text": "Una sola canna con un solo amo senza ardiglione (o schiacciato). Obbligo di rilascio immediato di trote marmorate, ibridi marmorata/fario e temoli. Pesca notturna sempre vietata.",
+      "items": ["Roggia del Molino (Nosate, Turbigo): dal Naviglio Grande Vecchio alla confluenza nel Ticino (1000 m)"]
+    },
+    {
+      "kind": "nokill",
+      "title": "Zone riservate alla pesca a mosca con coda di topo",
+      "page": 23,
+      "text": "Solo canna singola a mosca con coda di topo, senza ardiglione (o schiacciato); nessun'altra esca, niente piombi o zavorre; rilascio immediato di tutto il pescato. Vietate pasture. Dal 1 ottobre al 31 marzo è vietata ogni forma di pesca.",
+      "items": [
+        "Canale Marinone (Nosate): tutto il tratto in Città metropolitana di Milano (2500 m)",
+        "Fiume Ticino (Turbigo): dalla filarola del Langosco alla confluenza dello scaricatore Tre Salti, sponda sinistra",
+        "Fiume Ticino (Turbigo): da 250 m a valle del ponte di Turbigo (Canottieri) al confine del Diritto di Turbigo",
+        "Fiume Ticino: ansa di Castelnovate (2000 m), riservata in via esclusiva alla pesca a mosca"
+      ]
+    },
+    {
+      "kind": "restriction",
+      "title": "Zone a pesca limitata (una sola canna, massimo tre ami)",
+      "page": 21,
+      "items": [
+        "Roggia Bergonza (Vermezzo, Zelo Surrigone, Gaggiano, Gudo Visconti, Rosate, Calvignasco, Vernate): tutto il corso",
+        "Roggia Cornice (Boffalora Ticino): dall'immissione nel Ticino al ponte per Cascina Rossa",
+        "Fosson Morto (Morimondo): dal Molino di Basiano alla Roggia Schiaffinata di Fallavecchia",
+        "Roggia Gambarera (Ozzero, Abbiategrasso): dalla ferrovia Milano-Mortara alla strada per loc. Capanna Vecchia"
+      ]
+    },
+    {
+      "kind": "special",
+      "title": "Torrente Terdoppio: zona a regime speciale",
+      "page": 23,
+      "text": "Dalla chiusa della roggia Reale (Tromello) al ponte canale del Cavo Dassi di Dorno (Garlasco), 2600 m:\n- Vietato catturare e detenere carpe sotto i 50 cm.\n- Limiti giornalieri: 1 carpa, 1 luccio, 1 tinca, 1 pesce persico; massimo 2 kg complessivi (superabile con un ultimo esemplare di grosse dimensioni; non vale per le specie alloctone dannose)."
+    },
+    {
+      "kind": "restriction",
+      "title": "Zone di divieto di utilizzo della bilancia",
+      "page": 21,
+      "items": [
+        "Torrente Marcova (Candia Lomellina), Cavo Crocettone (Palestro), Roggia Cona (dall'origine a Cascina Bertolina)",
+        "Cavo Solero o Solerone (Galliavola, Pieve del Cairo, Mezzana Bigli)",
+        "Torrente Agogna dalla passerella di Casoni Borroni fino a monte dell'argine maestro del Po; Colatore Ariazzolo",
+        "Torrente Refreddo; Fontana Ferrera (Cassolnovo, Gravellona)",
+        "Torrente Terdoppio: dalle origini al cavo Barbassa; da Casoni della Baita alla SP 183; dalla Roggia Reale al Cavo Dassi; dalla chiusa di Batterra alla SP 30",
+        "Colatore Scavizzolo (con Roggia Selvatico e Canale Vecchio), Colatore Cerro, Roggia Castellana (dalla presa al Molino d'Isella)",
+        "Colatore Morasca e Cavone dei Frati; Canale Mangialoca; Canale Venara; Canarolo (Zerbolò)",
+        "Lanca Ansaldo – «Baia del Re» (Pavia)",
+        "Fiume Ticino dall'ingresso in provincia al punto davanti allo sbocco del Canale Scolmatore di nord-ovest (Cassolnovo)",
+        "Canale Nasino, Canale del Fortino e Roggia Rabica (tratti in provincia di Pavia)",
+        "Naviglio Pavese: tutto il tratto in provincia di Pavia",
+        "Roggia Vernavola: dal ponte per C.na Colombara al ponte della SP 205 (Pavia)"
+      ]
+    },
+    {
+      "kind": "special",
+      "title": "Diritti esclusivi di pesca e acque in concessione",
+      "page": 10,
+      "text": "Serve il permesso del titolare (sono segnalati da cartelli). Principali gestori:\n- FIPSAS (tessera): numerosi tratti del Ticino nelle province di Varese, Milano e Pavia, Colatore Gravellone, Lanca dei 12 Archi, Ticino dal Ponte Coperto di Pavia al Po, Naviglio Pavese e Navigliaccio, Terdoppio a Vigevano, Sesia e Cavo Crocettone a Palestro, Naviglio Langosco e molte rogge della Lomellina.\n- Riserva Crippa, Quintavalle, Visconti di San Vito (Ticino in provincia di Varese).\n- Consorzio Parco Lombardo della Valle del Ticino (Ramo Morto, tratti a Turbigo e altri).\n- Comune di Vigevano; SOMIN srl / Comune di Abbiategrasso; Riserva «La Zelata» (Besate – Motta Visconti).\nL'elenco dettagliato dei tratti è nel prontuario (pp. 10–13)."
+    },
+    {
+      "kind": "competition",
+      "title": "Campi gara permanenti",
+      "page": 13,
+      "text": "Campi gara su Naviglio Grande (Cuggiono), Naviglio Pavese (Zibido S. Giacomo, Binasco-Casarile, Certosa, Pavia), Naviglio di Bereguardo, Sesia (SESIA1–9), Cavo Crocettone, Cavo di Valle, Cavo Cantalupo, Agogna (Lomello, Nicorvo, Castelnovetto), Cavo Plezza, Diramatore Q. Sella, subdiramatori del Canale Cavour, Roggia Arcimbolda, Naviglio Langosco (1–4), Cavetto, Terdoppio, Roggia Castellana, Gravellone, Ticino a Pavia (TICINO1–8), Roggia Bergonza, Cavo Naviglietto; in provincia di Varese sul Ticino (Sesto Calende loc. Voltino, Golasecca, Porto della Torre, Castelnovate loc. Prismoni).\nNei campi gara nel Parco del Ticino in provincia di Varese: nessun ripopolamento per le gare, no kill con rilascio di tutto il pescato e, nel SIC Ansa di Castelnovate, niente gare dal 15 novembre al 31 gennaio (riproduzione della trota marmorata)."
+    }
+  ]
+}

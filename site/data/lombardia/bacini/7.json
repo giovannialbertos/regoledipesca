@@ -1,0 +1,398 @@
+{
+ "id": 7,
+ "name": "Valle Brembana",
+ "updated": "2026",
+ "pdf": "Prontuario bacino 7 - Valle Brembana (2026).pdf",
+ "authority": {
+  "name": "Struttura Agricoltura, Foreste, Caccia e Pesca (AFCP) Bergamo",
+  "email": "agricolturabergamo@pec.regione.lombardia.it",
+  "phone": "035 273351 – 371",
+  "address": "Viale Papa Giovanni XXIII 106, 24121 Bergamo (lun–ven 9.00–12.30). Campi gara fissi: ASD Pescatori Sezione Provinciale di Bergamo (FIPSAS), tel. 035 232586"
+ },
+ "territory": {
+  "page": 4,
+  "text": "Tutto il bacino del Fiume Brembo dalle sorgenti alla diga Enel di Ponte San Pietro (confluenza del T. Quisa), con gli affluenti (Valle Stabina, Val Mora, Valsecca, Enna, Parina, Ambria/Serina, Val Antea, Val Poscante, Brembilla, Imagna) e i laghi alpini e bacini idroelettrici: Bernigolo, Ponte dell'Acqua, Cassiglio, Carona, Sardegnana, Becco, Marcio, Gemelli, Piano Casere, Colombo, Moro, Diavolo, Fregabolgia, Rotondo, Altamora."
+ },
+ "license": {
+  "page": 5,
+  "text": "Basta la licenza regionale di tipo B (vedi sopra): non servono permessi aggiuntivi, salvo per le gare."
+ },
+ "classification": {
+  "page": 4,
+  "text": "Tutte le acque del bacino sono di tipo B (acque a salmonidi).",
+  "groups": [],
+  "notes": []
+ },
+ "boat": {
+  "page": 8,
+  "text": "La pesca da natante non è consentita in nessuna acqua del bacino."
+ },
+ "closures": {
+  "page": 6,
+  "notes": [
+   "Orario: si pesca solo da un'ora prima dell'alba a un'ora dopo il tramonto.",
+   "I divieti decorrono da un'ora dopo il tramonto del giorno di inizio a un'ora prima dell'alba del giorno di fine.",
+   "Il pesce catturato in periodo di divieto va liberato subito; è vietato detenerlo vicino ai corpi idrici anche se non si pesca."
+  ],
+  "groups": [
+   {
+    "scope": "Fiume Brembo, affluenti e laghi (esclusi laghi alpini sopra 1.500 m e zone di pesca invernale)",
+    "rows": [
+     {
+      "species": "Tutte le specie",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio",
+      "note": "stagione di pesca chiusa"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Cavedano",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Temolo",
+      "from": "15 dicembre",
+      "to": "30 aprile",
+      "note": "nella Zona di tutela del temolo (Brembo, Lenna – Camerata Cornello) obbligo di rilascio tutto l'anno"
+     },
+     {
+      "species": "Tinca",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Trota fario, Trota marmorata e Salmerino alpino",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     },
+     {
+      "species": "Vairone",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     }
+    ]
+   },
+   {
+    "scope": "Laghi alpini sopra 1.500 m (Sardegnana, Becco, Marcio, Gemelli, Piano Casere, Colombo, Moro, Diavolo, Fregabolgia, Rotondo, Altamora)",
+    "rows": [
+     {
+      "species": "Tutte le specie",
+      "from": "prima domenica di ottobre",
+      "to": "30 aprile",
+      "note": "si pesca dalle 6.00 del 1 maggio alle 18.00 della prima domenica di ottobre"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Cavedano",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Temolo",
+      "from": "15 dicembre",
+      "to": "30 aprile",
+      "note": "nella Zona di tutela del temolo (Brembo, Lenna – Camerata Cornello) obbligo di rilascio tutto l'anno"
+     },
+     {
+      "species": "Tinca",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Trota fario, Trota marmorata e Salmerino alpino",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     },
+     {
+      "species": "Vairone",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     }
+    ]
+   },
+   {
+    "scope": "Zone di pesca invernale (Lago di Carona; T. Serina a Bracca; T. Imagna tra Ponte Gallo e loc. Cornone)",
+    "rows": [
+     {
+      "species": "Tutte le specie (eccetto la trota iridea)",
+      "except": [
+       "Trota iridea"
+      ],
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio",
+      "note": "in inverno solo trota iridea, da riva e a piede asciutto"
+     },
+     {
+      "species": "Barbo comune",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Cavedano",
+      "from": "1 maggio",
+      "to": "30 giugno"
+     },
+     {
+      "species": "Temolo",
+      "from": "15 dicembre",
+      "to": "30 aprile",
+      "note": "nella Zona di tutela del temolo (Brembo, Lenna – Camerata Cornello) obbligo di rilascio tutto l'anno"
+     },
+     {
+      "species": "Tinca",
+      "from": "20 maggio",
+      "to": "20 giugno"
+     },
+     {
+      "species": "Trota fario, Trota marmorata e Salmerino alpino",
+      "from": "prima domenica di ottobre",
+      "to": "ultima domenica di febbraio"
+     },
+     {
+      "species": "Vairone",
+      "from": "1 aprile",
+      "to": "31 maggio"
+     }
+    ]
+   }
+  ]
+ },
+ "protected": {
+  "page": 7,
+  "species": [
+   "Barbo canino",
+   "Ghiozzo padano",
+   "Scazzone",
+   "Storione comune",
+   "Storione ladano",
+   "Storione cobice"
+  ],
+  "notes": [
+   "Le catture accidentali di storioni vanno segnalate alla Struttura AFCP Bergamo."
+  ]
+ },
+ "sizes": {
+  "page": 7,
+  "notes": [
+   "Lunghezza misurata dall'apice del muso all'estremità della pinna caudale; le misure valgono anche per gli ibridi."
+  ],
+  "groups": [
+   {
+    "rows": [
+     {
+      "species": "Barbo comune",
+      "cm": 25
+     },
+     {
+      "species": "Cavedano",
+      "cm": 25
+     },
+     {
+      "species": "Salmerino alpino",
+      "cm": 22
+     },
+     {
+      "species": "Temolo",
+      "cm": 35
+     },
+     {
+      "species": "Tinca",
+      "cm": 25
+     },
+     {
+      "species": "Trota fario",
+      "cm": 25,
+      "note": "22 cm nelle gare nei campi fissi"
+     },
+     {
+      "species": "Trota iridea",
+      "cm": 18
+     },
+     {
+      "species": "Trota marmorata (e ibridi)",
+      "cm": 40
+     }
+    ]
+   }
+  ]
+ },
+ "limits": {
+  "page": 8,
+  "notes": [
+   "I limiti non si applicano a gare e manifestazioni.",
+   "Raggiunti i limiti bisogna smettere di pescare; il limite di peso può essere superato con un ultimo esemplare di grosse dimensioni."
+  ],
+  "groups": [
+   {
+    "rows": [
+     {
+      "species": "Salmonidi (trote di tutte le specie e salmerini)",
+      "limit": "4 capi complessivi"
+     },
+     {
+      "species": "Trota marmorata (e ibridi)",
+      "limit": "1 capo (compreso nei 4)"
+     },
+     {
+      "species": "Temolo",
+      "limit": "1 capo (rilascio obbligatorio nella Zona di tutela del temolo)"
+     },
+     {
+      "species": "Vairone",
+      "limit": "1 kg"
+     },
+     {
+      "species": "Peso complessivo",
+      "limit": "3 kg di pesce, comprese le specie sopra elencate"
+     }
+    ]
+   }
+  ]
+ },
+ "invasive": {
+  "page": 8,
+  "species": [
+   "Abramide",
+   "Blicca",
+   "Carassio",
+   "Carassio dorato",
+   "Pseudorasbora",
+   "Rodeo",
+   "Gardon",
+   "Barbo esotico",
+   "Aspio",
+   "Pesce gatto",
+   "Pesce siluro",
+   "Acerina"
+  ],
+  "notes": [
+   "Specie alloctone dannose: i limiti non si applicano, non possono essere rimesse in acqua e devono essere soppresse."
+  ]
+ },
+ "rules": [
+  {
+   "title": "Tempi e orari di pesca",
+   "page": 6,
+   "text": "Si pesca dall'ultima domenica di febbraio (da un'ora prima dell'alba) alla prima domenica di ottobre (fino a un'ora dopo il tramonto).\n- Laghi alpini sopra 1.500 m: dalle 6.00 del 1 maggio alle 18.00 della prima domenica di ottobre.\n- Zone di pesca invernale (Lago di Carona, T. Serina a Bracca tra il ponte Piazzalunga e il ponte nuovo «zona frana» e dalla curva della Segheria al Ponte del Vento, T. Imagna tra Ponte Gallo e loc. Cornone): anche d'inverno, solo trota iridea, da riva e a piede asciutto.\nOgni giorno solo da un'ora prima dell'alba a un'ora dopo il tramonto: la pesca notturna non è consentita."
+  },
+  {
+   "title": "Posto di pesca",
+   "page": 8,
+   "text": "Chi occupa per primo il posto può chiedere che gli altri pescatori si mettano ad almeno 10 metri."
+  },
+  {
+   "title": "Attrezzi",
+   "page": 8,
+   "text": "Una sola canna, con o senza mulinello, con massimo 3 esche naturali o artificiali. Nella Zona di tutela del temolo vietati uso e detenzione di attrezzi con piombo terminale per pesca radente il fondo (camolera, temolera e simili)."
+  },
+  {
+   "title": "Esche e pasture",
+   "page": 8,
+   "text": "Sempre vietati l'uso e la detenzione di larve di mosca carnaria e la pasturazione in qualsiasi forma. Vietato il pesce vivo come esca."
+  },
+  {
+   "title": "Taglio della pinna caudale",
+   "page": 9,
+   "text": "Ai pesci trattenuti va reciso il lobo inferiore della pinna caudale prima di riprendere a pescare: trote, lucci, coregoni, persico reale, salmerini, temoli e siluri."
+  }
+ ],
+ "prohibitions": {
+  "page": 9,
+  "items": [
+   "Esplosivi, corrente elettrica, sostanze che stordiscono o uccidono i pesci",
+   "Usare l'ecoscandaglio",
+   "Pescare dai ponti",
+   "Reti o attrezzi che occupano più di un terzo della larghezza del corpo idrico",
+   "Usare il guadino se non per recuperare il pesce già allamato",
+   "Pescare a strappo o con le mani",
+   "Prosciugare, deviare o ingombrare i corsi d'acqua, smuovere il fondo; pescare in asciutta completa",
+   "Pasturare con sangue o sostanze chimiche; usare sangue solido come esca",
+   "Usare fonti luminose; pescare attraverso il ghiaccio; manovrare paratie",
+   "Reti o attrezzi (esclusa la lenza) a meno di 40 m da scale di risalita, opere trasversali delle centrali, cascate e ponti",
+   "Abbandonare esche, pesce, attrezzi o rifiuti; detenere attrezzi non consentiti",
+   "Commerciare il pescato"
+  ]
+ },
+ "zones": [
+  {
+   "kind": "protection",
+   "title": "Zone di protezione e ripopolamento (divieto assoluto)",
+   "page": 10,
+   "items": [
+    "Risorgiva Ponte Vecchio Parina (Oltre il Colle): dalla sorgente al T. Parina (90 m)",
+    "Torrente Serina (Algua): dalla loc. Galleria all'ex laghetto di Algua (1.200 m)",
+    "Brembo a San Giovanni Bianco: dallo scarico della centrale ex Cartiera Cima allo sbarramento ENEL a valle del Ponte Vecchio (300 m)",
+    "Brembo a San Pellegrino Terme: dal Ponte Vecchio al Ponte Cavour (300 m)",
+    "Brembo a Zogno: dalla Valle Sant'Antonio al Ponte Nuovo di Ambria (1.200 m); Roggia Traini lungo la SP 470",
+    "Torrente Val di Soch (San Pellegrino Terme): dalla sorgente al Brembo, affluenti compresi",
+    "Brembo a Villa d'Almè: dallo sbocco del canale Fonderia allo sbarramento del Linificio (800 m)",
+    "Torrente Valle Inferno (Ornica): dal ponte del cimitero al parcheggio del Santuario (350 m)",
+    "Risorgive Peschiera (Branzi), Trabuchello (Isola di Fondra), «Fregera» (Lenna)",
+    "Torrente Serina «zona frana» (Bracca): dal ponte nuovo alla curva a valle della Segheria (ordinanza comunale)",
+    "Torrente Imagna (Berbenno): dall'ex sbarramento ENEL alla confluenza del T. di Berbenno (Ponte Giurino)"
+   ]
+  },
+  {
+   "kind": "nokill",
+   "title": "Zone no-kill: norme comuni",
+   "page": 11,
+   "text": "Rilascio immediato di tutto il pescato, guadino obbligatorio per ogni cattura, mani bagnate prima di toccare il pesce; prima di pescare va depositato il pesce trattenuto altrove."
+  },
+  {
+   "kind": "nokill",
+   "title": "No-kill pesca a mosca: Brembo a Lenna e Camerata Cornello",
+   "page": 12,
+   "text": "Dal ponte di ferro dell'agriturismo di Lenna alla confluenza della Valle Parina (1.500 m): solo mosca con coda di topo, valsesiana o simili, amo singolo senza ardiglione, massimo 3 mosche."
+  },
+  {
+   "kind": "nokill",
+   "title": "No-kill esche artificiali",
+   "page": 12,
+   "text": "Solo esche artificiali con un solo amo senza ardiglione.",
+   "items": [
+    "Brembo a Branzi: dalla briglia a monte del parcheggio di fraz. Monaci al ponte del Camping San Simone (3.100 m)",
+    "Brembo a Valleve: dall'opera di presa presso la chiesa dei SS. Pietro e Paolo al Ponte Catizzone (1.000 m)",
+    "Brembo a Villa d'Almè: dalla presa allo sbocco del canale Fonderia (850 m)"
+   ]
+  },
+  {
+   "kind": "nokill",
+   "title": "Zona di tutela del temolo (no-kill)",
+   "page": 12,
+   "text": "Brembo dalla diga Gommone di Lenna allo sbarramento Italcementi di Camerata Cornello (5.800 m): rilascio di tutti i temoli; vietati attrezzi con piombo terminale (camolera, temolera e simili)."
+  },
+  {
+   "kind": "special",
+   "title": "Zona no-kill riservata ai ragazzi",
+   "page": 12,
+   "text": "Torrente Imagna a Sant'Omobono Terme, dal Ponte Pietra al ponte del campo sportivo (1.200 m): solo under 18, un amo senza ardiglione con esche naturali o artificiali (anche metalliche)."
+  },
+  {
+   "kind": "nokill",
+   "title": "No-kill esche artificiali e lombrico",
+   "page": 13,
+   "text": "Brembo dalla briglia del Linificio Canapificio di Villa d'Almè alla diga di Paladina (3.300 m): solo esche artificiali o lombrico, amo singolo senza ardiglione."
+  },
+  {
+   "kind": "competition",
+   "title": "Campi gara fissi",
+   "page": 14,
+   "text": "Lago di Carona; Brembo a Isola di Fondra (Taverna della Valle – Camping San Simone), San Giovanni Bianco (1.300 m sotto lo sbarramento ENEL) e Zogno (dal ponte di Ambria a 100 m sotto la passerella); T. Valmora ad Averara; T. Serina a Bracca–Zogno; T. Imagna a Locatello, Capizzone, Strozza; T. Brembilla. Gestione: ASD Pescatori Sez. Prov. Bergamo (FIPSAS)."
+  },
+  {
+   "kind": "winter",
+   "title": "Campi gara invernali (solo trota iridea)",
+   "page": 15,
+   "text": "Dalla prima domenica di ottobre all'ultima domenica di febbraio, solo da riva e a piede asciutto: Lago di Carona; T. Serina a Bracca; T. Imagna tra loc. Cornù e Ponte Gallo (Strozza, Capizzone)."
+  }
+ ]
+}
