@@ -1,5 +1,6 @@
 import { inPeriod, periodDates, fmtDate, isoDate } from "./dates.js";
 import { canonical, rowCovers, collectSpecies, SPECIES } from "./species.js";
+import { setMatchConfig, waterRules, snippetHtml, KIND_LABELS, ZONE_LABELS } from "./waters.js";
 
 const REGION = "lombardia";
 const BASE = `data/${REGION}`;
@@ -16,14 +17,10 @@ const STATUS = {
   check: { color: "#64748b", label: "Da verificare nel prontuario" },
   nodata: { color: "#cbd5e1", label: "Dati non ancora disponibili" },
 };
-const ZONE_LABELS = {
-  protection: "Divieto assoluto", nokill: "No kill", restriction: "Limitazioni",
-  competition: "Campi gara", special: "Regolamentazione speciale", winter: "Pesca invernale",
-};
 
 const state = {
   region: null, geo: null, basins: new Map(), species: null, date: new Date(), selected: null,
-  speciesList: [],
+  speciesList: [], waters: null, water: null,
 };
 
 // ---------- helpers ----------
@@ -68,12 +65,15 @@ function readHash() {
   const b = parseInt(p.get("b"), 10);
   state.selected = Number.isFinite(b) ? b : null;
   state.species = p.get("s") || null;
+  const w = parseInt(p.get("w"), 10);
+  state.water = Number.isFinite(w) ? w : null;
   const d = p.get("d");
   state.date = d && /^\d{4}-\d{2}-\d{2}$/.test(d) ? new Date(d + "T12:00:00") : new Date();
 }
 function writeHash() {
   const p = new URLSearchParams();
   if (state.selected) p.set("b", state.selected);
+  if (state.selected && state.water) p.set("w", state.water);
   if (state.species) p.set("s", state.species);
   if (isoDate(state.date) !== isoDate(new Date())) p.set("d", isoDate(state.date));
   const h = p.toString();
@@ -149,7 +149,7 @@ function speciesStatus(basin, sp, date) {
 }
 
 // ---------- map ----------
-let map, geoLayer, labelLayer;
+let map, geoLayer, labelLayer, waterGroup, waterMain, waterMinor;
 
 function basinStyle(feature) {
   const id = feature.properties.id;
@@ -163,7 +163,9 @@ function basinStyle(feature) {
 }
 
 function initMap() {
-  map = L.map("map", { zoomControl: true, minZoom: 7, maxZoom: 18 }).setView(state.region.center, state.region.zoom);
+  // one canvas for basins and waters: waters are drawn on top, and thin lines are easy to hover
+  map = L.map("map", { zoomControl: true, minZoom: 7, maxZoom: 18, renderer: L.canvas({ tolerance: 5 }) })
+    .setView(state.region.center, state.region.zoom);
   const osm = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>', maxZoom: 19,
   }).addTo(map);
@@ -173,7 +175,7 @@ function initMap() {
   const sat = L.tileLayer("https://server.arcgisonline.com/ArcGIS/rest/services/World_Imagery/MapServer/tile/{z}/{y}/{x}", {
     attribution: "Tiles &copy; Esri — Source: Esri, Maxar, Earthstar Geographics, and the GIS User Community", maxZoom: 19,
   });
-  L.control.layers({ "Mappa (OSM)": osm, "Topografica": topo, "Satellite": sat }, null, { position: "topright" }).addTo(map);
+  const layers = L.control.layers({ "Mappa (OSM)": osm, "Topografica": topo, "Satellite": sat }, null, { position: "topright" }).addTo(map);
   L.control.scale({ imperial: false }).addTo(map);
 
   geoLayer = L.geoJSON(state.geo, {
@@ -197,8 +199,116 @@ function initMap() {
       icon: L.divIcon({ className: "basin-num", html: `<span>${id}</span>`, iconSize: [26, 26] }),
     }).addTo(labelLayer);
   }
+  if (state.waters) initWaters(layers);
   map.on("click", () => select(null));
   addLegend();
+}
+
+// ---------- water bodies ----------
+const rulesCache = new Map();
+function rulesOf(p) {
+  if (!rulesCache.has(p.id)) rulesCache.set(p.id, waterRules(state.basins.get(p.basin), p));
+  return rulesCache.get(p.id);
+}
+// streams and canals the rules don't mention appear only when zoomed in
+const isMinor = (p) => p.plain && p.kind !== "river" && p.kind !== "lake";
+const MINOR_ZOOM = 10;
+
+function waterStyle(f) {
+  const p = f.properties, sel = state.water === p.id, ruled = !p.plain;
+  const z = map.getZoom(), k = z < 9 ? 0.7 : z < 12 ? 1 : 1.5;
+  const color = sel ? "#ea580c" : ruled ? "#1d4ed8" : "#4f8fe6";
+  if (p.kind === "lake") {
+    return { color, weight: sel ? 3 : 1, opacity: 1, fillColor: ruled ? "#2563eb" : "#60a5fa", fillOpacity: ruled ? 0.55 : 0.4 };
+  }
+  const base = (p.kind === "river" ? 2.2 : p.kind === "canal" ? 1.6 : 1.3) * k;
+  return { color, weight: sel ? base + 3 : ruled ? base + 1 : base, opacity: ruled || sel ? 0.95 : 0.65, lineCap: "round", lineJoin: "round" };
+}
+
+function initWaters(layers) {
+  const make = (features) => L.geoJSON({ type: "FeatureCollection", features }, {
+    style: waterStyle,
+    onEachFeature: (f, layer) => {
+      layer.on({
+        click: (e) => { L.DomEvent.stopPropagation(e); selectWater(f.properties.id); },
+        mouseover: (e) => {
+          layer.setStyle({ color: "#ea580c", weight: waterStyle(f).weight + 2 });
+          if (f.properties.kind !== "lake") layer.bringToFront();
+          // tall tooltip: open it below the cursor in the top half of the map
+          const below = e.containerPoint && e.containerPoint.y < map.getSize().y / 2;
+          Object.assign(layer.getTooltip().options, { direction: below ? "bottom" : "top", offset: [0, below ? 14 : -8] });
+        },
+        mouseout: () => layer.setStyle(waterStyle(f)),
+      });
+      layer.bindTooltip(() => waterTip(f.properties), { sticky: true, direction: "top", className: "water-tip", offset: [0, -8] });
+    },
+  });
+  const feats = state.waters.features;
+  // lakes first so that rivers flowing through them stay on top
+  const order = (f) => (f.properties.kind === "lake" ? 0 : f.properties.plain ? 1 : 2);
+  waterMain = make(feats.filter((f) => !isMinor(f.properties)).sort((a, b) => order(a) - order(b)));
+  waterMinor = make(feats.filter((f) => isMinor(f.properties)));
+  waterGroup = L.layerGroup([waterMain]).addTo(map);
+  layers.addOverlay(waterGroup, "💧 Corsi d'acqua e laghi");
+  const onZoom = () => {
+    const show = map.getZoom() >= MINOR_ZOOM;
+    if (show !== waterGroup.hasLayer(waterMinor)) show ? waterGroup.addLayer(waterMinor) : waterGroup.removeLayer(waterMinor);
+    waterMain.setStyle(waterStyle); waterMinor.setStyle(waterStyle);
+  };
+  map.on("zoomend", onZoom);
+  map.on("overlayadd overlayremove", () => updateLegend());
+  onZoom();
+  map.attributionControl.addAttribution('acque <a href="https://www.openstreetmap.org/copyright">&copy; OSM</a>');
+}
+
+const shorten = (s, n) => (s.length > n ? s.slice(0, n - 1).trimEnd() + "…" : s);
+function waterTip(p) {
+  const rules = rulesOf(p);
+  let html = `<strong>💧 ${esc(p.name)}</strong><div class="muted">${esc(KIND_LABELS[p.kind])} · bacino ${p.basin}</div>`;
+  if (!rules.length) {
+    html += `<p class="wt-none">Il prontuario non cita questo corpo idrico: valgono le regole generali del bacino ${p.basin}.</p>`;
+  } else {
+    const groups = [];
+    for (const r of rules.slice(0, 3)) {
+      if (groups.at(-1)?.section !== r.section) groups.push({ section: r.section, items: [] });
+      groups.at(-1).items.push(snippetHtml(r.text, p, 150));
+    }
+    html += groups.map((g) => `<div class="wt-sec">${esc(shorten(g.section, 80))}</div>` +
+      `<ul class="wt">${g.items.map((i) => `<li>${i}</li>`).join("")}</ul>`).join("");
+    html += `<div class="muted">${rules.length > 3 ? `+${rules.length - 3} altre regole · ` : ""}clic per i dettagli</div>`;
+  }
+  return html;
+}
+
+function waterCard(b) {
+  const f = state.waters?.features.find((x) => x.properties.id === state.water);
+  if (!f || f.properties.basin !== b.id) return "";
+  const p = f.properties, rules = rulesOf(p);
+  const groups = new Map();
+  for (const r of rules) {
+    if (!groups.has(r.section)) groups.set(r.section, []);
+    groups.get(r.section).push(r);
+  }
+  const body = rules.length
+    ? `<p class="muted">Regole del prontuario che citano questo corpo idrico. Spesso valgono solo per un tratto (es. «dal ponte… al ponte…»): controlla la descrizione. Altrove valgono le regole generali del bacino, qui sotto.</p>
+      ${[...groups].map(([sec, rs]) => `<h4>${esc(sec)} ${pageLink(b, rs[0].page)}</h4><ul>${rs.map((r) => `<li>${snippetHtml(r.text, p)}</li>`).join("")}</ul>`).join("")}`
+    : `<p>Il prontuario del bacino non cita «${esc(p.name)}»: valgono le regole generali del bacino, riportate qui sotto.</p>`;
+  return `<div class="card water">
+    <button class="close" data-water-close title="Chiudi">×</button>
+    <h3>💧 ${esc(p.name)}</h3>
+    <p class="meta">${esc(KIND_LABELS[p.kind])} · bacino ${b.id}</p>
+    ${body}
+    <p class="muted">Tracciato e nome da OpenStreetMap: possono differire da quelli del prontuario.</p>
+  </div>`;
+}
+
+function selectWater(id) {
+  const f = state.waters.features.find((x) => x.properties.id === id);
+  if (!f) return;
+  state.water = id;
+  state.selected = f.properties.basin;
+  document.body.classList.add("panel-open");
+  writeHash(); render(); refreshMap();
 }
 
 function tooltipFor(id) {
@@ -223,15 +333,19 @@ function addLegend() {
 }
 function updateLegend() {
   const el = legend.getContainer();
-  if (!state.species) { el.hidden = true; return; }
-  el.hidden = false;
-  el.innerHTML = `<strong>${esc(labelForSpecies(state.species))}</strong> · ${fmtDate(state.date)}` +
+  const waters = waterGroup && map.hasLayer(waterGroup)
+    ? `<div class="legend-water"><div><span class="swatch" style="background:#1d4ed8;height:4px"></span>Acque citate nel prontuario</div>
+       <div><span class="swatch" style="background:#4f8fe6;opacity:.65"></span>Altre acque</div></div>` : "";
+  const species = state.species ? `<strong>${esc(labelForSpecies(state.species))}</strong> · ${fmtDate(state.date)}` +
     ["protected", "closed", "partial", "open", "check"].map((k) =>
-      `<div><span class="dot" style="background:${STATUS[k].color}"></span>${STATUS[k].label}</div>`).join("");
+      `<div><span class="dot" style="background:${STATUS[k].color}"></span>${STATUS[k].label}</div>`).join("") : "";
+  el.hidden = !species && !waters;
+  el.innerHTML = species + waters;
 }
 
 function refreshMap() {
   geoLayer.setStyle(basinStyle);
+  if (waterMain) { waterMain.setStyle(waterStyle); waterMinor.setStyle(waterStyle); }
   updateLegend();
 }
 
@@ -304,6 +418,9 @@ function render() {
   body.scrollTop = 0;
   body.querySelectorAll("[data-basin]").forEach((el) =>
     el.addEventListener("click", (e) => { e.preventDefault(); select(+el.dataset.basin); }));
+  body.querySelector("[data-water-close]")?.addEventListener("click", () => {
+    state.water = null; writeHash(); render(); refreshMap();
+  });
   body.querySelectorAll("[data-species]").forEach((el) =>
     el.addEventListener("click", (e) => { e.preventDefault(); setSpecies(el.dataset.species); }));
 }
@@ -479,6 +596,7 @@ function renderBasin(id) {
     <button class="back" data-basin="0">← Tutti i bacini</button>
     <h2><span class="num big" style="background:${COLORS[id]}">${id}</span>${esc(b.name)}</h2>
     <p class="meta">Prontuario ${esc(b.updated || "")}${b.pdf ? ` · <a href="${pdfUrl(b)}" target="_blank" rel="noopener">PDF originale ↗</a>` : ""}${b.authority ? ` · ${esc(b.authority.name)}` : ""}</p>
+    ${waterCard(b)}
     ${b.warning ? `<div class="card warning">⚠️ ${esc(b.warning)}</div>` : ""}
     ${todayCard(b)}
     ${section("Periodi di divieto", closureTable(b), { open: true, basin: b, page: b.closures?.page, id: "closures" })}
@@ -499,6 +617,7 @@ function renderBasin(id) {
 
 // ---------- actions ----------
 function select(id, { zoom = true } = {}) {
+  if ((id || null) !== state.selected) state.water = null;
   state.selected = id || null;
   writeHash(); render(); refreshMap();
   if (state.selected) document.body.classList.add("panel-open");
@@ -545,12 +664,15 @@ function syncInputs() {
 async function boot() {
   readHash();
   const get = (u) => fetch(u).then((r) => (r.ok ? r.json() : null)).catch(() => null);
+  const watersP = get(`${BASE}/acque.geojson`);
   [state.region, state.geo] = await Promise.all([get(`${BASE}/region.json`), get(`${BASE}/bacini.geojson`)]);
   const ids = state.geo.features.map((f) => f.properties.id);
   const docs = await Promise.all(ids.map((id) => get(`${BASE}/bacini/${id}.json`)));
   ids.forEach((id, i) => docs[i] && state.basins.set(id, docs[i]));
   state.speciesList = collectSpecies([...state.basins.values()]);
   if (state.species) state.species = canonical(state.species);
+  state.waters = await watersP;
+  setMatchConfig(state.waters?.match);
   initMap();
   bindControls();
   syncInputs();

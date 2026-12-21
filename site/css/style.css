@@ -165,3 +165,23 @@ p.badge { display: block; white-space: normal; padding: 6px 10px; border-radius:
   }
   .panel-body { padding-top: 0; }
 }
+
+/* ---------- water bodies ---------- */
+.water-tip { width: min(330px, 80vw); white-space: normal; font-size: 12.5px; line-height: 1.4; }
+.water-tip .muted { font-size: 11.5px; }
+.water-tip ul.wt { margin: 2px 0 4px; padding-left: 16px; }
+.water-tip ul.wt li { margin: 4px 0; }
+.water-tip .wt-sec { color: var(--brand); font-weight: 600; margin-top: 6px; }
+.water-tip p.wt-none { margin: 6px 0 2px; }
+mark { background: #ffe58a; color: inherit; padding: 0 1px; border-radius: 2px; }
+.card.water { position: relative; border-left: 5px solid #1d4ed8; background: #f3f7ff; }
+.card.water h4 { display: flex; gap: 8px; align-items: baseline; }
+.card.water h4 .page-link { text-transform: none; letter-spacing: 0; }
+.card.water ul { font-size: 13.5px; }
+.card.water .close {
+  position: absolute; top: 6px; right: 8px; border: 0; background: none; font-size: 20px; line-height: 1;
+  cursor: pointer; color: var(--muted);
+}
+.legend-water { font-size: 11.5px; }
+.legend strong + div, .legend div + .legend-water { margin-top: 4px; }
+.legend .swatch { display: inline-block; width: 18px; height: 3px; border-radius: 2px; margin-right: 6px; vertical-align: middle; }

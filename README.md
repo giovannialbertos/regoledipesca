@@ -12,12 +12,14 @@ site/                      the static website (deployed as is, no build step)
   data/lombardia/
     region.json            licence, general rules, source URLs, dataAsOf
     bacini.geojson         basin boundaries (generated, see below)
+    acque.geojson          rivers, canals and lakes from OpenStreetMap (generated, see below)
     bacini/<n>.json        rules for basin n (curated by hand)
   pdf/lombardia/           the official PDFs the site links to
 tools/
   validate.mjs             checks every basin JSON (dates, species, PDFs, pages)
   sync_sources.py          downloads the official ZIPs and detects changed PDFs
   build_basins.py          rebuilds bacini.geojson from the regional map PDF
+  build_waters.py          rebuilds acque.geojson from OpenStreetMap
 sources.lock.json          sha256 of every PDF in the official archives
 .github/workflows/
   pages.yml                validates and publishes site/ to GitHub Pages
@@ -31,7 +33,7 @@ cd site && python3 -m http.server 8000
 # open http://localhost:8000
 ```
 
-The URL hash keeps the state, e.g. `#b=5&s=trota%20fario&d=2026-06-16` (basin, species, date).
+The URL hash keeps the state, e.g. `#b=5&s=trota%20fario&d=2026-06-16` (basin, species, date). `w=<id>` adds the selected water body.
 
 ## Publish on GitHub Pages (free)
 
@@ -82,12 +84,32 @@ There is no official open dataset of the fishing basins. `build_basins.py` rebui
 The boundaries are therefore **approximate**, to within a few hundred metres. The legal boundaries are the ones described in each handbook.
 
 ```sh
-uv run tools/build_basins.py            # about 2 minutes; --debug DIR writes diagnostic images
+uv run tools/build_basins.py            # about 3 minutes; --debug DIR writes diagnostic images
 ```
+
+It also fills holes under 1 km² (raster noise, e.g. map labels). Run `build_waters.py` after it, because waters are assigned to basins by these shapes.
+
+## Water bodies
+
+The map draws rivers, canals and lakes. Hovering one shows the rules of its basin that mention it; clicking it opens them all in the panel. For example, hovering the Lambro in basin 4 shows the stretches where a FIPSAS card is needed. Waters the handbook mentions are dark blue; the others are light blue. Small streams and canals that no rule mentions appear only from zoom 10.
+
+`build_waters.py` downloads the named waters of Lombardy from the Overpass API and caches them in `tools/cache/`. It then:
+
+1. merges spellings of the same name ("Fiume Lambro" and "Lambro") and cuts each river where it crosses a basin border;
+2. gives each piece name *keys*. The full name always matches. A short name matches only when a type word comes just before it: for lakes "lago"/"laghi"; for canals and streams words such as "roggia", "cavo", "torrente", "T.". This keeps "una sola canna" from matching Cavo Sola. Rivers match on the short name alone ("Lambro");
+3. keeps every river, the large lakes, canals and streams, and any smaller water that a rule mentions.
+
+`site/js/waters.js` does the matching in the browser on the same keys. It reads the word lists that the script writes into `acque.geojson`, so both sides match names the same way. Rerun the script after editing a basin JSON: it decides which small waters to keep and which are drawn as "mentioned".
+
+```sh
+uv run tools/build_waters.py            # ~15 s with the cache; --refresh downloads OSM again (a few minutes)
+```
+
+Tuning lists at the top of the script: `STOP` and `GENERIC` (words too common to identify a water), `ALIASES` (Verbano, Lario, Sebino…), `FORCE` (basin to use for a water body, e.g. Po → 2, Lago di Mezzola → 5). The data is © OpenStreetMap contributors (ODbL), credited on the map. OSM names and courses can differ from the handbooks.
 
 ## Adding another region
 
-The app loads `data/<region>/region.json`, `bacini.geojson` and `bacini/<n>.json`. The region is the `REGION` constant in `site/js/app.js`. A new region needs:
+The app loads `data/<region>/region.json`, `bacini.geojson`, `bacini/<n>.json` and, if present, `acque.geojson`. The region is the `REGION` constant in `site/js/app.js`. A new region needs:
 
 - the same three kinds of file under `site/data/<region>/`;
 - its PDFs under `site/pdf/<region>/`;

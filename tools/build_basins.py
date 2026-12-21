@@ -220,6 +220,20 @@ def fill_gaps(basins, region):
     return basins
 
 
+def drop_specks(basins, min_area=1e6):
+    """Fill holes < 1 km² (raster noise, e.g. map labels) and drop the matching specks of other basins."""
+    def parts(g):
+        return [p for p in getattr(g, "geoms", [g]) if p.geom_type == "Polygon"]
+    filled = {n: unary_union([shapely.Polygon(p.exterior, [r for r in p.interiors if shapely.Polygon(r).area >= min_area])
+                              for p in parts(g)]) for n, g in basins.items()}
+    out = {}
+    for n, g in filled.items():
+        keep = [p for p in parts(g) if p.area >= min_area or not any(
+            m != n and o.contains(p.representative_point()) for m, o in filled.items())]
+        out[n] = unary_union(keep)
+    return out
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--debug", type=Path, help="write debug PNGs here")
@@ -251,7 +265,7 @@ def main():
     basins = {n: unary_union(g) for n, g in basins.items()}
     so = prov["SO"]
     basins = {n: (so if n == 13 else g.difference(so)).intersection(region) for n, g in basins.items()}
-    basins = fill_gaps(basins, region)
+    basins = drop_specks(fill_gaps(basins, region))
 
     to_wgs = Transformer.from_crs(32632, 4326, always_xy=True)
     feats = []
